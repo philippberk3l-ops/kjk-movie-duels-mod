@@ -10,7 +10,7 @@ No game files come with this mod. It reads KOTOR, Jedi Academy and Movie Duels f
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (38 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 2.0 is built on KJK v0.22.0. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 2.1 is built on KJK v0.22.0, as version 2.0 is. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
 ### The installer is open too
 
@@ -42,7 +42,7 @@ On the Steam Deck or Linux:
 
 This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.22.0. Saves made with KJK v0.22.0 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK v0.22.0 itself. Saves made with a KJK newer than v0.22.0 may use a newer format that the mod cannot open.
 
-**Saves made with version 1.0 of this mod do not load in version 2.0.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0). Version 2.0 leaves those saves as they are, and it keeps a copy of the whole saves folder in `save-backups`.
+**Saves made with version 1.0 of this mod do not load in version 2.0 or 2.1.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0). Version 2.0 leaves those saves as they are, and it keeps a copy of the whole saves folder in `save-backups`.
 
 KJK and the mod keep saves and settings in the same folder, `%APPDATA%\kjk`. On its first start, the mod copies that whole saves folder into `save-backups` before it touches any save.
 
@@ -65,7 +65,7 @@ The mod includes everything KJK v0.22.0 has. It does not include what KJK adds a
 
 A screen in the style of Movie Duels' Lightsaber Creation menu lets each party member forge their own lightsaber. A character can take any Movie Duels hilt, one of 13 blade colours, and a Movie Duels fighting style for each of five stance slots. The slots are the fast, medium and strong styles, two lightsabers, and a double-bladed lightsaber. Each companion keeps their own hilts, colours and stances. A preview shows the hilt with its blade lit before you choose it.
 
-Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber, and the Darksaber hilt hums with its own sounds.
+Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber, and the Darksaber hilt hums with its own sounds. Each blade colour lights with its own Movie Duels ignition sound: Kenobi's for blue, Luke's for green, Vader's for red, Rey's for yellow, Yoda's for viridian, Ahsoka's for white, Kylo Ren's for orange-red, the Darksaber's for black, and others for the rest.
 
 ![Lightsaber Creation's Hilt tab](screenshots/lightsaber-creation-hilt.jpg)
 
