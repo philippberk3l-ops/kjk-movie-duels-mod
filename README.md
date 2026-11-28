@@ -8,7 +8,9 @@ No game files come with this mod. It reads KOTOR, Jedi Academy and Movie Duels f
 
 ## Download
 
-Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (35 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). On the Steam Deck and Linux, please wait for the next version; see "Steam Deck and Linux" below. Unpack it and run `Install.bat`. The `README.txt` inside the zip explains every step, including the Steam Deck and Linux.
+Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (38 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
+
+Version 2.0 is built on KJK v0.22.0. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
 ### The installer is open too
 
@@ -38,13 +40,15 @@ On the Steam Deck or Linux:
 
 ### If you already play KJK
 
-This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.17.0. Saves made with a newer KJK, v0.18.0 or later, use a newer save format and do not load in the mod. The mod's own saves should still load in a newer KJK.
+This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.22.0. Saves made with KJK v0.22.0 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK v0.22.0 itself. Saves made with a KJK newer than v0.22.0 may use a newer format that the mod cannot open.
 
-KJK and the mod keep saves and settings in the same folder, `%APPDATA%\kjk`. So your newer saves show in the mod's list, but cannot be opened there.
+**Saves made with version 1.0 of this mod do not load in version 2.0.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0). Version 2.0 leaves those saves as they are, and it keeps a copy of the whole saves folder in `save-backups`.
+
+KJK and the mod keep saves and settings in the same folder, `%APPDATA%\kjk`. On its first start, the mod copies that whole saves folder into `save-backups` before it touches any save.
 
 The installer replaces the `kjk.exe` in KJK's folder and keeps your newer one as `kjk.exe.before-lightsaber-mod`. The uninstaller puts it back. To keep your newer KJK untouched, use the manual installation above, into a folder of its own.
 
-The mod does not include what KJK added after v0.17.0, such as its own Movie Duels blocking rules, photo mode and the new lighting. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
+The mod includes everything KJK v0.22.0 has. It does not include what KJK adds after v0.22.0. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
 
 ## What you need
 
@@ -59,7 +63,9 @@ The mod does not include what KJK added after v0.17.0, such as its own Movie Due
 
 ### Lightsaber Creation
 
-A screen in the style of Movie Duels' Lightsaber Creation menu lets each party member forge their own lightsaber. A character can take any Movie Duels hilt, one of 11 blade colours, and a Movie Duels fighting style for each of five stance slots. The slots are the fast, medium and strong styles, two lightsabers, and a double-bladed lightsaber. Each companion keeps their own hilts, colours and stances. A preview shows the hilt with its blade lit before you choose it.
+A screen in the style of Movie Duels' Lightsaber Creation menu lets each party member forge their own lightsaber. A character can take any Movie Duels hilt, one of 13 blade colours, and a Movie Duels fighting style for each of five stance slots. The slots are the fast, medium and strong styles, two lightsabers, and a double-bladed lightsaber. Each companion keeps their own hilts, colours and stances. A preview shows the hilt with its blade lit before you choose it.
+
+Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber, and the Darksaber hilt hums with its own sounds.
 
 ![Lightsaber Creation's Hilt tab](screenshots/lightsaber-creation-hilt.jpg)
 
@@ -69,7 +75,13 @@ A screen in the style of Movie Duels' Lightsaber Creation menu lets each party m
 
 ### Stances
 
-The mod offers 27 Movie Duels stances. Among them are Darth Vader, Luke Skywalker, Obi-Wan Kenobi, Count Dooku, Darth Maul, Yoda, Mace Windu, Kylo Ren, Rey, Cal Kestis, Galen Marek and General Grievous. A character blends from one stance into the next over about a quarter of a second. A character also turns their wrist so that the blade does not pass through their own body.
+The mod offers 21 Movie Duels lightsaber stances. Among them are Darth Vader, Luke Skywalker, Obi-Wan Kenobi, Count Dooku, Darth Maul, Yoda, Mace Windu, Kylo Ren, Rey, Cal Kestis, Galen Marek and General Grievous. Only lightsaber fighters' stances are offered, so the droids' stances are left out. A character blends from one stance into the next over about a quarter of a second. A character also turns their wrist so that the blade does not pass through their own body.
+
+A character drawn as a Movie Duels model fights in that model's own stance when no stance was chosen for it. A Yoda-type model fights in Yoda's stance, for example. A stance chosen in Lightsaber Creation always wins over the model's own.
+
+A character drawn as one of Galen Marek's models fights with his own animations, as in Movie Duels. Choosing the Galen Marek stance does the same for your own character.
+
+In a fight, a box beside your portrait shows the saber style in use while you hold a lightsaber.
 
 ### Player models
 
@@ -83,11 +95,13 @@ The Player model page draws your own character or any companion as another model
 
 ### Force powers
 
-Eight Movie Duels Force powers join the game: Force Blast, Force Repulse, Force Destruction, Electric Judgment, Force Projection, Deadly Sight, Force Grasp and Force Sense. They are chosen on a power wheel. Hold G, or LB and RT together on a gamepad, to open it. Companions cast these powers in fights too.
+Eight Movie Duels Force powers join the game. They are Force Blast, Force Repulse, Force Destruction, Electric Judgment, Force Projection, Deadly Sight, Force Grasp and Force Sense. They sit on KJK's own power wheel, after KOTOR's powers. Hold F, or RB on a gamepad, to open the wheel, point at a power and let go of the key to use it. A power can also be put on the action bar.
+
+A character can use a Movie Duels power once they know the KOTOR power it needs. Force Blast needs Force Push, and Force Repulse needs Force Whirlwind. Force Destruction needs Force Lightning, and Electric Judgment needs Shock. Deadly Sight and Force Grasp need the first power of the Force Grip line. Force Projection needs the first mind power, and Force Sense needs Force Sight. A power costs the Force points of the KOTOR power it needs, and its rank is the highest rank the character knows in that power's line. Each power's description on the wheel says how much damage it deals at each rank.
+
+Companions cast these powers in fights too, about half the times they choose a power.
 
 ## Steam Deck and Linux
-
-> **Please wait for the next version.** The current zip unpacks into loose, oddly named files on the Steam Deck and on Linux, so the steps below do not work with it yet. The next version, built on KJK v0.22.0, fixes this.
 
 The mod installs and runs on the Steam Deck and on Linux, through Steam's Proton. Windows' `Install.bat` cannot run inside a Proton prefix, so the zip also has a Linux installer, `install.sh`.
 
@@ -139,7 +153,7 @@ KJK plays these games from the copies you own:
 
 [KJK](https://github.com/kjk-engine/kjk) is made by **reclaimterrain**, who created it and wrote nearly all of it, with contributions from **Superd22**. KJK is what makes this mod possible. It is a complete fan engine that plays KOTOR, KOTOR II and Jedi Academy from your own copies, with KOTOR's worlds, story and menus and Jedi Academy's movement and lightsaber combat. Its co-op and its save system come from KJK too.
 
-This mod is built on KJK v0.17.0, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
+This mod is built on KJK v0.22.0, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
 
 To understand how the original engines behave, KJK's authors read the open-source projects [OpenJK](https://github.com/JACoders/OpenJK), [reone](https://github.com/seedhartha/reone) and [xoreos](https://github.com/xoreos/xoreos). No code from them is included. `NOTICE.txt` says more.
 
