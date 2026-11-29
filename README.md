@@ -10,7 +10,7 @@ No game files come with this mod. It reads KOTOR, Jedi Academy and Movie Duels f
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (38 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 2.1 is built on KJK v0.22.0, as version 2.0 is. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 2.2 is built on KJK v0.22.0, as versions 2.0 and 2.1 are. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
 ### The installer is open too
 
@@ -42,7 +42,7 @@ On the Steam Deck or Linux:
 
 This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.22.0. Saves made with KJK v0.22.0 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK v0.22.0 itself. Saves made with a KJK newer than v0.22.0 may use a newer format that the mod cannot open.
 
-**Saves made with version 1.0 of this mod do not load in version 2.0 or 2.1.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0). Version 2.0 leaves those saves as they are, and it keeps a copy of the whole saves folder in `save-backups`.
+**Saves made with version 1.0 of this mod do not load in version 2.0 or later.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0). Version 2.0 leaves those saves as they are, and it keeps a copy of the whole saves folder in `save-backups`.
 
 KJK and the mod keep saves and settings in the same folder, `%APPDATA%\kjk`. On its first start, the mod copies that whole saves folder into `save-backups` before it touches any save.
 
@@ -65,6 +65,8 @@ The mod includes everything KJK v0.22.0 has. It does not include what KJK adds a
 
 A screen in the style of Movie Duels' Lightsaber Creation menu lets each party member forge their own lightsaber. A character can take any Movie Duels hilt, one of 13 blade colours, and a Movie Duels fighting style for each of five stance slots. The slots are the fast, medium and strong styles, two lightsabers, and a double-bladed lightsaber. Each companion keeps their own hilts, colours and stances. A preview shows the hilt with its blade lit before you choose it.
 
+Movie Duels' melee weapons (daggers, vibroswords, batons and staffs) are drawn as the weapon alone, with no lightsaber blade, no ignition and no saber hum. They play their own Movie Duels sounds for drawing, swinging, blocking and hitting. The electrostaff, the magnastaff and the purge weapons show no blade either. While switched on, their ends crackle with Movie Duels' electric effect. Shields and the Arc-Shiv gauntlets hang on the wrist, not in the hand, as Movie Duels hangs them.
+
 Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber, and the Darksaber hilt hums with its own sounds. Each blade colour lights with its own Movie Duels ignition sound: Kenobi's for blue, Luke's for green, Vader's for red, Rey's for yellow, Yoda's for viridian, Ahsoka's for white, Kylo Ren's for orange-red, the Darksaber's for black, and others for the rest.
 
 ![Lightsaber Creation's Hilt tab](screenshots/lightsaber-creation-hilt.jpg)
@@ -74,6 +76,8 @@ Black is one of the blade colours. A black blade is drawn dark, as Movie Duels d
 ![Lightsaber Creation's Colour tab](screenshots/lightsaber-creation-colour.jpg)
 
 ### Stances
+
+New games start with KJK's Advanced combat rules, as Movie Duels fights. Under these rules a stance brings all of its own animations: its standing guard, its held block, its parries and its guard while walking. The stance chosen for the style a character fights in is the one it uses, and it changes when the character changes style. Jedi Academy's rules can still be chosen in the options. Under those, only the standing pose follows the stance, and blocks and parries are Jedi Academy's own. A game keeps the combat rules it started with.
 
 The mod offers 21 Movie Duels lightsaber stances. Among them are Darth Vader, Luke Skywalker, Obi-Wan Kenobi, Count Dooku, Darth Maul, Yoda, Mace Windu, Kylo Ren, Rey, Cal Kestis, Galen Marek and General Grievous. Only lightsaber fighters' stances are offered, so the droids' stances are left out. A character blends from one stance into the next over about a quarter of a second. A character also turns their wrist so that the blade does not pass through their own body.
 
@@ -86,6 +90,8 @@ In a fight, a box beside your portrait shows the saber style in use while you ho
 ### Player models
 
 The Player model page draws your own character or any companion as another model. You can choose one of the campaign's player faces, or any character of Movie Duels' character select, era by era. A companion keeps their model through area changes and saves. Armour and helmets are drawn solid, as in Movie Duels. A Movie Duels character holds KOTOR's blasters as Jedi Academy's own characters hold theirs, with the barrel along the forearm.
+
+A character drawn as General Grievous' four-armed model ("General Grievous (4-sabers)") fights with four lightsabers, as in Movie Duels. With two lightsabers equipped, each hand holds one of his two-bladed hilts, so all four blades light, green and blue. Only the two lower blades hit in a fight. The upper two are drawn only.
 
 ![The Player model page with Luke Skywalker chosen](screenshots/player-models.jpg)
 
