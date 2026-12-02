@@ -8,9 +8,19 @@ No game files come with this mod. It reads KOTOR, Jedi Academy and Movie Duels f
 
 ## Download
 
-Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (38 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
+Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (44 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 2.2 is built on KJK v0.22.0, as versions 2.0 and 2.1 are. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 2.3 is built on KJK v0.23.1. Versions 2.0 to 2.2 were built on KJK v0.22.0, and their saves load in version 2.3. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+
+### New in version 2.3
+
+- The mod is built on KJK v0.23.1, and includes everything KJK adds up to that version.
+- Lightsaber Creation has a new Sounds tab. A Movie Duels hilt keeps the sounds Movie Duels gives it, exactly as in Movie Duels. On the Sounds tab you can give it the sounds of another character instead. You can change the ignition, the hum, the swings and the power-off all at once or one at a time.
+- The blade colour no longer changes the ignition sound.
+- The lightning on the Magna Guard staff and the other electric weapons shows only while the weapon is switched on. Then it glows, runs along the weapon and lights the surroundings in its colour.
+- A Movie Duels melee weapon that is put away is carried on the back or over the shoulder, as KOTOR's melee weapons are.
+- A Movie Duels lightsaber that is put away hangs from the belt, as KOTOR's own lightsabers do in KJK v0.23.
+- The hilt "Darth Revan (SWTOR)" shows its own model.
 
 ### The installer is open too
 
@@ -40,7 +50,7 @@ On the Steam Deck or Linux:
 
 ### If you already play KJK
 
-This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.22.0. Saves made with KJK v0.22.0 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK v0.22.0 itself. Saves made with a KJK newer than v0.22.0 may use a newer format that the mod cannot open.
+This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.23.1. Saves made with KJK v0.23.1 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK v0.23.1 itself. Saves made with a KJK newer than v0.23.1 may use a newer format that the mod cannot open.
 
 **Saves made with version 1.0 of this mod do not load in version 2.0 or later.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0). Version 2.0 leaves those saves as they are, and it keeps a copy of the whole saves folder in `save-backups`.
 
@@ -48,7 +58,7 @@ KJK and the mod keep saves and settings in the same folder, `%APPDATA%\kjk`. On 
 
 The installer replaces the `kjk.exe` in KJK's folder and keeps your newer one as `kjk.exe.before-lightsaber-mod`. The uninstaller puts it back. To keep your newer KJK untouched, use the manual installation above, into a folder of its own.
 
-The mod includes everything KJK v0.22.0 has. It does not include what KJK adds after v0.22.0. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
+The mod includes everything KJK v0.23.1 has. It does not include what KJK adds after v0.23.1. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
 
 ## What you need
 
@@ -65,9 +75,15 @@ The mod includes everything KJK v0.22.0 has. It does not include what KJK adds a
 
 A screen in the style of Movie Duels' Lightsaber Creation menu lets each party member forge their own lightsaber. A character can take any Movie Duels hilt, one of 13 blade colours, and a Movie Duels fighting style for each of five stance slots. The slots are the fast, medium and strong styles, two lightsabers, and a double-bladed lightsaber. Each companion keeps their own hilts, colours and stances. A preview shows the hilt with its blade lit before you choose it.
 
-Movie Duels' melee weapons (daggers, vibroswords, batons and staffs) are drawn as the weapon alone, with no lightsaber blade, no ignition and no saber hum. They play their own Movie Duels sounds for drawing, swinging, blocking and hitting. The electrostaff, the magnastaff and the purge weapons show no blade either. While switched on, their ends crackle with Movie Duels' electric effect. Shields and the Arc-Shiv gauntlets hang on the wrist, not in the hand, as Movie Duels hangs them.
+Movie Duels' melee weapons (daggers, vibroswords, batons and staffs) are drawn as the weapon alone, with no lightsaber blade, no ignition and no saber hum. They play their own Movie Duels sounds for drawing, swinging, blocking and hitting. The electrostaff, the Magna Guard staff and the purge weapons show no blade either. Their lightning shows only while the weapon is switched on. Then it glows and runs along the weapon, the weapon crackles with Movie Duels' electric effect, and it lights its surroundings in its colour. A melee weapon that is put away is carried as KOTOR's melee weapons are. A staff with two ends lies across the middle of the back, and any other melee weapon is carried over the shoulder. Shields and the Arc-Shiv gauntlets hang on the wrist, not in the hand, as Movie Duels hangs them.
 
-Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber, and the Darksaber hilt hums with its own sounds. Each blade colour lights with its own Movie Duels ignition sound: Kenobi's for blue, Luke's for green, Vader's for red, Rey's for yellow, Yoda's for viridian, Ahsoka's for white, Kylo Ren's for orange-red, the Darksaber's for black, and others for the rest.
+Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber. The blade colour does not change any sound.
+
+### Lightsaber sounds
+
+Every Movie Duels hilt sounds exactly as it does in Movie Duels. The Jedi hilts have their own ignitions, most Sith hilts have Movie Duels' classic Sith sound, and characters such as the Inquisitors, Savage Opress and the Darksaber have their own sounds.
+
+Lightsaber Creation's Sounds tab lets you give your hilt other sounds. The list offers the hilt's own sounds, Movie Duels' classic Sith sounds, Jedi Academy's classic sounds, and the sounds of more than 60 Movie Duels characters. Only characters that Movie Duels gives sounds of their own are listed. You can change the ignition, the hum, the swings and the power-off all at once, or each part on its own. Each party member keeps their own sounds.
 
 ![Lightsaber Creation's Hilt tab](screenshots/lightsaber-creation-hilt.jpg)
 
@@ -159,7 +175,7 @@ KJK plays these games from the copies you own:
 
 [KJK](https://github.com/kjk-engine/kjk) is made by **reclaimterrain**, who created it and wrote nearly all of it, with contributions from **Superd22**. KJK is what makes this mod possible. It is a complete fan engine that plays KOTOR, KOTOR II and Jedi Academy from your own copies, with KOTOR's worlds, story and menus and Jedi Academy's movement and lightsaber combat. Its co-op and its save system come from KJK too.
 
-This mod is built on KJK v0.22.0, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
+This mod is built on KJK v0.23.1, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
 
 To understand how the original engines behave, KJK's authors read the open-source projects [OpenJK](https://github.com/JACoders/OpenJK), [reone](https://github.com/seedhartha/reone) and [xoreos](https://github.com/xoreos/xoreos). No code from them is included. `NOTICE.txt` says more.
 
