@@ -8,18 +8,17 @@ No game files come with this mod. It reads KOTOR, Jedi Academy and Movie Duels f
 
 ## Download
 
-Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (44 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
+Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (57 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 2.3 is built on KJK v0.23.1. Versions 2.0 to 2.2 were built on KJK v0.22.0, and their saves load in version 2.3. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 2.4 is built on KJK v0.24.0. Saves made with versions 2.0 to 2.3 load in version 2.4. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### New in version 2.3
+### New in version 2.4
 
-- The mod is built on KJK v0.23.1, and includes everything KJK adds up to that version.
-- Lightsaber Creation has a new Sounds tab. A Movie Duels hilt keeps the sounds Movie Duels gives it, exactly as in Movie Duels. On the Sounds tab you can give it the sounds of another character instead. You can change the ignition, the hum, the swings and the power-off all at once or one at a time.
-- The blade colour no longer changes the ignition sound.
-- The lightning on the Magna Guard staff and the other electric weapons shows only while the weapon is switched on. Then it glows, runs along the weapon and lights the surroundings in its colour.
-- A Movie Duels melee weapon that is put away is carried on the back or over the shoulder, as KOTOR's melee weapons are.
-- A Movie Duels lightsaber that is put away hangs from the belt, as KOTOR's own lightsabers do in KJK v0.23.
+- The mod is built on KJK v0.24.0, and includes everything KJK adds up to that version. Among other things, KJK v0.24.0 brings a new combat AI that weighs every Force power and item it could use, a rebalance of the Force powers, feet that stand flat on slopes, more natural head turns, and story and cutscene fixes.
+- Saves made with version 2.3 of the mod load in version 2.4, as saves made with versions 2.0 to 2.2 do.
+- Party members still cast Movie Duels Force powers in a fight. A party member who knows them tries one in half of its choices, if one suits the enemy.
+- The Magna Guard staff and the other electric weapons light their surroundings in the colour of their own lightning, whatever blade colour is chosen. The Magna Guard staff lights purple, and the yellow Magna Guard staff lights yellow.
+- KJK v0.24.0 rearranges the options. The Player model row is still on the Interface page. "Join nearby conversations" is now on the Combat page, and Sharpening is on the Graphics page.
 
 ### The installer is open too
 
@@ -49,7 +48,7 @@ On the Steam Deck or Linux:
 
 ### If you already play KJK
 
-This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.23.1. Saves made with KJK v0.23.1 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK v0.23.1 itself. Saves made with a KJK newer than v0.23.1 may use a newer format that the mod cannot open.
+This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.24.0. Saves made with KJK v0.24.0 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK v0.24.0 itself. Saves made with a KJK newer than v0.24.0 may use a newer format that the mod cannot open.
 
 **Saves made with version 1.0 of this mod do not load in version 2.0 or later.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0). Version 2.0 leaves those saves as they are, and it keeps a copy of the whole saves folder in `save-backups`.
 
@@ -57,7 +56,7 @@ KJK and the mod keep saves and settings in the same folder, `%APPDATA%\kjk`. On 
 
 The installer replaces the `kjk.exe` in KJK's folder and keeps your newer one as `kjk.exe.before-lightsaber-mod`. The uninstaller puts it back. To keep your newer KJK untouched, use the manual installation above, into a folder of its own.
 
-The mod includes everything KJK v0.23.1 has. It does not include what KJK adds after v0.23.1. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
+The mod includes everything KJK v0.24.0 has. It does not include what KJK adds after v0.24.0. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
 
 ## What you need
 
@@ -174,7 +173,7 @@ KJK plays these games from the copies you own:
 
 [KJK](https://github.com/kjk-engine/kjk) is made by **reclaimterrain**, who created it and wrote nearly all of it, with contributions from **Superd22**. KJK is what makes this mod possible. It is a complete fan engine that plays KOTOR, KOTOR II and Jedi Academy from your own copies, with KOTOR's worlds, story and menus and Jedi Academy's movement and lightsaber combat. Its co-op and its save system come from KJK too.
 
-This mod is built on KJK v0.23.1, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
+This mod is built on KJK v0.24.0, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
 
 To understand how the original engines behave, KJK's authors read the open-source projects [OpenJK](https://github.com/JACoders/OpenJK), [reone](https://github.com/seedhartha/reone) and [xoreos](https://github.com/xoreos/xoreos). No code from them is included. `NOTICE.txt` says more.
 
