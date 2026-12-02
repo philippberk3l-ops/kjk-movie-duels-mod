@@ -20,7 +20,6 @@ Version 2.3 is built on KJK v0.23.1. Versions 2.0 to 2.2 were built on KJK v0.22
 - The lightning on the Magna Guard staff and the other electric weapons shows only while the weapon is switched on. Then it glows, runs along the weapon and lights the surroundings in its colour.
 - A Movie Duels melee weapon that is put away is carried on the back or over the shoulder, as KOTOR's melee weapons are.
 - A Movie Duels lightsaber that is put away hangs from the belt, as KOTOR's own lightsabers do in KJK v0.23.
-- The hilt "Darth Revan (SWTOR)" shows its own model.
 
 ### The installer is open too
 
