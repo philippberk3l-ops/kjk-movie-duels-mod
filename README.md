@@ -8,9 +8,13 @@ No game files come with this mod. It reads KOTOR, Jedi Academy and Movie Duels f
 
 ## Download
 
-Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (57 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
+Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (47 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 2.4 is built on KJK v0.24.0. Saves made with versions 2.0 to 2.3 load in version 2.4. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 2.4.1 is built on KJK v0.24.0. Saves made with versions 2.0 to 2.4 load in version 2.4.1. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+
+### Fixed in version 2.4.1
+
+- On some PCs, version 2.4 did not start, and Windows said that `steam_api64.dll` was not found. Version 2.4 was built with KJK's Steam feature by mistake, and that feature needs Valve's Steam library next to `kjk.exe`. Version 2.4.1 is built without it, as KJK's own releases and versions 2.0 to 2.3 of the mod are. Nothing else changes, and saves made with version 2.4 load in version 2.4.1.
 
 ### New in version 2.4
 
