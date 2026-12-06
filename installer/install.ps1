@@ -15,11 +15,38 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
-$target = Join-Path $env:LOCALAPPDATA 'Programs\KJK'
+# The mod's own folder. The official KJK's folder is left as it is.
+$target = Join-Path $env:LOCALAPPDATA 'Programs\KJK-Movie-Duels'
+# Versions 2.0 to 2.5 of the mod were installed into the official KJK's
+# folder instead, and kept the kjk.exe they replaced under this name.
+$official = Join-Path $env:LOCALAPPDATA 'Programs\KJK'
 $backup = 'kjk.exe.before-lightsaber-mod'
 $name = 'KJK Lightsaber Mod'
+# The mod's own folder for saves and settings. kjk.exe fills it from the
+# official KJK's folder the first time the mod starts.
+$saves = Join-Path $env:APPDATA 'kjk-movie-duels'
+# The version the kjk launcher shows for this release of the mod. It is made
+# of the KJK version the mod is built on and the mod's own version. Change
+# both lines for each release.
+$launcherVersion = '0.25.0-movie-duels.2.6'
+$released = '2026-12-06T12:00:00Z'
 
 function Say($text, $color = 'Gray') { Write-Host $text -ForegroundColor $color }
+
+# The folder where the kjk launcher keeps its versions, or nothing if the
+# player has never run the launcher. The launcher keeps its settings in the
+# "launcher" folder of the kjk folder. A player can move the versions to a
+# folder of their own, and launcher.json then names it as install_dir.
+function Launcher-Versions {
+    $kjk = if ($env:KJK_HOME) { $env:KJK_HOME } else { Join-Path $env:APPDATA 'kjk' }
+    $settings = Join-Path $kjk 'launcher\launcher.json'
+    if (-not (Test-Path $settings)) { return $null }
+    try {
+        $chosen = (Get-Content $settings -Raw | ConvertFrom-Json).install_dir
+        if ($chosen) { return $chosen }
+    } catch { }
+    Join-Path $kjk 'versions'
+}
 
 # Every Steam library folder on this computer.
 function Steam-Libraries {
@@ -126,23 +153,43 @@ if ($missing.Count -gt 0 -and -not $Force) {
     exit 1
 }
 
-# Install, keeping the KJK that was there.
+# An earlier version of the mod in the official KJK's folder is taken out,
+# and the kjk.exe it replaced goes back.
+$kept = Join-Path $official $backup
+$earlier = (Test-Path $kept) -or (Test-Path (Join-Path $official 'lightsaber-mod-README.txt'))
+if ($earlier) {
+    try {
+        $officialExe = Join-Path $official 'kjk.exe'
+        if (Test-Path $kept) {
+            Copy-Item $kept $officialExe -Force
+            Remove-Item $kept
+            Say "The earlier version of the mod is taken out of $official,"
+            Say 'and the kjk.exe that was there before it is back.'
+        } else {
+            Remove-Item $officialExe -ErrorAction SilentlyContinue
+            Say "The earlier version of the mod is taken out of $official."
+        }
+        Get-ChildItem $official -Filter 'lightsaber-mod-*' | Remove-Item
+        if (-not (Get-ChildItem $official -Force)) { Remove-Item $official }
+    } catch {
+        Say "The earlier version of the mod in $official could not be taken out." 'Red'
+        Say 'Close KJK and run the installer again.' 'Red'
+        exit 1
+    }
+}
+
+# Install into the mod's own folder.
 New-Item -ItemType Directory -Force -Path $target | Out-Null
 $exe = Join-Path $target 'kjk.exe'
-$kept = Join-Path $target $backup
-if ((Test-Path $exe) -and -not (Test-Path $kept)) {
-    Copy-Item $exe $kept
-    Say "Your current kjk.exe is kept as $backup. The uninstaller puts it back."
-}
 try {
     Copy-Item (Join-Path $here 'kjk.exe') $exe -Force
 } catch {
-    Say 'kjk.exe could not be replaced. Close KJK and run the installer again.' 'Red'
+    Say 'kjk.exe could not be replaced. Close the mod and run the installer again.' 'Red'
     exit 1
 }
-foreach ($file in 'README.txt', 'LICENSE.txt', 'NOTICE.txt', 'THIRD-PARTY-LICENSES.html', 'uninstall.ps1', 'Uninstall.bat') {
+foreach ($file in 'README.txt', 'LICENSE.txt', 'NOTICE.txt', 'THIRD-PARTY-LICENSES.html', 'uninstall.ps1') {
     $from = Join-Path $here $file
-    if (Test-Path $from) { Copy-Item $from (Join-Path $target "lightsaber-mod-$file") -Force }
+    if (Test-Path $from) { Copy-Item $from (Join-Path $target $file) -Force }
 }
 
 # Shortcuts on the desktop and in the Start menu.
@@ -156,22 +203,68 @@ foreach ($folder in $folders) {
     $link.Description = 'KJK with Lightsaber Creation, Movie Duels stances and player models'
     $link.Save()
 }
-# The uninstaller in the Start menu, beside the game.
+# The uninstaller in the Start menu, beside the game. It runs PowerShell
+# itself rather than a batch file in the mod's folder, so it can remove
+# that whole folder.
 if (-not $NoShortcuts) {
     $link = $shell.CreateShortcut((Join-Path $menu "Uninstall $name.lnk"))
-    $link.TargetPath = Join-Path $target 'lightsaber-mod-Uninstall.bat'
-    $link.WorkingDirectory = $target
-    $link.Description = 'Removes the mod and puts back the earlier kjk.exe'
+    $link.TargetPath = Join-Path $env:SystemRoot 'System32\WindowsPowerShell\v1.0\powershell.exe'
+    $link.Arguments = "-NoProfile -ExecutionPolicy Bypass -File `"$(Join-Path $target 'uninstall.ps1')`" -Pause"
+    $link.WorkingDirectory = $env:TEMP
+    $link.Description = 'Removes the mod. Your saves and settings are kept.'
     $link.Save()
+}
+
+# The mod as a version in the kjk launcher, for a player who uses the
+# launcher. The launcher finds a version by its folder and by the
+# kjk-launcher.json in that folder. It never downloads this version, because
+# it only reads the official KJK releases.
+$listed = $false
+$versions = Launcher-Versions
+if ($versions) {
+    $folder = Join-Path $versions $launcherVersion
+    try {
+        New-Item -ItemType Directory -Force -Path $folder | Out-Null
+        Copy-Item (Join-Path $here 'kjk.exe') (Join-Path $folder 'kjk.exe') -Force
+        $about = [ordered]@{
+            tag = "v$launcherVersion"
+            published_at = $released
+            prerelease = $false
+            installed_at = (Get-Date).ToString('o')
+        }
+        # WriteAllText writes UTF-8 without a byte order mark. Set-Content in
+        # Windows PowerShell would start the file with one, and JSON readers
+        # such as the launcher's may refuse it.
+        [IO.File]::WriteAllText((Join-Path $folder 'kjk-launcher.json'), ($about | ConvertTo-Json))
+        $listed = $true
+    } catch {
+        Say 'The mod could not be added to the kjk launcher. If the launcher started the mod,' 'Yellow'
+        Say 'close the mod and run the installer again. The shortcuts start the mod either way.' 'Yellow'
+    }
 }
 
 Say ''
 Say "$name is installed in $target." 'Green'
 if ($NoShortcuts) {
-    Say "Start it with kjk.exe in that folder. On its first start, KJK's setup finds your games,"
+    Say 'Start it with kjk.exe in that folder.'
 } else {
-    Say 'Start it from the desktop shortcut or the Start menu. On its first start, KJK''s setup'
-    Say 'finds your games,'
+    Say 'Start it from the desktop shortcut or the Start menu.'
 }
-Say 'or asks you where they are. In the game, Lightsaber Creation is under Options > Gameplay,'
-Say 'and the player model is under Options > Graphics > Interface.'
+Say ''
+Say "The mod keeps its saves and settings in $saves,"
+Say 'apart from the official KJK. The official KJK never sees the mod''s saves.'
+if (-not (Test-Path $saves) -and (Test-Path (Join-Path $env:APPDATA 'kjk\settings.json'))) {
+    Say 'The first time the mod starts, it copies your KJK saves and settings there, so you'
+    Say 'keep your progress. Your KJK saves stay where they are.'
+} elseif (-not (Test-Path $saves)) {
+    Say 'On its first start, KJK''s setup finds your games, or asks you where they are.'
+}
+Say ''
+Say 'In the game, Lightsaber Creation is under Options > Gameplay, and the player model is'
+Say 'under Options > Graphics > Interface.'
+if ($listed) {
+    Say ''
+    Say "The kjk launcher lists the mod as version $launcherVersion. To play the mod from the"
+    Say 'launcher, select that version on its Versions page. If the launcher is open, close it'
+    Say 'and open it again first.'
+}
