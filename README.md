@@ -10,24 +10,26 @@ No game files come with this mod. It reads KOTOR, Jedi Academy and Movie Duels f
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (48 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 2.6 is built on KJK v0.25.0-rc.1 and on the fixes KJK made after it, up to 6 December 2026. Saves made with versions 2.0 to 2.5 load in version 2.6. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 2.7 is built on KJK v0.25.0-rc.2. Saves made with versions 2.0 to 2.6 load in version 2.7. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### New in version 2.6
+### New in version 2.7
 
-- Lightsaber Creation has a new Blade tab. It offers the 12 blade styles of Movie Duels' Lightsaber Creation, from Jedi Academy's and the films' blades to The Clone Wars and Maul. Each style draws the blade with Movie Duels' own glow and core for that style.
-- The Colour tab has three sliders for red, green and blue. They mix any blade colour, as Movie Duels' RGB sliders do.
-- A character drawn as a Jedi Academy or Movie Duels model speaks with that character's own voice from Movie Duels. This is true for your own character and for every companion drawn as such a model. The character shouts a battle cry as a fight begins, grunts as it attacks, and cries out when it is hurt. It also says a line when you select it, after a kill and when it dies.
-- Press O to have your own character taunt. The character says one of its taunts and plays Jedi Academy's taunt animation.
-- The mod no longer replaces the official KJK. It installs into a folder of its own and keeps its saves and settings in a folder of its own. The first time version 2.6 starts, it copies your saves and settings from the official KJK's folder, so you keep your progress.
-- The mod works with the kjk launcher. The installer adds the mod to the launcher's list of versions, and the launcher's Play button then starts the mod.
-- The mod includes everything KJK adds up to v0.25.0-rc.1. Among other things, robes and capes move with physics, FSR 3.1 upscaling works on every system, and companions holster their weapons out of a fight.
+- Lightsaber Creation is rebuilt as Movie Duels' own Lightsaber Creation menu, with its corner panels, its 16 colour icons and its command bar. The menu is drawn over the running game, and the camera turns to show your character, so each choice shows at once on your own character.
+- The menu's Crystal panel has Core and Glow sliders, which set how thick each blade style's core and glow are drawn.
+- When you choose a sound in the sounds list, you hear the new sound once.
+- A Movie Duels character with a blaster pistol in each hand holds and fires both, in Movie Duels' own two-pistol poses.
+- Sith troopers carry Movie Duels' E-11 blaster, and Republic soldiers carry its DC-15S, in place of their two-handed rifles.
+- The Unstable and The Force Awakens blade styles draw their cores animated, and Kylo Ren's blade crackles.
+- The mod includes everything KJK adds up to v0.25.0-rc.2.
 
-### Fixed in version 2.6
+### Fixed in version 2.7
 
-- Choosing a hilt, a blade colour or a blade style in Lightsaber Creation now changes the lightsaber the character holds. Before, it put a single lightsaber into the character's hands, even when the character held two lightsabers or a double-bladed lightsaber.
-- Many of Jedi Academy's own voice lines were silent. 221 voice files of 36 characters were read as empty sounds. Among these characters are Boba Fett, Kyle Katarn, Tavion, Shaak Ti and Aayla Secura. These lines now play.
+- KJK's setup now finds the games on the Steam Deck and on Linux. Under Proton, it looked only inside Proton's own Windows folders before, so its setup could not get past the first start. `install.sh` now also writes the game folders into a file beside `kjk.exe`, so the setup finds them by itself.
+- Clicking the right stick of a gamepad changes the lightsaber style again. Before, a small push of the stick during the click counted as turning the camera, and the style stayed on Strong.
+- The orange-red blade colour is now the colour Movie Duels gives it.
+- A double-bladed hilt that was saved for a single lightsaber is now passed over. Choosing that hilt again gives a double-bladed lightsaber.
 
-The [version 2.6 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v2.6) describes every change. What versions 2.0 to 2.5 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The [version 2.7 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v2.7) describes every change. What versions 2.0 to 2.6 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
@@ -51,29 +53,35 @@ On the Steam Deck or Linux:
 1. In Desktop Mode, unpack the zip, for example into your Downloads folder.
 2. In Steam, choose Games, then "Add a Non-Steam Game to My Library". Choose Browse and pick `kjk.exe` in the unpacked folder.
 3. Open the new entry's Properties, then Compatibility. Tick "Force the use of a specific Steam Play compatibility tool" and choose Proton Experimental or the newest Proton.
-4. Start it. On its first start, KJK's setup asks where your games are. Under Proton, your Linux folders are on drive Z, for example `Z:\home\deck\.local\share\Steam\steamapps\common\Jedi Academy`.
+4. Start it. On its first start, KJK's setup asks where KOTOR, KOTOR 2 and Jedi Academy are. It needs all three, and it shows its Start button only when it has found them.
+5. For each game, choose "Type" and type the game's folder. Under Proton, your Linux folders are on drive Z. The folders of a game installed on the Steam Deck itself are these:
+   - `Z:\home\deck\.local\share\Steam\steamapps\common\swkotor`
+   - `Z:\home\deck\.local\share\Steam\steamapps\common\Knights of the Old Republic II`
+   - `Z:\home\deck\.local\share\Steam\steamapps\common\Jedi Academy`
+
+   Keep the backslash before `.local`. The folder window that "Locate" opens hides the `.local` folder, so typing the folder is easier. A game on a microSD card is in a folder such as `Z:\run\media\mmcblk0p1\steamapps\common\swkotor`. The installer, `install.sh`, does these steps for you and prints your exact folders.
 
 `kjk.exe` is not digitally signed, so Windows may show "Windows protected your PC" the first time. Choose "More info", then "Run anyway".
 
 ### If you already play KJK
 
-This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.25.0-rc.1, with the fixes KJK made after it up to 6 December 2026. Saves made with KJK v0.24.0, v0.24.1 and v0.25.0-rc.1 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK itself. Saves made with a newer KJK may use a newer format that the mod cannot open.
+This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.25.0-rc.2. Saves made with KJK v0.24.0, v0.24.1, v0.25.0-rc.1 and v0.25.0-rc.2 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK itself. Saves made with a newer KJK may use a newer format that the mod cannot open.
 
 The mod and the official KJK are kept apart. The mod is installed in `%LOCALAPPDATA%\Programs\KJK-Movie-Duels`, and it keeps its saves and settings in `%APPDATA%\kjk-movie-duels`. The official KJK keeps its own in `%APPDATA%\kjk`. The mod never loads or changes the official KJK's saves, and the official KJK never sees the mod's saves.
 
-The first time version 2.6 starts, it copies your saves and settings from `%APPDATA%\kjk` into its own folder. So you keep your progress from earlier versions of the mod, and KJK's setup does not ask for your game folders again. Before a new version of the mod first starts, the mod backs up its own saves into `%APPDATA%\kjk-movie-duels\save-backups`.
+The first time version 2.6 or later starts, it copies your saves and settings from `%APPDATA%\kjk` into its own folder. So you keep your progress from earlier versions of the mod, and KJK's setup does not ask for your game folders again. Before a new version of the mod first starts, the mod backs up its own saves into `%APPDATA%\kjk-movie-duels\save-backups`.
 
-Versions 2.0 to 2.5 were installed into the official KJK's folder, and kept the `kjk.exe` they replaced as `kjk.exe.before-lightsaber-mod`. The installer of version 2.6 takes the earlier version out of that folder and puts that `kjk.exe` back.
+Versions 2.0 to 2.5 were installed into the official KJK's folder, and kept the `kjk.exe` they replaced as `kjk.exe.before-lightsaber-mod`. The installer of version 2.6 or later takes the earlier version out of that folder and puts that `kjk.exe` back.
 
 **Saves made with version 1.0 of this mod do not load in version 2.0 or later.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-The mod includes everything KJK v0.25.0-rc.1 has, and KJK's fixes after it up to 6 December 2026. It does not include what KJK adds after that. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
+The mod includes everything KJK v0.25.0-rc.2 has. It does not include what KJK adds after that. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
 
 ### The kjk launcher
 
 The [kjk launcher](https://github.com/kjk-engine/kjk-launcher/releases/latest) is an optional program, downloaded on its own. It installs the official KJK and keeps it up to date. The launcher downloads only the official KJK releases, and they do not include the mod. So the mod's installer adds the mod to the launcher itself.
 
-If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.25.0-movie-duels.2.6. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
+If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.25.0-movie-duels.2.7. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
 
 The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Lightsaber Mod" shortcut still starts the mod, with or without the launcher.
 
@@ -81,34 +89,39 @@ The launcher cannot update the mod. To get a new version of the mod, download it
 
 - Windows 10 or 11, 64-bit, or a Steam Deck or Linux PC with Steam's Proton.
 - On Windows, the Microsoft Visual C++ Redistributable for Visual Studio 2015 to 2022 (x64). Movie Duels needs it too, so if Movie Duels runs, you already have it. If KJK reports that `VCRUNTIME140.dll` is missing, install it from [Microsoft](https://aka.ms/vs/17/release/vc_redist.x64.exe). Proton on the Steam Deck and on Linux already includes it.
+- Star Wars: Knights of the Old Republic. KJK's setup does not start without it, even if you only play the KOTOR 2 campaign.
 - Star Wars: Knights of the Old Republic II. KJK draws its menus and the Lightsaber Creation screen from it.
 - Star Wars Jedi Knight: Jedi Academy. KJK takes its movement, lightsaber combat and the Force from it.
 - Movie Duels, installed into Jedi Academy's `GameData\MD` folder.
-- Star Wars: Knights of the Old Republic, to play the KOTOR 1 campaign.
 
 ## What the mod adds
 
 ### Lightsaber Creation
 
-A screen in the style of Movie Duels' Lightsaber Creation menu lets each party member forge their own lightsaber. A character can take any Movie Duels hilt, one of 13 blade colours or a colour of its own, a Movie Duels blade style, and a Movie Duels fighting style for each of five stance slots. The slots are the fast, medium and strong styles, two lightsabers, and a double-bladed lightsaber. Each companion keeps their own hilts, colours and stances. A preview shows the hilt with its blade lit before you choose it.
+Lightsaber Creation is Movie Duels' own Lightsaber Creation menu, rebuilt in KJK. It lets each party member forge their own lightsaber. The menu is drawn over the running game, and the camera turns to show your character from the front, so every choice shows at once on your own character.
+
+- **Saber** puts a single lightsaber, two lightsabers or a double-bladed lightsaber in the character's hands.
+- **Hilt** shows three lists of Movie Duels hilts, one for each kind of lightsaber. A preview under the lists shows the hilt under the pointer with its blade lit.
+- **Crystal** chooses one of the 12 blade styles of Movie Duels' Lightsaber Creation. They are Jedi Academy, The Phantom Menace, Attack of the Clones, Revenge of the Sith, A New Hope, The Empire Strikes Back, Return of the Jedi, The Force Awakens, Unstable (Kylo Ren), Rebels, The Clone Wars and Maul. Each style draws the blade with Movie Duels' own glow and core. The Core and Glow sliders set how thick they are drawn, from 0 to 2 times the style's own size.
+- **Color** shows Movie Duels' 16 colour icons. The first press colours the first lightsaber, and the second press colours the second of two lightsabers. The Kylo Ren icon gives a red blade in the Unstable style. The RGB icon shows sliders for red, green and blue, which mix any blade colour.
+- The two buttons under the title choose a Movie Duels stance for each of five stance slots. The slots are the fast, medium and strong styles, two lightsabers, and a double-bladed lightsaber.
+- The **CHARACTER** button chooses the party member. Each companion keeps their own hilts, colours, blade styles, sounds and stances.
+
+Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber. The blade colour does not change any sound.
 
 Movie Duels' melee weapons (daggers, vibroswords, batons and staffs) are drawn as the weapon alone, with no lightsaber blade, no ignition and no saber hum. They play their own Movie Duels sounds for drawing, swinging, blocking and hitting. The electrostaff, the Magna Guard staff and the purge weapons show no blade either. Their lightning shows only while the weapon is switched on. Then it glows and runs along the weapon, the weapon crackles with Movie Duels' electric effect, and it lights its surroundings in its colour. A melee weapon that is put away is carried as KOTOR's melee weapons are. A staff with two ends lies across the middle of the back, and any other melee weapon is carried over the shoulder. Shields and the Arc-Shiv gauntlets hang on the wrist, not in the hand, as Movie Duels hangs them.
 
-Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber. The Colour tab also has three sliders under the preview, for red, green and blue. They mix any blade colour, as Movie Duels' RGB sliders do. The blade colour does not change any sound.
+![Lightsaber Creation over the running game](screenshots/lightsaber-creation-menu.jpg)
 
-The Blade tab offers the 12 blade styles of Movie Duels' Lightsaber Creation. They are Jedi Academy, The Phantom Menace, Attack of the Clones, Revenge of the Sith, A New Hope, The Empire Strikes Back, Return of the Jedi, The Force Awakens, Unstable (Kylo Ren), Rebels, The Clone Wars and Maul. Each style draws the blade with Movie Duels' own glow and core for that style, at the sizes Movie Duels gives them. Rebels, The Clone Wars and Maul also leave Movie Duels' own trail for each of the three styles in a swing. Each kind of lightsaber keeps its own blade style, and each party member keeps their own.
+![Lightsaber Creation's colour icons](screenshots/lightsaber-creation-colours.jpg)
+
+![Lightsaber Creation's hilt lists, with the preview of the hilt under the pointer](screenshots/lightsaber-creation-hilts.jpg)
 
 ### Lightsaber sounds
 
 Every Movie Duels hilt sounds exactly as it does in Movie Duels. The Jedi hilts have their own ignitions, most Sith hilts have Movie Duels' classic Sith sound, and characters such as the Inquisitors, Savage Opress and the Darksaber have their own sounds.
 
-Lightsaber Creation's Sounds tab lets you give your hilt other sounds. The list offers the hilt's own sounds, Movie Duels' classic Sith sounds, Jedi Academy's classic sounds, and the sounds of more than 60 Movie Duels characters. Only characters that Movie Duels gives sounds of their own are listed. You can change the ignition, the hum, the swings and the power-off all at once, or each part on its own. Each party member keeps their own sounds.
-
-![Lightsaber Creation's Hilt tab](screenshots/lightsaber-creation-hilt.jpg)
-
-![Lightsaber Creation's Stance tab, with Galen Marek's stance chosen](screenshots/lightsaber-creation-stance.jpg)
-
-![Lightsaber Creation's Colour tab](screenshots/lightsaber-creation-colour.jpg)
+The SOUNDS button in the hilt view lets you give your hilt other sounds. The list offers the hilt's own sounds, Movie Duels' classic Sith sounds, Jedi Academy's classic sounds, and the sounds of more than 60 Movie Duels characters. Only characters that Movie Duels gives sounds of their own are listed. You can change the ignition, the hum, the swings and the power-off all at once, or each part on its own. When you choose a row, you hear the new sound once. Each party member keeps their own sounds.
 
 ### Stances
 
@@ -124,7 +137,9 @@ In a fight, a box beside your portrait shows the saber style in use while you ho
 
 ### Player models
 
-The Player model page draws your own character or any companion as another model. You can choose one of the campaign's player faces, or any character of Movie Duels' character select, era by era. A companion keeps their model through area changes and saves. Armour and helmets are drawn solid, as in Movie Duels. A Movie Duels character holds KOTOR's blasters as Jedi Academy's own characters hold theirs, with the barrel along the forearm.
+The Player model page draws your own character or any companion as another model. You can choose one of the campaign's player faces, or any character of Movie Duels' character select, era by era. A companion keeps their model through area changes and saves. Armour and helmets are drawn solid, as in Movie Duels. A Movie Duels character holds KOTOR's blasters as Jedi Academy's own characters hold theirs, with the barrel along the forearm. With a blaster pistol in each hand, the character holds and fires both in Movie Duels' own two-pistol poses.
+
+With Movie Duels installed, Sith troopers carry its E-11 blaster and Republic soldiers carry its DC-15S, in place of their two-handed rifles. Only the model changes. The weapon's damage, its shots and its sounds stay KOTOR's.
 
 A character drawn as General Grievous' four-armed model ("General Grievous (4-sabers)") fights with four lightsabers, as in Movie Duels. With two lightsabers equipped, each hand holds one of his two-bladed hilts, so all four blades light, green and blue. Only the two lower blades hit in a fight. The upper two are drawn only.
 
@@ -163,11 +178,15 @@ The mod installs and runs on the Steam Deck and on Linux, through Steam's Proton
 
 1. Switch the Steam Deck to Desktop Mode and unpack the zip.
 2. Open the folder in the file manager, right-click an empty spot and choose "Open Terminal Here".
-3. Type `bash install.sh` and press Enter. The installer finds KOTOR, KOTOR 2, Jedi Academy and Movie Duels in every Steam library, including one on a microSD card.
+3. Type `bash install.sh` and press Enter. The installer finds KOTOR, KOTOR 2, Jedi Academy and Movie Duels in every Steam library, including one on a microSD card. It finds KOTOR 2's native Linux version too.
 4. In Steam, add `kjk.exe` from the installed folder as a non-Steam game. In its Properties, under Compatibility, force Proton Experimental or the newest Proton.
 5. Start it from your library. It then shows in Game Mode too.
 
-On the first start, KJK asks where your games are. Under Proton, your Linux folders are on drive Z, and the installer prints the exact folders to choose. To uninstall, run `bash install.sh --uninstall` in the unpacked folder.
+The installer writes the three game folders into a file beside `kjk.exe`, so KJK's setup finds the games by itself on the first start. Press Start. If the setup still shows a game as not found, choose "Type" next to that game and type its folder exactly as the installer printed it. Under Proton, your Linux folders are on drive Z, such as `Z:\home\deck\.local\share\Steam\steamapps\common\Jedi Academy`. Keep the backslash before `.local`.
+
+KJK needs all three games, KOTOR, KOTOR 2 and Jedi Academy. Its setup shows the Start button only when it has found all three.
+
+To uninstall, run `bash install.sh --uninstall` in the unpacked folder.
 
 ## Credits
 
@@ -209,7 +228,7 @@ KJK plays these games from the copies you own:
 
 [KJK](https://github.com/kjk-engine/kjk) is made by **reclaimterrain**, who created it and wrote nearly all of it, with contributions from **Superd22**. KJK is what makes this mod possible. It is a complete fan engine that plays KOTOR, KOTOR II and Jedi Academy from your own copies, with KOTOR's worlds, story and menus and Jedi Academy's movement and lightsaber combat. Its co-op and its save system come from KJK too.
 
-This mod is built on KJK v0.25.0-rc.1, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
+This mod is built on KJK v0.25.0-rc.2, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
 
 To understand how the original engines behave, KJK's authors read the open-source projects [OpenJK](https://github.com/JACoders/OpenJK), [reone](https://github.com/seedhartha/reone) and [xoreos](https://github.com/xoreos/xoreos). No code from them is included. `NOTICE.txt` says more.
 

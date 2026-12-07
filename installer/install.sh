@@ -46,7 +46,7 @@ if [ "$uninstall" = 1 ]; then
         rm -f "$target/kjk.exe"
         green 'The mod'"'"'s kjk.exe is removed. There was no earlier KJK to put back.'
     fi
-    rm -f "$target"/lightsaber-mod-* "$desktop_file"
+    rm -f "$target"/lightsaber-mod-* "$target/.env" "$desktop_file"
     echo 'The mod is uninstalled. Your saves and settings are kept.'
     echo 'If you added kjk.exe to Steam as a non-Steam game, remove it from your library too.'
     exit 0
@@ -89,7 +89,9 @@ echo 'Checking what the mod needs...'
 echo
 
 kotor1="$(find_game 'swkotor' 'swkotor.exe')"
-kotor2="$(find_game 'Knights of the Old Republic II' 'swkotor2.exe')"
+# KOTOR 2 for Windows has swkotor2.exe. Its native Linux version has no
+# swkotor2.exe and keeps the game's files in steamassets. KJK reads both.
+kotor2="$(find_game 'Knights of the Old Republic II' 'swkotor2.exe'     || find_game 'Knights of the Old Republic II' 'steamassets/chitin.key')"
 academy="$(find_game 'Jedi Academy' 'GameData/base/assets0.pk3')"
 if [ -n "${KJK_MOVIEDUELS:-}" ]; then
     movie_duels="$KJK_MOVIEDUELS"
@@ -111,7 +113,7 @@ report() {
         yellow "  Not found: $1. $3"
     fi
 }
-report 'Star Wars: Knights of the Old Republic' "$kotor1" 'You need it to play the KOTOR 1 campaign.'
+report 'Star Wars: Knights of the Old Republic' "$kotor1" 'KJK needs it. Its setup does not start without it.'
 report 'Star Wars: Knights of the Old Republic II' "$kotor2" 'KJK draws its menus and Lightsaber Creation from it.'
 report 'Star Wars Jedi Knight: Jedi Academy' "$academy" 'KJK needs it for its combat.'
 if [ "$movie_duels_found" = 1 ]; then
@@ -121,6 +123,7 @@ else
     yellow '             Install Movie Duels into Jedi Academy'"'"'s GameData/MD folder, or set the'
     yellow '             KJK_MOVIEDUELS environment variable to the folder that holds MD_Hilts.pk3.'
 fi
+[ -z "$kotor1" ] && missing+=('KOTOR')
 [ -z "$kotor2" ] && missing+=('KOTOR 2')
 [ -z "$academy" ] && missing+=('Jedi Academy')
 [ "$movie_duels_found" = 0 ] && missing+=('Movie Duels')
@@ -159,6 +162,17 @@ for file in README.txt LICENSE.txt NOTICE.txt THIRD-PARTY-LICENSES.html install.
     [ -f "$here/$file" ] && cp -f "$here/$file" "$target/lightsaber-mod-$file"
 done
 
+# The game folders, for KJK to read on its first start. Under Proton, KJK
+# is a Windows program and sees the Linux folders on drive Z. Steam starts a
+# non-Steam game in its own folder, where KJK reads this .env file. A folder
+# chosen in KJK's setup wins over the file.
+{
+    echo '# Written by install.sh: the game folders, as KJK sees them under Proton.'
+    [ -n "$kotor1" ] && echo "KJK_KOTOR1=$(windows_path "$kotor1")"
+    [ -n "$kotor2" ] && echo "KJK_KOTOR2=$(windows_path "$kotor2")"
+    [ -n "$academy" ] && echo "KJK_JA=$(windows_path "$academy")"
+} > "$target/.env"
+
 # A menu entry, so Steam's "Add a Non-Steam Game" window lists it.
 mkdir -p "$(dirname "$desktop_file")"
 cat > "$desktop_file" <<EOF
@@ -184,10 +198,12 @@ echo '     Tick "Force the use of a specific Steam Play compatibility tool" and 
 echo '     Proton Experimental or the newest Proton.'
 echo '  4. Start it from your library. It then also shows in Game Mode.'
 echo
-echo 'On its first start, KJK'"'"'s setup asks where your games are. Under Proton, your'
-echo 'Linux folders are on drive Z. These are the folders to choose:'
-[ -n "$kotor2" ] && echo "  KOTOR 2:       $(windows_path "$kotor2")"
+echo 'On its first start, KJK'"'"'s setup should list all three games as found. Press'
+echo 'Start. If a game shows as not found, choose "Type" next to it and type its'
+echo 'folder exactly as written here. Under Proton, your Linux folders are on drive Z.'
+echo 'Keep the backslash before .local. The folder window hides .local, so typing is easier.'
 [ -n "$kotor1" ] && echo "  KOTOR:         $(windows_path "$kotor1")"
+[ -n "$kotor2" ] && echo "  KOTOR 2:       $(windows_path "$kotor2")"
 [ -n "$academy" ] && echo "  Jedi Academy:  $(windows_path "$academy")"
 echo
 echo 'In the game, Lightsaber Creation is under Options > Gameplay, and the player model'

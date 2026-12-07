@@ -8,7 +8,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $target = Join-Path $env:LOCALAPPDATA 'Programs\KJK-Movie-Duels'
-# Versions 2.0 to 2.6 of the mod were installed into the official KJK's
+# Versions 2.0 to 2.5 of the mod were installed into the official KJK's
 # folder, and kept the kjk.exe they replaced under this name.
 $official = Join-Path $env:LOCALAPPDATA 'Programs\KJK'
 $kept = Join-Path $official 'kjk.exe.before-lightsaber-mod'
