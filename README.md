@@ -192,9 +192,21 @@ Turn the mouse wheel to go to the next ring. The text under the wheel names the 
 
 To pick a weapon, hold Caps Lock and move the mouse towards the weapon you want. The camera does not turn while the wheel is open. A small dot shows where the mouse points, and the weapon under it lights up. Let go of Caps Lock, and the character draws that weapon. If you move the dot back to the middle of the wheel before you let go, nothing is picked and the character keeps their weapon.
 
-Picking the pistol that the character already holds puts a second one in the left hand, and the character fires both.
-
 A ring with nothing on it says "No Weapons". A weapon marked "Missing Proficiency" needs a weapon feat that the character does not have.
+
+### Two pistols
+
+A character can hold a blaster pistol in each hand and fire both.
+
+1. Hold Caps Lock, turn the mouse wheel to the pistols ring, and pick a pistol. The character draws it in the right hand.
+2. Open the wheel again. The pistol the character holds is lit. Pick that same pistol again, and the character takes a second one in the left hand. The wheel now calls it "Two" and the pistol's name, for example "Two DC-17s".
+3. Hold the left mouse button to fire. The pistols take turns, right then left, so the character fires twice as often as with one pistol.
+
+The right mouse button uses the character's blaster feat with both pistols at once, for one use of the feat. Rapid Shot fires from the two pistols in turn, with one shot more than with one pistol. Power Blast and Sniper Shot fire both pistols together.
+
+Each shot deals the damage of the pistol it comes from. The character's two-weapon fighting feats lower the penalty to hit with two pistols, as they do in KOTOR.
+
+To go back to one pistol, open the wheel and pick the held pistol a third time. The character puts the left pistol away. To change both pistols at once, pick a different pistol while the character holds two. The character then holds the new pistol in both hands.
 
 ### Force powers
 
