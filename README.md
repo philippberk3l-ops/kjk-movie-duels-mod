@@ -19,9 +19,8 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 - **[Faces and head turning](#faces-and-head-turning).** Movie Duels characters blink, frown, smile and move their mouths when they speak. Their heads turn calmly.
 - **[Movie Duels guns](#movie-duels-guns).** Every gun in both campaigns is drawn as a Movie Duels gun and fires with that gun's own sound, muzzle flash, bolt and impact.
 - **[Weapon wheel](#weapon-wheel).** Hold Caps Lock to pick a lightsaber or a Movie Duels gun from four rings.
-- **[Two pistols](#two-pistols).** A character can hold a blaster pistol in each hand and fire both.
+- **[Two pistols](#two-pistols).** Pick the pistol a character holds a second time on the weapon wheel, and the character takes a second one. Movie Duels characters hold and fire both in Movie Duels' own two-pistol poses.
 - **[Force powers](#force-powers).** Eight Movie Duels Force powers on KJK's power wheel, such as Force Blast, Force Destruction and Electric Judgment. Companions cast them too.
-- **[Steam Deck and Linux](#steam-deck-and-linux).** The mod installs and runs through Steam's Proton.
 
 ## Download
 
@@ -157,7 +156,7 @@ The SOUNDS button in the hilt view lets you give your hilt other sounds. The lis
 
 ### Stances
 
-New games start with KJK's Advanced combat rules, as Movie Duels fights. Under these rules a stance brings all of its own animations: its standing guard, its held block, its parries and its guard while walking. The stance chosen for the style a character fights in is the one it uses, and it changes when the character changes style. Jedi Academy's rules can still be chosen in the options. Under those, only the standing pose follows the stance, and blocks and parries are Jedi Academy's own. A game keeps the combat rules it started with.
+New games start with KJK's Advanced combat rules, as Movie Duels fights. The stance chosen for the style a character fights in is the one it uses, and it changes when the character changes style.
 
 The mod offers 21 Movie Duels lightsaber stances. Among them are Darth Vader, Luke Skywalker, Obi-Wan Kenobi, Count Dooku, Darth Maul, Yoda, Mace Windu, Kylo Ren, Rey, Cal Kestis, Galen Marek and General Grievous. Only lightsaber fighters' stances are offered, so the droids' stances are left out. A character blends from one stance into the next over about a quarter of a second. A character also turns their wrist so that the blade does not pass through their own body.
 
@@ -213,7 +212,7 @@ Every gun in KOTOR 1 and KOTOR 2 is drawn with a Movie Duels model of its kind. 
 
 A Movie Duels gun plays its own firing sound, muzzle flash, bolt and impact. Each bolt has its own colour, such as the blue bolt of a clone trooper's rifle. An enemy with a disruptor fires Movie Duels' disruptor shot, and its beam is drawn. For enemies, only the look and the sound change. Each enemy keeps the fire rate and the damage that KOTOR gives its weapon.
 
-A gun that you take from the [weapon wheel](#weapon-wheel) fires at the rate and speed of its Movie Duels gun. The damage of each shot still comes from a KOTOR weapon of the same kind, so a gun that fires twice as fast deals half the damage with each shot. Its second fire mode is not used. The right mouse button uses the character's blaster feats instead, as in KOTOR.
+A gun that you take from the [weapon wheel](#weapon-wheel) fires at the rate and speed of its Movie Duels gun. The damage of each shot still comes from a KOTOR weapon of the same kind, so a gun that fires twice as fast deals half the damage with each shot. Its second fire mode is not used.
 
 Bolts and the muzzle flash leave from the end of the barrel. With a gun readied, the camera looks where you aim, so bolts hit what the crosshair is on, also under low ceilings and near walls.
 
@@ -238,15 +237,11 @@ A ring with nothing on it says "No Weapons". A weapon marked "Missing Proficienc
 
 ### Two pistols
 
-A character can hold a blaster pistol in each hand and fire both.
+The weapon wheel gives a character a second pistol, and a Movie Duels character holds and fires both in Movie Duels' own two-pistol poses.
 
 1. Hold Caps Lock, turn the mouse wheel to the pistols ring, and pick a pistol. The character draws it in the right hand.
 2. Open the wheel again. The pistol the character holds is lit. Pick that same pistol again, and the character takes a second one in the left hand. The wheel now calls it "Two" and the pistol's name, for example "Two DC-17s".
-3. Hold the left mouse button to fire. The pistols take turns, right then left, so the character fires twice as often as with one pistol.
-
-The right mouse button uses the character's blaster feat with both pistols at once, for one use of the feat. Rapid Shot fires from the two pistols in turn, with one shot more than with one pistol. Power Blast and Sniper Shot fire both pistols together.
-
-Each shot deals the damage of the pistol it comes from. The character's two-weapon fighting feats lower the penalty to hit with two pistols, as they do in KOTOR.
+3. Hold the left mouse button, and the character fires both pistols.
 
 To go back to one pistol, open the wheel and pick the held pistol a third time. The character puts the left pistol away. To change both pistols at once, pick a different pistol while the character holds two. The character then holds the new pistol in both hands.
 
