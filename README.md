@@ -1,10 +1,27 @@
 # KJK Movie Duels Mod
 
-This mod brings Movie Duels to [KJK](https://github.com/kjk-engine/kjk), the fan engine made by reclaimterrain. KJK plays the worlds of Star Wars: Knights of the Old Republic with the movement and lightsaber combat of Star Wars Jedi Knight: Jedi Academy. This mod is built on KJK and would not exist without it. The mod adds Movie Duels' lightsaber creation, fighting stances, player models and Force powers. It works in the KOTOR 1 and the KOTOR 2 campaign.
+This mod brings Movie Duels to [KJK](https://github.com/kjk-engine/kjk), the fan engine made by reclaimterrain. KJK plays the worlds of Star Wars: Knights of the Old Republic with the movement and lightsaber combat of Star Wars Jedi Knight: Jedi Academy. This mod is built on KJK and would not exist without it. The mod adds Movie Duels' lightsaber creation, fighting stances, player models, voices, faces, guns and Force powers. It works in the KOTOR 1 and the KOTOR 2 campaign.
 
 No game files come with this mod. It reads KOTOR, Jedi Academy and Movie Duels from your own installs and never changes them.
 
 ![Your character as Luke Skywalker and Juhani as Darth Revan in Taris' Upper City](screenshots/taris-party.jpg)
+
+## Features
+
+Each feature is described in full under [What the mod adds](#what-the-mod-adds).
+
+- **[Lightsaber Creation](#lightsaber-creation).** Movie Duels' own Lightsaber Creation menu, drawn over the running game. Each party member chooses a single lightsaber, two lightsabers or a double-bladed lightsaber, any Movie Duels hilt, one of 12 blade styles, one of 16 colours or a colour of their own, and the thickness of the blade's core and glow.
+- **[Lightsaber sounds](#lightsaber-sounds).** Every hilt sounds as it does in Movie Duels. The sounds of more than 60 Movie Duels characters can be given to any hilt.
+- **[Melee weapons](#lightsaber-creation).** Movie Duels' daggers, vibroswords, batons and staffs, with their own sounds. Electric weapons such as the MagnaGuard staff crackle with lightning.
+- **[Stances](#stances).** 21 Movie Duels lightsaber stances, among them Darth Vader, Luke Skywalker, Count Dooku, Darth Maul, Yoda and Galen Marek. Each party member can have a stance for each of five slots.
+- **[Player models](#player-models).** Your character and each companion can be drawn as any character of Movie Duels' character select. General Grievous fights with four lightsabers.
+- **[Voices and taunts](#voices-and-taunts).** A character drawn as a Movie Duels model speaks with that character's voice. It shouts battle cries, cries out in pain, and taunts when you press O.
+- **[Faces and head turning](#faces-and-head-turning).** Movie Duels characters blink, frown, smile and move their mouths when they speak. Their heads turn calmly.
+- **[Movie Duels guns](#movie-duels-guns).** Every gun in both campaigns is drawn as a Movie Duels gun and fires with that gun's own sound, muzzle flash, bolt and impact.
+- **[Weapon wheel](#weapon-wheel).** Hold Caps Lock to pick a lightsaber or a Movie Duels gun from four rings.
+- **[Two pistols](#two-pistols).** A character can hold a blaster pistol in each hand and fire both.
+- **[Force powers](#force-powers).** Eight Movie Duels Force powers on KJK's power wheel, such as Force Blast, Force Destruction and Electric Judgment. Companions cast them too.
+- **[Steam Deck and Linux](#steam-deck-and-linux).** The mod installs and runs through Steam's Proton.
 
 ## Download
 
@@ -120,7 +137,9 @@ Lightsaber Creation is Movie Duels' own Lightsaber Creation menu, rebuilt in KJK
 - The two buttons under the title choose a Movie Duels stance for each of five stance slots. The slots are the fast, medium and strong styles, two lightsabers, and a double-bladed lightsaber.
 - The **CHARACTER** button chooses the party member. Each companion keeps their own hilts, colours, blade styles, sounds and stances.
 
-Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber. The blade colour does not change any sound.
+Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber. The blade colour does not change any sound. The Unstable and The Force Awakens blade styles draw their cores animated, as Movie Duels does, so Kylo Ren's blade crackles.
+
+A Movie Duels lightsaber that is put away hangs where Movie Duels hangs it, such as at the hip or on the back. The second of two lightsabers hangs at a place of its own.
 
 Movie Duels' melee weapons (daggers, vibroswords, batons and staffs) are drawn as the weapon alone, with no lightsaber blade, no ignition and no saber hum. They play their own Movie Duels sounds for drawing, swinging, blocking and hitting. The electrostaff, the Magna Guard staff and the purge weapons show no blade either. Their lightning shows only while the weapon is switched on. Then it glows and runs along the weapon, the weapon crackles with Movie Duels' electric effect, and it lights its surroundings in its colour. A melee weapon that is put away is carried as KOTOR's melee weapons are. A staff with two ends lies across the middle of the back, and any other melee weapon is carried over the shoulder. Shields and the Arc-Shiv gauntlets hang on the wrist, not in the hand, as Movie Duels hangs them.
 
@@ -150,9 +169,7 @@ In a fight, a box beside your portrait shows the saber style in use while you ho
 
 ### Player models
 
-The Player model page draws your own character or any companion as another model. You can choose one of the campaign's player faces, or any character of Movie Duels' character select, era by era. A companion keeps their model through area changes and saves. Armour and helmets are drawn solid, as in Movie Duels. A Movie Duels character holds KOTOR's blasters as Jedi Academy's own characters hold theirs, with the barrel along the forearm. With a blaster pistol in each hand, the character holds and fires both in Movie Duels' own two-pistol poses.
-
-With Movie Duels installed, Sith troopers carry its E-11 blaster and Republic soldiers carry its DC-15S, in place of their two-handed rifles. Only the model changes. The weapon's damage, its shots and its sounds stay KOTOR's.
+The Player model page draws your own character or any companion as another model. You can choose one of the campaign's player faces, or any character of Movie Duels' character select, era by era. A companion keeps their model through area changes and saves. Armour and helmets are drawn solid, as in Movie Duels. A Movie Duels character holds a pistol out in front and a rifle at the hip, as Movie Duels does. With a blaster pistol in each hand, the character holds and fires both in Movie Duels' own two-pistol poses.
 
 A character drawn as General Grievous' four-armed model ("General Grievous (4-sabers)") fights with four lightsabers, as in Movie Duels. With two lightsabers equipped, each hand holds one of his two-bladed hilts, so all four blades light, green and blue. Only the two lower blades hit in a fight. The upper two are drawn only.
 
@@ -176,6 +193,31 @@ Press O to have your own character taunt. The character says one of that charact
 ![Kreia drawn as Darth Revan, fighting Sith troopers in KOTOR 2](screenshots/kotor2-kreia-as-revan.jpg)
 
 ![Jango Fett and Boba Fett as Movie Duels player models](screenshots/jango-and-boba-fett.jpg)
+
+### Faces and head turning
+
+Movie Duels characters show faces that move.
+
+- A character blinks every 4 to 8 seconds.
+- A character frowns in a fight and in pain, looks alert in a conversation, and smiles when it glances at a passing player.
+- In a conversation, a character's face follows the gesture of each line. It frowns on a forceful or angry line and on a taunt. It smiles on a laughing line, a flirt, a greeting or a cheer. It looks alert on a pleading or horrified line, and frowns with lowered eyes on a sad line.
+- A character moves its mouth to the lip sync of its conversation lines.
+- A character opens its mouth when it shouts a battle cry, grunts in pain or says a taunt.
+- A dead character shows its dead face with its eyes shut.
+
+Heads turn calmly. A Movie Duels character's head follows the camera at most 12 degrees up, 20 degrees down and 30 degrees to either side, about half as far as in Jedi Academy. Its back bends half as much when the camera looks up or down. A character in a conversation turns its head at most 35 degrees towards the one it talks with. A glance at a passing player turns the head at most 30 degrees, and each character waits 20 seconds before it glances again.
+
+### Movie Duels guns
+
+Every gun in KOTOR 1 and KOTOR 2 is drawn with a Movie Duels model of its kind. A blaster pistol becomes one of Movie Duels' pistols, and a blaster rifle becomes one of its rifles. This counts for your character, the party and every enemy, including enemies that a script hands a weapon during a scene.
+
+A Movie Duels gun plays its own firing sound, muzzle flash, bolt and impact. Each bolt has its own colour, such as the blue bolt of a clone trooper's rifle. An enemy with a disruptor fires Movie Duels' disruptor shot, and its beam is drawn. For enemies, only the look and the sound change. Each enemy keeps the fire rate and the damage that KOTOR gives its weapon.
+
+A gun that you take from the [weapon wheel](#weapon-wheel) fires at the rate and speed of its Movie Duels gun. The damage of each shot still comes from a KOTOR weapon of the same kind, so a gun that fires twice as fast deals half the damage with each shot. Its second fire mode is not used. The right mouse button uses the character's blaster feats instead, as in KOTOR.
+
+Bolts and the muzzle flash leave from the end of the barrel. With a gun readied, the camera looks where you aim, so bolts hit what the crosshair is on, also under low ceilings and near walls.
+
+Sith troopers carry Movie Duels' E-11 blaster, and Republic soldiers carry its DC-15S. About half of the Sith troopers fight with the yellow MagnaGuard electrostaff instead, and Republic soldiers can carry the purple one. A MagnaGuard staff plays its own sounds when it switches on, hums and swings.
 
 ### Weapon wheel
 
