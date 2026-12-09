@@ -10,26 +10,25 @@ No game files come with this mod. It reads KOTOR, Jedi Academy and Movie Duels f
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (48 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 2.7 is built on KJK v0.25.0-rc.2. Saves made with versions 2.0 to 2.6 load in version 2.7. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 2.8 is built on KJK v0.25.0-rc.2. Saves made with versions 2.0 to 2.7 load in version 2.8. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### New in version 2.7
+### New in version 2.8
 
-- Lightsaber Creation is rebuilt as Movie Duels' own Lightsaber Creation menu, with its corner panels, its 16 colour icons and its command bar. The menu is drawn over the running game, and the camera turns to show your character, so each choice shows at once on your own character.
-- The menu's Crystal panel has Core and Glow sliders, which set how thick each blade style's core and glow are drawn.
-- When you choose a sound in the sounds list, you hear the new sound once.
-- A Movie Duels character with a blaster pistol in each hand holds and fires both, in Movie Duels' own two-pistol poses.
-- Sith troopers carry Movie Duels' E-11 blaster, and Republic soldiers carry its DC-15S, in place of their two-handed rifles.
-- The Unstable and The Force Awakens blade styles draw their cores animated, and Kylo Ren's blade crackles.
-- The mod includes everything KJK adds up to v0.25.0-rc.2.
+- Every gun in KOTOR 1 and KOTOR 2 is drawn as a Movie Duels gun of its kind. This counts for the player, the party and every enemy, including enemies that a script arms during a scene.
+- Each Movie Duels gun fires with its own sound, muzzle flash, bolt colour and impact. An enemy with a disruptor fires Movie Duels' disruptor beam. Enemies keep the fire rate and the damage that KOTOR gives their weapons.
+- A Movie Duels character holds a pistol out in front and a rifle at the hip, as Movie Duels does. Bolts leave from the end of the barrel. With a gun readied, the camera looks where the player aims.
+- The weapon wheel holds the lightsabers and the Movie Duels guns on four rings. Picking the pistol that the character already holds puts a second one in the left hand, and the character fires both.
+- Movie Duels characters blink, frown in a fight and in pain, smile at a passing player, and move their mouths when they speak, shout or taunt. In a conversation their faces follow the gesture of each line, such as a frown on a forceful line or a smile on a laughing one.
+- Heads turn calmly. A Movie Duels character's head follows the camera about half as far as in Jedi Academy, and characters in a conversation or passing the player turn their heads less far and more slowly.
+- About half of the Sith troopers fight with the yellow MagnaGuard electrostaff, which plays its own sounds.
+- A Movie Duels lightsaber that is put away hangs where Movie Duels hangs it, such as at the hip or on the back.
 
-### Fixed in version 2.7
+### Fixed in version 2.8
 
-- KJK's setup now finds the games on the Steam Deck and on Linux. Under Proton, it looked only inside Proton's own Windows folders before, so its setup could not get past the first start. `install.sh` now also writes the game folders into a file beside `kjk.exe`, so the setup finds them by itself.
-- Clicking the right stick of a gamepad changes the lightsaber style again. Before, a small push of the stick during the click counted as turning the camera, and the style stayed on Strong.
-- The orange-red blade colour is now the colour Movie Duels gives it.
-- A double-bladed hilt that was saved for a single lightsaber is now passed over. Choosing that hilt again gives a double-bladed lightsaber.
+- A Movie Duels bolt now starts at the gun's barrel. Before, its glowing lines reached back through the shooter's body for a moment after each shot.
+- Jedi robes from mods whose boots are joined to the robe, such as Stormie97's cloaked robes, no longer stretch the boots when the character moves.
 
-The [version 2.7 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v2.7) describes every change. What versions 2.0 to 2.6 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The [version 2.8 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v2.8) describes every change. What versions 2.0 to 2.7 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
