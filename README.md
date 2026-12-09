@@ -84,6 +84,20 @@ If you have opened the launcher at least once, the installer puts the mod in the
 
 The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Lightsaber Mod" shortcut still starts the mod, with or without the launcher.
 
+## Feedback
+
+Please tell me what you think of the mod. I want to hear what works well, what feels wrong, and what you would like to see next. Every report helps, even a short one.
+
+To report a bug or to suggest something, [open an issue](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/issues/new) on this page. A bug report is much easier to fix when it says:
+
+- Which version of the mod you play, for example 2.8.
+- Whether you play KOTOR 1 or KOTOR 2.
+- Which other mods you have installed. Mods that change models, such as robe mods, matter most.
+- What you did, what you expected, and what happened instead.
+- A screenshot or a short video, if you can make one.
+
+The mod also writes a log every time you play. The logs are in the folder `%APPDATA%\kjk-movie-duels\logs`, with one folder for each time you played, named by its date and time. Please put the newest folder in a zip file and attach it to your issue.
+
 ## What you need
 
 - Windows 10 or 11, 64-bit, or a Steam Deck or Linux PC with Steam's Proton.
@@ -162,6 +176,25 @@ Press O to have your own character taunt. The character says one of that charact
 ![Kreia drawn as Darth Revan, fighting Sith troopers in KOTOR 2](screenshots/kotor2-kreia-as-revan.jpg)
 
 ![Jango Fett and Boba Fett as Movie Duels player models](screenshots/jango-and-boba-fett.jpg)
+
+### Weapon wheel
+
+The weapon wheel holds the lightsabers and the Movie Duels guns. Hold Caps Lock to open it. The wheel stays open for as long as you hold the key. You can change the key in the key mapping options, where it is called "Weapon wheel".
+
+The weapons are split across four rings, and the wheel shows one ring at a time. The ring's name stands at the top of the wheel.
+
+1. Lightsabers (one lightsaber, two lightsabers, or a double-bladed lightsaber).
+2. Pistols.
+3. Rifles.
+4. Heavy weapons.
+
+Turn the mouse wheel to go to the next ring. The text under the wheel names the ring that comes next, for example "Mouse Wheel: Pistols". The wheel opens on the ring it was closed on.
+
+To pick a weapon, hold Caps Lock and move the mouse towards the weapon you want. The camera does not turn while the wheel is open. A small dot shows where the mouse points, and the weapon under it lights up. Let go of Caps Lock, and the character draws that weapon. If you move the dot back to the middle of the wheel before you let go, nothing is picked and the character keeps their weapon.
+
+Picking the pistol that the character already holds puts a second one in the left hand, and the character fires both.
+
+A ring with nothing on it says "No Weapons". A weapon marked "Missing Proficiency" needs a weapon feat that the character does not have.
 
 ### Force powers
 
