@@ -256,20 +256,20 @@ Companions cast these powers in fights too, about half the times they choose a p
 
 The main menu has an Arena. In the Arena, the player fights waves of enemies, one wave after another. Every fifth wave is a boss round, and the boss comes first. The Arena ends after wave 20, which is the fourth boss round.
 
-To play it, click Arena on the main menu. Choose the enemies, the map, the difficulty and the character you fight as, and click Start. Each row describes its choices when the mouse points at it. Lightsaber Creation opens from the same page.
+To play it, click Arena on the main menu. Choose the enemies, the map, the difficulty and the character you fight as, and click Start. Each row describes its choices when the mouse points at it. The Lightsaber row opens Lightsaber Creation.
 
-A wave starts with 3 enemies. Every third wave brings one more enemy, up to 6. The enemies of a wave arrive 3 at a time, 1.5 seconds apart, at places they can walk to. If the player falls into a pit, the same wave goes on once the player is back on the floor.
+A wave starts with 3 enemies. Every third wave brings one more enemy, up to 6. The enemies of a wave arrive 3 at a time, 1.5 seconds apart, in front of where the player is looking, at places they can walk to. If the player falls into a pit, the same wave goes on once the player is back on the floor. If the enemies defeat the player, the Arena starts again from the wave after the last boss round the player got past. A defeat in wave 13, for example, starts again from wave 11.
 
 The Enemies row chooses who the waves are.
 
-- **The map's own game** sends the enemies and bosses of KOTOR 1 or KOTOR 2.
+- **This game's enemies** are the enemies and bosses of KOTOR 1 or KOTOR 2.
 - **The Sith Empire** sends the Sith troopers, assassins, Dark Jedi and Sith lords of that game, such as Darth Malak, Darth Revan, Darth Sion and Darth Traya.
 - **The Old Republic** sends the Republic soldiers, the Jedi and the Ebon Hawk's crew of that game, such as Carth Onasi, Bastila Shan, Atton Rand and Visas Marr.
 - **The Separatist droids, the clone troopers, the Rebel Alliance and the Galactic Empire** come from the films and need Movie Duels. Each of their fighters has its Movie Duels look, weapons and voice, and fires its gun as Movie Duels does. Each army has four bosses. Count Dooku and General Grievous fight in their own stances, and Mandalore fights with the Darksaber.
 
-With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. The first time a map is played, the game converts it, which takes a few seconds. "Matched to the enemies" picks a map of the enemies' era.
+With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era.
 
-On Easy, each enemy has 60% of its normal health and every wave has one enemy fewer. On Hard, each enemy has 150% of its normal health and every wave has one enemy more. On Master, each enemy has 200% of its normal health and every wave has two enemies more.
+The difficulty mostly changes how many enemies the player faces. On Easy, every wave has 1 enemy fewer, and each enemy has 90% of its normal health. On Hard, every wave has 2 enemies more, and each enemy has 115% of its normal health. On Master, every wave has 4 enemies more, and each enemy has 130% of its normal health. A boss brings more escorts in the same way.
 
 ### Jetpacks and the flamethrower
 
