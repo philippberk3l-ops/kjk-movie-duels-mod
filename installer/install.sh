@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Installs the KJK Lightsaber Mod on the Steam Deck and on Linux.
+# Installs KJK Movie Duels on the Steam Deck and on Linux.
 #
 # Run it in Desktop Mode, from a terminal (Konsole) in this folder:
 #     bash install.sh
@@ -16,7 +16,7 @@
 
 set -u
 
-name='KJK Lightsaber Mod'
+name='KJK Movie Duels'
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 target="${XDG_DATA_HOME:-$HOME/.local/share}/kjk-lightsaber-mod"
 backup='kjk.exe.before-lightsaber-mod'

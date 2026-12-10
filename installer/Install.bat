@@ -1,5 +1,5 @@
 @echo off
-rem Installs the KJK Lightsaber Mod. Pass -Force to install without every requirement found.
+rem Installs KJK Movie Duels. Pass -Force to install without every requirement found.
 rem On the Steam Deck or Linux, run install.sh instead. Proton has no PowerShell.
 reg query "HKCU\Software\Wine" >nul 2>nul && goto proton
 if not exist "%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" goto proton

@@ -21,30 +21,29 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 - **[Weapon wheel](#weapon-wheel).** Hold Caps Lock to pick a lightsaber or a Movie Duels gun from four rings.
 - **[Two pistols](#two-pistols).** Pick the pistol a character holds a second time on the weapon wheel, and the character takes a second one. Movie Duels characters hold and fire both in Movie Duels' own two-pistol poses.
 - **[Force powers](#force-powers).** Eight Movie Duels Force powers on KJK's power wheel, such as Force Blast, Force Destruction and Electric Judgment. Companions cast them too.
+- **[Arena](#arena).** Fight 20 waves of enemies from the main menu, with a boss every fifth wave. The waves can be four Movie Duels armies from the films or two KOTOR armies, on KOTOR's maps or on eight of Movie Duels' own maps.
+- **[Jetpacks and the flamethrower](#jetpacks-and-the-flamethrower).** Boba Fett, Jango Fett and the Mandalorians fly with a jetpack. Boba Fett and Jango Fett burn their enemies with a wrist flamethrower.
 
 ## Download
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (48 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 2.8 is built on KJK v0.25.0-rc.2. Saves made with versions 2.0 to 2.7 load in version 2.8. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 2.9 is built on KJK v0.25.0. Saves made with versions 2.0 to 2.8 load in version 2.9. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### New in version 2.8
+### New in version 2.9
 
-- Every gun in KOTOR 1 and KOTOR 2 is drawn as a Movie Duels gun of its kind. This counts for the player, the party and every enemy, including enemies that a script arms during a scene.
-- Each Movie Duels gun fires with its own sound, muzzle flash, bolt colour and impact. An enemy with a disruptor fires Movie Duels' disruptor beam. Enemies keep the fire rate and the damage that KOTOR gives their weapons.
-- A Movie Duels character holds a pistol out in front and a rifle at the hip, as Movie Duels does. Bolts leave from the end of the barrel. With a gun readied, the camera looks where the player aims.
-- The weapon wheel holds the lightsabers and the Movie Duels guns on four rings. Picking the pistol that the character already holds puts a second one in the left hand, and the character fires both.
-- Movie Duels characters blink, frown in a fight and in pain, smile at a passing player, and move their mouths when they speak, shout or taunt. In a conversation their faces follow the gesture of each line, such as a frown on a forceful line or a smile on a laughing one.
-- Heads turn calmly. A Movie Duels character's head follows the camera about half as far as in Jedi Academy, and characters in a conversation or passing the player turn their heads less far and more slowly.
-- About half of the Sith troopers fight with the yellow MagnaGuard electrostaff, which plays its own sounds.
-- A Movie Duels lightsaber that is put away hangs where Movie Duels hangs it, such as at the hip or on the back.
+- The main menu has an Arena. The player fights 20 waves of enemies, with a boss every fifth wave.
+- The Arena's waves can be the Separatist droids, the clone troopers, the Rebel Alliance or the Galactic Empire from the films. Each of their fighters has its Movie Duels look, weapons and voice, and each army has four bosses, such as General Grievous, Captain Rex, Luke Skywalker and Darth Vader. The waves can also be the Sith Empire or the Old Republic from KOTOR.
+- The Arena can be fought on eight Movie Duels maps: Geonosis' execution arena, Utapau, Kamino, Geonosis' battlefield, Hoth, Cloud City, the Death Star and the Executor.
+- Boba Fett, Jango Fett and the Mandalorians fly with a jetpack. Boba Fett and Jango Fett carry a wrist flamethrower in place of Force Lightning.
+- The mod now runs on the final KJK v0.25.0, with its new graphics menu, round lightsaber blades, frame generation, bare-handed fighting and shorter loading screens.
 
-### Fixed in version 2.8
+### Fixed in version 2.9
 
-- A Movie Duels bolt now starts at the gun's barrel. Before, its glowing lines reached back through the shooter's body for a moment after each shot.
-- Jedi robes from mods whose boots are joined to the robe, such as Stormie97's cloaked robes, no longer stretch the boots when the character moves.
+- A game that was started in the official KJK v0.25.0-rc.1 and saved again in version 2.8 of the mod loads again.
+- Several screenshots saved together show one notice, instead of a pile of notices in the middle of the screen.
 
-The [version 2.8 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v2.8) describes every change. What versions 2.0 to 2.7 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The [version 2.9 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v2.9) describes every change. What versions 2.0 to 2.8 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
@@ -80,7 +79,7 @@ On the Steam Deck or Linux:
 
 ### If you already play KJK
 
-This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.25.0-rc.2. Saves made with KJK v0.24.0, v0.24.1, v0.25.0-rc.1 and v0.25.0-rc.2 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK itself. Saves made with a newer KJK may use a newer format that the mod cannot open.
+This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.25.0. Saves made with KJK v0.24.0, v0.24.1, the v0.25.0 test builds and v0.25.0 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK itself. Saves made with a newer KJK may use a newer format that the mod cannot open.
 
 The mod and the official KJK are kept apart. The mod is installed in `%LOCALAPPDATA%\Programs\KJK-Movie-Duels`, and it keeps its saves and settings in `%APPDATA%\kjk-movie-duels`. The official KJK keeps its own in `%APPDATA%\kjk`. The mod never loads or changes the official KJK's saves, and the official KJK never sees the mod's saves.
 
@@ -90,15 +89,15 @@ Versions 2.0 to 2.5 were installed into the official KJK's folder, and kept the 
 
 **Saves made with version 1.0 of this mod do not load in version 2.0 or later.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-The mod includes everything KJK v0.25.0-rc.2 has. It does not include what KJK adds after that. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
+The mod includes everything KJK v0.25.0 has. It does not include what KJK adds after that. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
 
 ### The kjk launcher
 
 The [kjk launcher](https://github.com/kjk-engine/kjk-launcher/releases/latest) is an optional program, downloaded on its own. It installs the official KJK and keeps it up to date. The launcher downloads only the official KJK releases, and they do not include the mod. So the mod's installer adds the mod to the launcher itself.
 
-If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.25.0-movie-duels.2.7. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
+If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.25.0-movie-duels.2.9. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
 
-The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Lightsaber Mod" shortcut still starts the mod, with or without the launcher.
+The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Movie Duels" shortcut still starts the mod, with or without the launcher.
 
 ## Feedback
 
@@ -253,6 +252,31 @@ A character can use a Movie Duels power once they know the KOTOR power it needs.
 
 Companions cast these powers in fights too, about half the times they choose a power.
 
+### Arena
+
+The main menu has an Arena. In the Arena, the player fights waves of enemies, one wave after another. Every fifth wave is a boss round, and the boss comes first. The Arena ends after wave 20, which is the fourth boss round.
+
+To play it, click Arena on the main menu. Choose the enemies, the map, the difficulty and the character you fight as, and click Start. Each row describes its choices when the mouse points at it. Lightsaber Creation opens from the same page.
+
+A wave starts with 3 enemies. Every third wave brings one more enemy, up to 6. The enemies of a wave arrive 3 at a time, 1.5 seconds apart, at places they can walk to. If the player falls into a pit, the same wave goes on once the player is back on the floor.
+
+The Enemies row chooses who the waves are.
+
+- **The map's own game** sends the enemies and bosses of KOTOR 1 or KOTOR 2.
+- **The Sith Empire** sends the Sith troopers, assassins, Dark Jedi and Sith lords of that game, such as Darth Malak, Darth Revan, Darth Sion and Darth Traya.
+- **The Old Republic** sends the Republic soldiers, the Jedi and the Ebon Hawk's crew of that game, such as Carth Onasi, Bastila Shan, Atton Rand and Visas Marr.
+- **The Separatist droids, the clone troopers, the Rebel Alliance and the Galactic Empire** come from the films and need Movie Duels. Each of their fighters has its Movie Duels look, weapons and voice, and fires its gun as Movie Duels does. Each army has four bosses. Count Dooku and General Grievous fight in their own stances, and Mandalore fights with the Darksaber.
+
+With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. The first time a map is played, the game converts it, which takes a few seconds. "Matched to the enemies" picks a map of the enemies' era.
+
+On Easy, each enemy has 60% of its normal health and every wave has one enemy fewer. On Hard, each enemy has 150% of its normal health and every wave has one enemy more. On Master, each enemy has 200% of its normal health and every wave has two enemies more.
+
+### Jetpacks and the flamethrower
+
+A character drawn as Boba Fett, Jango Fett or one of Movie Duels' Mandalorians wears a jetpack. Jump, let go of the jump key, and press it again in the air to light it. While it burns, the movement keys fly the character the way it looks. Holding jump lifts the character, and holding crouch lowers it. With no key held, the character hovers. The jetpack burns for up to 6 seconds, and its fuel fills up again on the ground. It plays Movie Duels' flames and sounds, and it throws up dust over the ground.
+
+A character drawn as Boba Fett or Jango Fett also carries a wrist flamethrower in place of Force Lightning, as in Movie Duels. Holding the Force Lightning button sends out a stream of fire for up to 3 seconds. The fire burns every enemy in front of the character, about 4 meters out, and pushes them back a little.
+
 ## Steam Deck and Linux
 
 The mod installs and runs on the Steam Deck and on Linux, through Steam's Proton. Windows' `Install.bat` cannot run inside a Proton prefix, so the zip also has a Linux installer, `install.sh`.
@@ -309,7 +333,7 @@ KJK plays these games from the copies you own:
 
 [KJK](https://github.com/kjk-engine/kjk) is made by **reclaimterrain**, who created it and wrote nearly all of it, with contributions from **Superd22**. KJK is what makes this mod possible. It is a complete fan engine that plays KOTOR, KOTOR II and Jedi Academy from your own copies, with KOTOR's worlds, story and menus and Jedi Academy's movement and lightsaber combat. Its co-op and its save system come from KJK too.
 
-This mod is built on KJK v0.25.0-rc.2, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
+This mod is built on KJK v0.25.0, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
 
 To understand how the original engines behave, KJK's authors read the open-source projects [OpenJK](https://github.com/JACoders/OpenJK), [reone](https://github.com/seedhartha/reone) and [xoreos](https://github.com/xoreos/xoreos). No code from them is included. `NOTICE.txt` says more.
 

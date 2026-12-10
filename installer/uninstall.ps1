@@ -1,4 +1,4 @@
-# Removes the KJK Lightsaber and Player Model mod. The mod's saves and
+# Removes KJK Movie Duels. The mod's saves and
 # settings are left as they are, and so is the official KJK.
 
 param(
@@ -13,7 +13,9 @@ $target = Join-Path $env:LOCALAPPDATA 'Programs\KJK-Movie-Duels'
 $official = Join-Path $env:LOCALAPPDATA 'Programs\KJK'
 $kept = Join-Path $official 'kjk.exe.before-lightsaber-mod'
 $saves = Join-Path $env:APPDATA 'kjk-movie-duels'
-$name = 'KJK Lightsaber Mod'
+$name = 'KJK Movie Duels'
+# The mod's name up to version 2.9, whose shortcuts may still be there.
+$oldName = 'KJK Lightsaber Mod'
 
 function Finish($code) {
     if ($Pause) {
@@ -58,9 +60,13 @@ try {
 
 $menu = Join-Path $env:APPDATA 'Microsoft\Windows\Start Menu\Programs'
 foreach ($folder in [Environment]::GetFolderPath('Desktop'), $menu) {
-    Remove-Item (Join-Path $folder "$name.lnk") -ErrorAction SilentlyContinue
+    foreach ($each in $name, $oldName) {
+        Remove-Item (Join-Path $folder "$each.lnk") -ErrorAction SilentlyContinue
+    }
 }
-Remove-Item (Join-Path $menu "Uninstall $name.lnk") -ErrorAction SilentlyContinue
+foreach ($each in $name, $oldName) {
+    Remove-Item (Join-Path $menu "Uninstall $each.lnk") -ErrorAction SilentlyContinue
+}
 
 # The mod's versions in the kjk launcher. The installer named each one with
 # "movie-duels" in it, which no official KJK version has. If one of them was

@@ -1,5 +1,5 @@
 @echo off
-rem Uninstalls the KJK Lightsaber Mod. Its saves and settings are kept.
+rem Uninstalls KJK Movie Duels. Its saves and settings are kept.
 rem On the Steam Deck or Linux, run "bash install.sh --uninstall" instead.
 reg query "HKCU\Software\Wine" >nul 2>nul && goto proton
 if not exist "%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" goto proton

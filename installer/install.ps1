@@ -1,4 +1,4 @@
-# Installs the KJK Lightsaber and Player Model mod.
+# Installs KJK Movie Duels.
 #
 # The mod ships only its own program. It reads KOTOR, Jedi Academy and
 # Movie Duels from the player's own installs, as KJK itself does, and never
@@ -21,15 +21,17 @@ $target = Join-Path $env:LOCALAPPDATA 'Programs\KJK-Movie-Duels'
 # folder instead, and kept the kjk.exe they replaced under this name.
 $official = Join-Path $env:LOCALAPPDATA 'Programs\KJK'
 $backup = 'kjk.exe.before-lightsaber-mod'
-$name = 'KJK Lightsaber Mod'
+$name = 'KJK Movie Duels'
+# The mod's name up to version 2.9. An update removes its old shortcuts.
+$oldName = 'KJK Lightsaber Mod'
 # The mod's own folder for saves and settings. kjk.exe fills it from the
 # official KJK's folder the first time the mod starts.
 $saves = Join-Path $env:APPDATA 'kjk-movie-duels'
 # The version the kjk launcher shows for this release of the mod. It is made
 # of the KJK version the mod is built on and the mod's own version. Change
 # both lines for each release.
-$launcherVersion = '0.25.0-movie-duels.2.8'
-$released = '2026-12-09T12:00:00Z'
+$launcherVersion = '0.25.0-movie-duels.2.9'
+$released = '2026-12-10T12:00:00Z'
 
 function Say($text, $color = 'Gray') { Write-Host $text -ForegroundColor $color }
 
@@ -197,6 +199,10 @@ foreach ($file in 'README.txt', 'LICENSE.txt', 'NOTICE.txt', 'THIRD-PARTY-LICENS
 $shell = New-Object -ComObject WScript.Shell
 $menu = Join-Path $env:APPDATA 'Microsoft\Windows\Start Menu\Programs'
 $folders = if ($NoShortcuts) { @() } else { @([Environment]::GetFolderPath('Desktop'), $menu) }
+foreach ($folder in [Environment]::GetFolderPath('Desktop'), $menu) {
+    Remove-Item (Join-Path $folder "$oldName.lnk") -ErrorAction SilentlyContinue
+}
+Remove-Item (Join-Path $menu "Uninstall $oldName.lnk") -ErrorAction SilentlyContinue
 foreach ($folder in $folders) {
     $link = $shell.CreateShortcut((Join-Path $folder "$name.lnk"))
     $link.TargetPath = $exe
