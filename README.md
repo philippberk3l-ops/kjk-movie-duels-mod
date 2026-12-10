@@ -36,7 +36,7 @@ Version 3.0 is built on KJK v0.25.0. Saves made with versions 2.0 to 2.9 load in
 - Every Mandalorian player model carries the wrist flamethrower, not only Boba Fett and Jango Fett. This includes Din Djarin, Bo-Katan Kryze, Sabine Wren, Paz Vizsla, Mandalore the Ultimate and Canderous Ordo in his Mandalore armour.
 - Each boss round of the Arena brings its boss or one of the boss's rivals, so each visit to the Arena brings other bosses.
 - The doors of Movie Duels' maps stand open, so every part of a map can be reached.
-- The Arena page, Lightsaber Creation and the Player model page are now built on KJK's own graphics menu, so the mod fits into KJK more seamlessly. KJK made that menu. The mod's author rebuilt the mod's pages on it together with Claude, an AI. During play, they open on the datapad beside the game.
+- The Arena page, Lightsaber Creation and the Player model page are now built on KJK's own graphics menu, so the mod fits into KJK more seamlessly. KJK made that menu. The mod's author rebuilt the mod's pages on it together with Claude, an AI. During play, they open in the game on a datapad beside your character. The Fullscreen button shows them as a full page instead, and View in Game brings the datapad back.
 
 ### Fixed in version 3.0
 
@@ -126,7 +126,7 @@ The mod also writes a log every time you play. The logs are in the folder `%APPD
 
 ### Lightsaber Creation
 
-Lightsaber Creation is Movie Duels' Lightsaber Creation, rebuilt on KJK's own graphics menu, which KJK made. It lets each party member forge their own lightsaber. During a game, the menu opens on the datapad at the left edge of the window, so every choice shows at once on your character beside it. The menu has three tabs.
+Lightsaber Creation is Movie Duels' Lightsaber Creation, rebuilt on KJK's own graphics menu, which KJK made. It lets each party member forge their own lightsaber. During a game, the menu opens in the game, on a datapad at the left edge of the window, so every choice shows at once on your character beside it. The Fullscreen button at the right end of the datapad's header shows the menu as a full page instead, and View in Game brings the datapad back. On a gamepad, X presses Fullscreen or View in Game. From the main menu, and on a window narrower than 3:2, the menu opens as the full page. The menu has three tabs.
 
 - **Lightsaber** chooses the party member, the kind of lightsaber, the blade style, the thickness of the blade's core and glow, each blade's colour, and the stances. The kinds are a single lightsaber, two lightsabers and a double-bladed lightsaber. The 12 blade styles are those of Movie Duels: Jedi Academy, The Phantom Menace, Attack of the Clones, Revenge of the Sith, A New Hope, The Empire Strikes Back, Return of the Jedi, The Force Awakens, Unstable (Kylo Ren), Rebels, The Clone Wars and Maul. A blade's colour is one of Movie Duels' colours, or a colour of your own mixed from red, green and blue. The stance rows choose one stance for every saber style at once, or a stance for each style apart.
 - **Hilts** lists the Movie Duels hilts for one lightsaber, for the second of two lightsabers, and for a double-bladed lightsaber. A press on a row gives the lightsaber that hilt.
