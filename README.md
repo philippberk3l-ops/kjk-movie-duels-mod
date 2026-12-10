@@ -10,7 +10,7 @@ No game files come with this mod. It reads KOTOR, Jedi Academy and Movie Duels f
 
 Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 
-- **[Lightsaber Creation](#lightsaber-creation).** Movie Duels' own Lightsaber Creation menu, drawn over the running game. Each party member chooses a single lightsaber, two lightsabers or a double-bladed lightsaber, any Movie Duels hilt, one of 12 blade styles, one of 16 colours or a colour of their own, and the thickness of the blade's core and glow.
+- **[Lightsaber Creation](#lightsaber-creation).** Movie Duels' Lightsaber Creation, on a datapad beside the running game. Each party member chooses a single lightsaber, two lightsabers or a double-bladed lightsaber, any Movie Duels hilt, one of 12 blade styles, one of 16 colours or a colour of their own, and the thickness of the blade's core and glow.
 - **[Lightsaber sounds](#lightsaber-sounds).** Every hilt sounds as it does in Movie Duels. The sounds of more than 60 Movie Duels characters can be given to any hilt.
 - **[Melee weapons](#lightsaber-creation).** Movie Duels' daggers, vibroswords, batons and staffs, with their own sounds. Electric weapons such as the MagnaGuard staff crackle with lightning.
 - **[Stances](#stances).** 21 Movie Duels lightsaber stances, among them Darth Vader, Luke Skywalker, Count Dooku, Darth Maul, Yoda and Galen Marek. Each party member can have a stance for each of five slots.
@@ -22,28 +22,28 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 - **[Two pistols](#two-pistols).** Pick the pistol a character holds a second time on the weapon wheel, and the character takes a second one. Movie Duels characters hold and fire both in Movie Duels' own two-pistol poses.
 - **[Force powers](#force-powers).** Eight Movie Duels Force powers on KJK's power wheel, such as Force Blast, Force Destruction and Electric Judgment. Companions cast them too.
 - **[Arena](#arena).** Fight 20 waves of enemies from the main menu, with a boss every fifth wave. The waves can be four Movie Duels armies from the films or two KOTOR armies, on KOTOR's maps or on eight of Movie Duels' own maps.
-- **[Jetpacks and the flamethrower](#jetpacks-and-the-flamethrower).** Boba Fett, Jango Fett and the Mandalorians fly with a jetpack. Boba Fett and Jango Fett burn their enemies with a wrist flamethrower.
+- **[Jetpacks and the flamethrower](#jetpacks-and-the-flamethrower).** Boba Fett, Jango Fett and the Mandalorians fly with a jetpack. Every Mandalorian burns their enemies with a wrist flamethrower.
 
 ## Download
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (48 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 2.9 is built on KJK v0.25.0. Saves made with versions 2.0 to 2.8 load in version 2.9. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 3.0 is built on KJK v0.25.0. Saves made with versions 2.0 to 2.9 load in version 3.0. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### New in version 2.9
+### New in version 3.0
 
-- The main menu has an Arena. The player fights 20 waves of enemies, with a boss every fifth wave.
-- The Arena's waves can be the Separatist droids, the clone troopers, the Rebel Alliance or the Galactic Empire from the films. Each of their fighters has its Movie Duels look, weapons and voice, and each army has four bosses, such as General Grievous, Captain Rex, Luke Skywalker and Darth Vader. The waves can also be the Sith Empire or the Old Republic from KOTOR.
-- The Arena can be fought on eight Movie Duels maps: Geonosis' execution arena, Utapau, Kamino, Geonosis' battlefield, Hoth, Cloud City, the Death Star and the Executor.
-- Boba Fett, Jango Fett and the Mandalorians fly with a jetpack. Boba Fett and Jango Fett carry a wrist flamethrower in place of Force Lightning.
-- The mod now runs on the final KJK v0.25.0, with its new graphics menu, round lightsaber blades, frame generation, bare-handed fighting and shorter loading screens.
+- The Darksaber is drawn as Movie Duels draws it. Its blade is black with a thin white edge on each side, inside a pale glow. Each blade style gives it Movie Duels' black core of that style.
+- Every Mandalorian player model carries the wrist flamethrower, not only Boba Fett and Jango Fett. This includes Din Djarin, Bo-Katan Kryze, Sabine Wren, Paz Vizsla, Mandalore the Ultimate and Canderous Ordo in his Mandalore armour.
+- Each boss round of the Arena brings its boss or one of the boss's rivals, so each visit to the Arena brings other bosses.
+- The doors of Movie Duels' maps stand open, so every part of a map can be reached.
+- The Arena page, Lightsaber Creation and the Player model page are now built on KJK's own graphics menu, so the mod fits into KJK more seamlessly. KJK made that menu. The mod's author rebuilt the mod's pages on it together with Claude, an AI. During play, they open on the datapad beside the game.
 
-### Fixed in version 2.9
+### Fixed in version 3.0
 
-- A game that was started in the official KJK v0.25.0-rc.1 and saved again in version 2.8 of the mod loads again.
-- Several screenshots saved together show one notice, instead of a pile of notices in the middle of the screen.
+- The Darksaber looked like a white blade. Its black core is now drawn over its glow.
+- The game did not find Movie Duels' shaders whose names have capital letters. A New Hope's blade cores and the Darksaber's black core for A New Hope and The Empire Strikes Back now show.
 
-The [version 2.9 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v2.9) describes every change. What versions 2.0 to 2.8 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The [version 3.0 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.0) describes every change. What versions 2.0 to 2.9 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
@@ -95,7 +95,7 @@ The mod includes everything KJK v0.25.0 has. It does not include what KJK adds a
 
 The [kjk launcher](https://github.com/kjk-engine/kjk-launcher/releases/latest) is an optional program, downloaded on its own. It installs the official KJK and keeps it up to date. The launcher downloads only the official KJK releases, and they do not include the mod. So the mod's installer adds the mod to the launcher itself.
 
-If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.25.0-movie-duels.2.9. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
+If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.25.0-movie-duels.3.0. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
 
 The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Movie Duels" shortcut still starts the mod, with or without the launcher.
 
@@ -126,32 +126,29 @@ The mod also writes a log every time you play. The logs are in the folder `%APPD
 
 ### Lightsaber Creation
 
-Lightsaber Creation is Movie Duels' own Lightsaber Creation menu, rebuilt in KJK. It lets each party member forge their own lightsaber. The menu is drawn over the running game, and the camera turns to show your character from the front, so every choice shows at once on your own character.
+Lightsaber Creation is Movie Duels' Lightsaber Creation, rebuilt on KJK's own graphics menu, which KJK made. It lets each party member forge their own lightsaber. During a game, the menu opens on the datapad at the left edge of the window, so every choice shows at once on your character beside it. The menu has three tabs.
 
-- **Saber** puts a single lightsaber, two lightsabers or a double-bladed lightsaber in the character's hands.
-- **Hilt** shows three lists of Movie Duels hilts, one for each kind of lightsaber. A preview under the lists shows the hilt under the pointer with its blade lit.
-- **Crystal** chooses one of the 12 blade styles of Movie Duels' Lightsaber Creation. They are Jedi Academy, The Phantom Menace, Attack of the Clones, Revenge of the Sith, A New Hope, The Empire Strikes Back, Return of the Jedi, The Force Awakens, Unstable (Kylo Ren), Rebels, The Clone Wars and Maul. Each style draws the blade with Movie Duels' own glow and core. The Core and Glow sliders set how thick they are drawn, from 0 to 2 times the style's own size.
-- **Color** shows Movie Duels' 16 colour icons. The first press colours the first lightsaber, and the second press colours the second of two lightsabers. The Kylo Ren icon gives a red blade in the Unstable style. The RGB icon shows sliders for red, green and blue, which mix any blade colour.
-- The two buttons under the title choose a Movie Duels stance for each of five stance slots. The slots are the fast, medium and strong styles, two lightsabers, and a double-bladed lightsaber.
-- The **CHARACTER** button chooses the party member. Each companion keeps their own hilts, colours, blade styles, sounds and stances.
+- **Lightsaber** chooses the party member, the kind of lightsaber, the blade style, the thickness of the blade's core and glow, each blade's colour, and the stances. The kinds are a single lightsaber, two lightsabers and a double-bladed lightsaber. The 12 blade styles are those of Movie Duels: Jedi Academy, The Phantom Menace, Attack of the Clones, Revenge of the Sith, A New Hope, The Empire Strikes Back, Return of the Jedi, The Force Awakens, Unstable (Kylo Ren), Rebels, The Clone Wars and Maul. A blade's colour is one of Movie Duels' colours, or a colour of your own mixed from red, green and blue. The stance rows choose one stance for every saber style at once, or a stance for each style apart.
+- **Hilts** lists the Movie Duels hilts for one lightsaber, for the second of two lightsabers, and for a double-bladed lightsaber. A press on a row gives the lightsaber that hilt.
+- **Sounds** lists the sounds a Movie Duels hilt can take.
 
-Black is one of the blade colours. A black blade is drawn dark, as Movie Duels draws the Darksaber. The blade colour does not change any sound. The Unstable and The Force Awakens blade styles draw their cores animated, as Movie Duels does, so Kylo Ren's blade crackles.
+Each companion keeps their own hilts, colours, blade styles, sounds and stances.
+
+Black is one of the blade colours. A black blade is drawn as Movie Duels draws the Darksaber, with a black core and thin white edges inside a pale glow. Each blade style gives it Movie Duels' black core of that style. The blade colour does not change any sound. The Unstable and The Force Awakens blade styles draw their cores animated, as Movie Duels does, so Kylo Ren's blade crackles.
 
 A Movie Duels lightsaber that is put away hangs where Movie Duels hangs it, such as at the hip or on the back. The second of two lightsabers hangs at a place of its own.
 
 Movie Duels' melee weapons (daggers, vibroswords, batons and staffs) are drawn as the weapon alone, with no lightsaber blade, no ignition and no saber hum. They play their own Movie Duels sounds for drawing, swinging, blocking and hitting. The electrostaff, the Magna Guard staff and the purge weapons show no blade either. Their lightning shows only while the weapon is switched on. Then it glows and runs along the weapon, the weapon crackles with Movie Duels' electric effect, and it lights its surroundings in its colour. A melee weapon that is put away is carried as KOTOR's melee weapons are. A staff with two ends lies across the middle of the back, and any other melee weapon is carried over the shoulder. Shields and the Arc-Shiv gauntlets hang on the wrist, not in the hand, as Movie Duels hangs them.
 
-![Lightsaber Creation over the running game](screenshots/lightsaber-creation-menu.jpg)
+![Lightsaber Creation on the datapad, with the Darksaber in the description box](screenshots/lightsaber-creation-datapad.jpg)
 
-![Lightsaber Creation's colour icons](screenshots/lightsaber-creation-colours.jpg)
-
-![Lightsaber Creation's hilt lists, with the preview of the hilt under the pointer](screenshots/lightsaber-creation-hilts.jpg)
+![Din Djarin holds the Darksaber, with its black core and white edges](screenshots/darksaber-din-djarin.jpg)
 
 ### Lightsaber sounds
 
 Every Movie Duels hilt sounds exactly as it does in Movie Duels. The Jedi hilts have their own ignitions, most Sith hilts have Movie Duels' classic Sith sound, and characters such as the Inquisitors, Savage Opress and the Darksaber have their own sounds.
 
-The SOUNDS button in the hilt view lets you give your hilt other sounds. The list offers the hilt's own sounds, Movie Duels' classic Sith sounds, Jedi Academy's classic sounds, and the sounds of more than 60 Movie Duels characters. Only characters that Movie Duels gives sounds of their own are listed. You can change the ignition, the hum, the swings and the power-off all at once, or each part on its own. When you choose a row, you hear the new sound once. Each party member keeps their own sounds.
+The Sounds tab of Lightsaber Creation lets you give your hilt other sounds. The list offers the hilt's own sounds, Movie Duels' classic Sith sounds, Jedi Academy's classic sounds, and the sounds of more than 60 Movie Duels characters. Only characters that Movie Duels gives sounds of their own are listed. You can change the ignition, the hum, the swings and the power-off all at once, or each part on its own. When you choose a row, you hear the new sound once. Each party member keeps their own sounds.
 
 ### Stances
 
@@ -260,6 +257,8 @@ To play it, click Arena on the main menu. Choose the enemies, the map, the diffi
 
 A wave starts with 3 enemies. Every third wave brings one more enemy, up to 6. The enemies of a wave arrive 3 at a time, 1.5 seconds apart, in front of where the player is looking, at places they can walk to. If the player falls into a pit, the same wave goes on once the player is back on the floor. If the enemies defeat the player, the Arena starts again from the wave after the last boss round the player got past. A defeat in wave 13, for example, starts again from wave 11.
 
+Each boss round has its boss and that boss's rivals. A visit to the Arena brings, in each boss round, either the boss or one of the rivals. The next visit brings others, so over many visits the player meets every one of them. A defeat keeps the same bosses, so the player meets the same boss again.
+
 The Enemies row chooses who the waves are.
 
 - **This game's enemies** are the enemies and bosses of KOTOR 1 or KOTOR 2.
@@ -267,7 +266,7 @@ The Enemies row chooses who the waves are.
 - **The Old Republic** sends the Republic soldiers, the Jedi and the Ebon Hawk's crew of that game, such as Carth Onasi, Bastila Shan, Atton Rand and Visas Marr.
 - **The Separatist droids, the clone troopers, the Rebel Alliance and the Galactic Empire** come from the films and need Movie Duels. Each of their fighters has its Movie Duels look, weapons and voice, and fires its gun as Movie Duels does. Each army has four bosses. Count Dooku and General Grievous fight in their own stances, and Mandalore fights with the Darksaber.
 
-With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era.
+With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. Its doors stand open, so every part of the map can be reached. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era.
 
 The difficulty mostly changes how many enemies the player faces. On Easy, every wave has 1 enemy fewer, and each enemy has 90% of its normal health. On Hard, every wave has 2 enemies more, and each enemy has 115% of its normal health. On Master, every wave has 4 enemies more, and each enemy has 130% of its normal health. A boss brings more escorts in the same way.
 
@@ -275,7 +274,7 @@ The difficulty mostly changes how many enemies the player faces. On Easy, every 
 
 A character drawn as Boba Fett, Jango Fett or one of Movie Duels' Mandalorians wears a jetpack. Jump, let go of the jump key, and press it again in the air to light it. While it burns, the movement keys fly the character the way it looks. Holding jump lifts the character, and holding crouch lowers it. With no key held, the character hovers. The jetpack burns for up to 6 seconds, and its fuel fills up again on the ground. It plays Movie Duels' flames and sounds, and it throws up dust over the ground.
 
-A character drawn as Boba Fett or Jango Fett also carries a wrist flamethrower in place of Force Lightning, as in Movie Duels. Holding the Force Lightning button sends out a stream of fire for up to 3 seconds. The fire burns every enemy in front of the character, about 4 meters out, and pushes them back a little.
+Every Mandalorian also carries a wrist flamethrower in place of Force Lightning, as in Movie Duels. These are Boba Fett, Jango Fett, Din Djarin, Bo-Katan Kryze, Sabine Wren, Paz Vizsla, the Armorer, the Death Watch warrior, Mandalore the Ultimate and Canderous Ordo in his Mandalore armour. Holding the Force Lightning button sends out a stream of fire for up to 3 seconds. The fire burns every enemy in front of the character, about 4 meters out, and pushes them back a little.
 
 ## Steam Deck and Linux
 
@@ -333,7 +332,7 @@ KJK plays these games from the copies you own:
 
 [KJK](https://github.com/kjk-engine/kjk) is made by **reclaimterrain**, who created it and wrote nearly all of it, with contributions from **Superd22**. KJK is what makes this mod possible. It is a complete fan engine that plays KOTOR, KOTOR II and Jedi Academy from your own copies, with KOTOR's worlds, story and menus and Jedi Academy's movement and lightsaber combat. Its co-op and its save system come from KJK too.
 
-This mod is built on KJK v0.25.0, with Movie Duels' features added on top. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
+This mod is built on KJK v0.25.0, with Movie Duels' features added on top. The mod's menus, such as Lightsaber Creation, the Arena page and the Player model page, are built on KJK's own graphics menu. KJK made that menu and its design. The mod's author built the mod's pages on it together with Claude, an AI, so that the mod fits into KJK seamlessly. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
 
 To understand how the original engines behave, KJK's authors read the open-source projects [OpenJK](https://github.com/JACoders/OpenJK), [reone](https://github.com/seedhartha/reone) and [xoreos](https://github.com/xoreos/xoreos). No code from them is included. `NOTICE.txt` says more.
 
