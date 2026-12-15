@@ -1,0 +1,136 @@
+# The fixes and features that must stay in every release of the mod.
+#
+# Do not delete this file. `release.py check` reads it from this folder. Each line names a
+# file in kjk-v0250 (kjk-v025 up to version 2.8), a word that file must
+# contain, and what that word stands for. When a fix or a feature is made, add a line for it. If a
+# release is built from code that lost one of these words, the check
+# reports it and nothing is packed.
+#
+# file | word | what it stands for
+
+crates/game/src/saber_catalog.rs | revan2 | Revan's second hilt in the hilt lists
+crates/ui/src/screens/saber_creator.rs | a_game_without_movie_duels_says_so | Lightsaber Creation says so when Movie Duels is missing
+crates/ui/src/layout_files.rs | BUILT_IN | Lightsaber Creation's built-in layout, so the menu opens from any folder
+crates/game/src/pad.rs | TAP_WOBBLE | The right-stick click changes the lightsaber style on a gamepad
+crates/vfs/src/discover.rs | proton_steam_roots | KJK's setup finds the games under Proton on the Steam Deck and Linux
+crates/ui/src/saber.rs | pub fn fits( | Hilts saved for the wrong kind of lightsaber are passed over
+crates/game/src/armory.rs | forged_fitting | The hilt chosen in Lightsaber Creation is the one the character holds
+crates/ui/src/saber.rs | [255, 63, 0] | The orange-red blade colour as in Movie Duels
+crates/game/src/scene.rs | core_frames | The animated cores of the Unstable and The Force Awakens blades
+crates/game/src/cast.rs | GALEN_GLA | Galen's skeleton for Movie Duels models that need it
+crates/game/src/cast.rs | pair_posed | Both arms aim forward with a pistol in each hand
+crates/game/src/blade_fx.rs | changed_from | Lightsaber Creation plays a newly chosen sound once
+crates/game/src/md_guns.rs | DC15S | Movie Duels' guns for Sith troopers and Republic soldiers
+crates/game/src/md_guns.rs | pub fn for_item( | Every gun and melee weapon is drawn with a Movie Duels model of its kind
+crates/game/src/md_guns.rs | magnaguard_staff2 | Sith troopers carry the yellow MagnaGuard staff and Republic soldiers the purple one
+crates/sim/src/combat/md_fire.rs | pub fn refire_ms | A gun taken from the weapon wheel fires at its Movie Duels gun's rate and speed
+crates/game/src/combat_fx.rs | fn md_bolt | A Movie Duels gun plays its own sound, muzzle flash, bolt and impact
+crates/game/src/scene.rs | BLADE_LIGHT_FULL_LENGTH | A short blade such as a MagnaGuard staff's tip lights only its surroundings
+crates/game/src/blade_fx.rs | fn voiced | A MagnaGuard staff plays its own switching on, hum and swings
+crates/sim/src/script/staff_troopers.rs | pub const STAFF | About half of the Sith troopers fight with the yellow MagnaGuard staff
+crates/game/src/wheel_view/weapons.rs | pub(super) const RINGS: usize = md_guns::RINGS.len() | The weapon wheel holds only the lightsabers and the Movie Duels guns, on four rings
+crates/game/src/viewer_ja.rs | pub fn base_first | Every Movie Duels gun plays its own firing sound, muzzle flash and impacts
+crates/game/src/shot_fx.rs | let beam = match md_gun | A gun that fires as the Movie Duels disruptor shows its beam, and a gun that fires bolts shows no KOTOR beam
+crates/game/src/play_view.rs | ease(&mut self.camera.sighting, readied) | With a gun readied the camera looks where the player aims, so bolts hit what the crosshair is on under low ceilings and near walls
+crates/loose_wear/src/model.rs | const PURE_FOOT_WEIGHT | Modded Jedi robes whose boots are joined to the robe, such as Stormie97's cloaked robes, no longer stretch the boots when the character moves
+crates/game/src/viewer_ja.rs | pub fn base_first_but | Every Movie Duels gun plays Movie Duels' own firing and impact sounds and effects, where Jedi Academy has older ones under the same names
+crates/game/src/cast.rs | ja_body: bool | A Movie Duels character holds a pistol out and a rifle at the hip as Movie Duels does, instead of a pistol pointing up and a rifle standing on end
+crates/game/src/weapons.rs | let movie_duels = model.name.starts_with | The Movie Duels DEMP2 is held facing forward instead of backwards
+crates/game/src/weapons.rs | const MUZZLE_SLICE | A Movie Duels gun's bolts and muzzle flash leave from the end of its barrel instead of from under the gun
+crates/sim/src/world/firing.rs | md_fire::trooper | Sith troopers fire Movie Duels E-11 bolts and Republic soldiers fire DC-15S bolts, at their old fire rate and damage
+crates/game/src/combat_fx.rs | a frame's wait would end them | A Movie Duels gun's bolt shows its colour, such as the blue of a clone trooper's bolt, instead of a plain white streak
+crates/sim/src/combat/md_fire.rs | pub fn npc_gun | Characters not played by anyone fire the Movie Duels gun they are drawn holding, at their old fire rate and damage
+crates/game/src/wheel_view/weapons.rs | Action::ArmLeft | Picking the pistol a character already holds on the weapon wheel puts a second one in its left hand
+crates/game/src/pistol_pair.rs | fn lent_frame | A character firing two pistols keeps both guns pointed forward instead of swinging them up and down at every shot
+crates/game/src/ja_face.rs | fn shut_eyes | Movie Duels characters blink every 4 to 8 seconds instead of staring with a fixed face
+crates/game/src/ja_face.rs | Mood::Fighting | A Movie Duels character frowns in a fight and in pain, looks alert in a conversation and smiles when it glances at a passing player
+crates/game/src/dialogue_view.rs | lip_shapes.0 = shapes | A Movie Duels character moves its mouth to the lip sync of its conversation lines
+crates/game/src/sound.rs | crate::ja_face::Voiced::of | A Movie Duels character opens its mouth as it shouts a battle cry, grunts in pain or says a taunt
+crates/game/src/cast.rs | figure.face(&mut posed | A dead Movie Duels character shows its dead face with its eyes shut
+crates/game/src/combat_fx.rs | fn clip_behind | A Movie Duels bolt starts at the gun's barrel. Its glowing lines no longer reach back through the shooter's body when it has just been fired
+crates/sim/src/combat/md_fire.rs | return (!guns.is_empty()).then_some(MdGun::Disruptor) | An enemy with a disruptor fires Movie Duels' disruptor shot, and its beam is drawn. An enemy with any other gun no longer fires disruptor shots that cannot be seen
+crates/game/src/armory.rs | let template = worn[slot].as_deref().unwrap_or("") | An enemy armed by a script holds and fires a Movie Duels gun, like every other enemy
+crates/asset_ja/src/angles.rs | SPINE_PITCH_SHARE | A Movie Duels character turns its head about half as far as before, and bends its back half as much when the view looks up or down
+crates/game/src/head_look.rs | TALK_ARC_DEG | A character in a conversation turns its head at most 35 degrees, at 100 degrees a second. A glance turns the head at most 30 degrees, at 60 degrees a second, and comes at most every 23 seconds
+crates/game/src/ja_face.rs | fn gesture_mood | A Movie Duels character's face matches its conversation line. It frowns on a forceful line, smiles on a laughing one, looks alert on a pleading one and frowns with lowered eyes on a sad one
+crates/game/src/arena_mode.rs | pub const LAST_WAVE | The main menu's Arena sends 20 waves of enemies, with a boss every fifth wave
+crates/sim/src/world/arena.rs | fn arrival_places | The Arena's enemies arrive at places near the player that they can walk to
+crates/sim/src/world/arena/prequel.rs | Guise | The Arena's four Movie Duels armies, with their Movie Duels looks, weapons and guns
+crates/sim/src/world/arena/kotor.rs | sith_empire | The Arena's Sith Empire and Old Republic armies
+crates/game/src/ja_map.rs | fn sky_of | Movie Duels' maps in the Arena, drawn with their own sky
+crates/game/src/viewer_ja.rs | fn from_view | A Movie Duels map's floor is drawn with its own texture, not its reflection
+crates/sim/src/motion/jetpack.rs | pub fn worn | Boba Fett, Jango Fett and the Mandalorians fly with a jetpack
+crates/sim/src/combat/flame.rs | pub fn worn | Boba Fett and Jango Fett burn enemies with a wrist flamethrower
+crates/sim/src/snapshot.rs | v0.25.0-rc.2-movie-duels-2.8 | Saves of mod versions 2.6 to 2.8 load on KJK v0.25.0
+crates/game/src/look_view.rs | fn offer_hilts | Lightsaber Creation lists the Movie Duels hilts on the main menu, before a game starts
+crates/game/src/arena_mode.rs | fn checkpoint | After a defeat, the Arena starts again from the wave after the last boss round
+crates/sim/src/world/arena.rs | fn arrival_places | Arena enemies arrive in front of where the player is looking
+crates/game/src/arena_mode.rs | fn prebake_map | The Arena's Movie Duels map is converted in the background on the main menu
+crates/game/src/ja_map.rs | struct Atlas | A Movie Duels map's lightmap pages are laid out in one texture, so it draws with fewer meshes
+crates/ui/src/screens/options.rs | fn chosen_saber | The Arena's Lightsaber row names the player's hilt and blade colour
+crates/game/src/saber_capsule.rs | CORE_OVER_GLOW | The Darksaber's black core is drawn over its glow, so the blade is not white
+crates/game/src/viewer.rs | ot_saberBlackCore | The Darksaber takes Movie Duels' black core of each blade style
+crates/game/src/viewer_ja.rs | a_shader_is_found_whatever_the_case_of_its_name | Movie Duels shaders with capital letters in their names are found
+crates/sim/src/combat/flame.rs | "dindjarin" | Every Mandalorian player model carries the wrist flamethrower
+crates/game/src/arena_mode.rs | fn boss_of | Each Arena boss round brings its boss or one of the boss's rivals
+crates/game/src/ja_map.rs | fn door_offset | The doors of Movie Duels maps stand open
+crates/game/src/saber_catalog.rs | starts_with("greevee") | General Grievous holds a lightsaber in each of his four hands
+crates/fmt_ja/src/ghoul2.rs | fn fit_old_humanoid | Models made for Jedi Outcast's skeleton, such as the Gungan Warrior and Jar Jar Binks, are no longer stretched
+crates/sim/src/skeleton/mod.rs | pub const REVERSE_GRIP_DEG | Ahsoka Tano holds both lightsabers in a reverse grip, and her blades hit where they are drawn
+crates/game/src/weapons.rs | kit.reverse_grip() | The hilts of a character with a reverse grip are drawn turned in the hands
+crates/sim/src/motion/jetpack.rs | pub fn pilot | An enemy or companion with a jetpack flies to a far target and lands near it, such as Pre Vizsla in the Arena
+crates/game/src/look_view.rs | fn send_guises | A companion drawn as a Movie Duels Mandalorian wears that character's jetpack and flamethrower in the story
+crates/sim/src/motion/jetpack.rs | KOTOR_WEARERS | KOTOR's own Mandalorians fly with their jetpacks
+crates/sim/src/motion/jetpack.rs | "canderous_mando" | Sabine Wren and Canderous Ordo wear a jetpack
+crates/game/src/cast.rs | NPC_GUN_PITCH | Gunmen stand upright while they shoot, as in Movie Duels, and do not bend over their pistols
+crates/sim/src/combat/flame.rs | pub fn aim | The wrist flamethrower fires the way its wearer faces, not into the floor
+crates/game/src/ja_voices.rs | fn folders_of | A character whose Movie Duels voice folder is empty speaks with the voice its model names, such as Duchess Satine and Canderous Ordo
+crates/game/src/ja_voices.rs | "jango_bf2" | Jango Fett no longer speaks with Boba Fett's recordings
+crates/game/src/ja_voices.rs | Says::Deflect | Movie Duels characters call out now and then as they deflect blaster bolts
+crates/game/src/ja_acting.rs | fn ja_sequence | Movie Duels characters play cutscene and conversation animations, such as talking and kneeling
+crates/game/src/arena_mode.rs | fn rest_after | The Arena gives back health and Force points after each cleared wave
+crates/game/src/viewer_ja.rs | fn image_candidates | Model textures named with two extensions are found, so no part of Ahsoka Tano's or Qimir's models is invisible
+crates/game/src/odyssey.wesl | fn facing | The inside of capes, hoods and robes is lit from the side the player sees
+crates/game/src/combat_fx.rs | DEFLECT_EFFECT | A deflected blaster bolt plays Movie Duels' deflect sparks and sound
+crates/game/src/blade_fx.rs | own_clash | A MagnaGuard's electrostaff clashes with its own Movie Duels sound, not a sword's
+crates/game/src/target_view.rs | fn arena_name | The Arena's target box shows a Movie Duels enemy's own name, such as Pre Vizsla, instead of the KOTOR character it stands in for
+crates/sim/src/world/bars.rs | fighting.0.gear.flamer | A party member wearing a Mandalorian flamethrower gets the flamethrower on the action bar
+crates/sim/src/world/movement.rs | let kotor_jet | The player can fly with a jetpack while controlling one of KOTOR's own Mandalorians
+crates/game/src/armory.rs | !dual | A character with a weapon in each hand, such as Hanharr, holds two swords instead of two MagnaGuard staffs
+crates/game/src/md_gun_fx.rs | pub fn bolt | Enemies of the Sith side fire red blaster bolts, and the player, the party, their allies and the Republic fire blue ones
+crates/game/src/md_guns.rs | fn borrowed | NPCs with heavy pistols and hold-out pistols carry more different Movie Duels pistol models
+crates/sim/src/combat/md_fire.rs | pub fn held_key | Each NPC picks their own Movie Duels gun model, so three Mandalorians of the same kind no longer hold the same rifle
+crates/game/src/md_jetpack.rs | pub fn hang | KOTOR's own Mandalorians wear a steel grey jetpack on their backs, unless a mod already gives their bodies one
+crates/game/src/md_jetpack.rs | pub fn nozzles | Jet flames come out of the tanks of a KOTOR Mandalorian's jetpack while the Mandalorian flies
+crates/game/src/weapons.rs | fn grip | A Jedi Academy hilt chosen for KOTOR's lightsabers, such as Count Dooku's, is held by its handle instead of its emitter
+crates/game/src/saber_catalog.rs | by_origin | Curved hilts, such as Count Dooku's, and Movie Duels melee weapons, such as the droid vibrosword, are held the way Movie Duels holds them
+crates/game/src/weapons.rs | CURVED_FROM | A curved hilt chosen for the player's lightsaber is held by its handle, below the bend, as in Movie Duels
+crates/game/src/armory.rs | GRIEVOUS_HILTS | A character drawn as General Grievous always holds Grievous' own hilts on every lightsaber they carry
+crates/game/src/play_view.rs | fn hide_unarmed | An Arena enemy appears only once their weapons are ready, so General Grievous arrives with his lightsabers in his hands
+crates/sim/src/world/arena/prequel.rs | pub fn uses_force | General Grievous, Pre Vizsla, the MagnaGuards and the Royal Guards no longer use Force powers, because they are not Force users
+crates/game/src/saber_catalog.rs | pub(crate) fn curved_hold | Curved hilts, such as Count Dooku's and Asajj Ventress', are held with the handle in the fist and the pommel below it, so the blade leaves the bend at an angle as in the films
+crates/sim/src/world/arena/prequel.rs | pub fn galen | Both Ahsoka Tanos, Galen Marek and Lord Starkiller fight in the Arena with Galen Marek's moves, and Ahsoka holds her two lightsabers in a reverse grip
+crates/game/src/look_view.rs | galen_models | A companion drawn as a character with Galen Marek's skeleton, such as Ahsoka Tano, fights with his moves, as the player does
+crates/game/src/cast.rs | motion_flags::GALEN | A character who fights with Galen Marek's moves is drawn holding their lightsabers his way
+crates/game/src/cast.rs | fn upright | A character who shoots stands up straight, as they do without a gun, instead of leaning back from the hips
+crates/game/src/weapons.rs | MD_GUN_FORWARD | A KOTOR character holds a Movie Duels gun with its handle in the fist, instead of with the fingers around the front of the trigger guard
+crates/game/src/cast.rs | fn stand_upright | A character who aims a gun to the side of where their legs face no longer bends sideways at the waist
+crates/game/src/armory.rs | Every surface KOTOR's files lack | A lightsaber with a Movie Duels hilt that comes from the shared model cache, such as the dead Jedi Master's on Korriban, now shows its hilt texture
+crates/game/src/md_gun_fx.rs | snapshot.in_party(entity) | The player and the companions fire their guns' own bolt colours, and only other friendly and hostile characters fire the team colours
+crates/ui/src/screens/character_creator.rs | CharacterCreator | The character creator builds the player's body from Movie Duels' heads, torsos and legs, with a colour for the robes and clothes
+crates/game/src/ja_character.rs | skin_tint | A look built in the character creator carries its colour as a #RRGGBB part of its skin name
+crates/game/src/viewer_ja.rs | lightingDiffuseEntity | Textures whose shader takes the character's colour are drawn in the colour chosen in the character creator
+crates/ui/src/screens/chargen.rs | character_creator::SCREEN | Character creation opens the character creator after the portrait is accepted, when Movie Duels is installed
+crates/ui/src/screens/player_models.rs | Line::Head | The Player model page has a Head row that changes the head of a character made in character creation, or the KOTOR face, and keeps the rest of the look. Character creation itself opens only at the start of a new game
+crates/game/src/ja_character.rs | const OUTFITS | The character creator offers Movie Duels outfits as whole looks on its Outfit row, grouped as the Jedi Order, the Sith, the Old Republic, the clone army, the Empire, the Rebellion, the Mandalorians and the droids, such as the KOTOR robes of Jolee Bindo and the 212th clone armour
+crates/asset_odyssey/src/creature.rs | pub fn outfits | The character creator offers a KOTOR face every look of the campaign's body armour, including armour that KOTOR mods add
+crates/game/src/installs.rs | fn lend_other_bodies | The character creator can dress a KOTOR 1 face in KOTOR 2's clothes and robes, and a KOTOR 2 face in KOTOR 1's
+crates/game/src/ja_character.rs | fn female_voice | The character creator reads a Movie Duels body's sex from the last word of its sounds.cfg
+crates/game/src/play_view.rs | fn pose_own_held | A body chosen while the game is paused under a menu stands posed, not in a T-pose
+crates/asset_odyssey/src/creature.rs | fn borrowed_files | KOTOR 2's robes worn in KOTOR 1 show on every build of body, such as the Jedi Knight robe on a large man
+crates/game/src/ja_character.rs | fn posed | The character creator offers the robes of Movie Duels characters on their own copies of the skeleton, such as Revan, Kreia and Palpatine
+crates/game/src/ja_character.rs | pub fn robed | A character made in the character creator can wear a robe from a Movie Duels character, such as Obi-Wan Kenobi's hooded robe or Darth Sidious's Sith robe, and keeps the head chosen for it
+crates/ui/src/screens/character_creator.rs | ROBE_ROW | The character creator has a Robe row with the robes of Movie Duels' Jedi first and then the Sith's, and the robe stays on when the head or body style changes
+crates/game/src/md_gun_fx.rs | fn jedi_academy_own | The TL-50 fires as in Jedi Academy, with its yellow slugs, muzzle flash, hit effects and firing sound
+crates/game/src/ja_acting.rs | "nodyes" | Movie Duels characters nod, shake their heads, shrug and point in conversations
+crates/asset_ja/src/rig.rs | pub struct OnJa | Movie Duels characters act out staged cutscenes, such as waking up in the Taris apartment
