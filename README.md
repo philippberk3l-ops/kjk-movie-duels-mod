@@ -214,6 +214,22 @@ Bolts and the muzzle flash leave from the end of the barrel. With a gun readied,
 
 Sith troopers carry Movie Duels' E-11 blaster, and Republic soldiers carry its DC-15S. About half of the Sith troopers fight with the yellow MagnaGuard electrostaff instead, and Republic soldiers can carry the purple one. A MagnaGuard staff plays its own sounds when it switches on, hums and swings.
 
+#### Choosing which weapons are swapped
+
+The Weapon models row on the combat options page chooses which weapons are drawn with Movie Duels models. Use it if you prefer the game's own weapons, or if you play with another mod that replaces KOTOR's weapon models.
+
+- **Movie Duels** swaps every gun and melee weapon. It is the default.
+- **Movie Duels guns** swaps only the guns. Melee weapons keep the game's own models.
+- **Movie Duels melee** swaps only the melee weapons. Guns keep the game's own models.
+- **Troopers only** gives Movie Duels guns and staffs to Sith troopers and Republic soldiers alone. Every other character keeps the game's own models.
+- **Original** keeps the game's own model for every weapon. If you play with a mod that replaces those models, its models are shown.
+
+The change takes effect at once, without loading a save. A weapon that you pick on the [weapon wheel](#weapon-wheel) always keeps its Movie Duels model, and so do the weapons of the Arena's Movie Duels armies. Only the model changes. A character still fires with the same shots and sounds.
+
+![Sith troopers raid Taris' Upper City with Weapon models at Movie Duels. The troopers hold E-11 blasters, and the player holds a Movie Duels pistol](screenshots/weapon-models-all.jpg)
+
+![The same raid with Weapon models at Original. The troopers and the player hold the game's own blasters](screenshots/weapon-models-kotor.jpg)
+
 ### Weapon wheel
 
 The weapon wheel holds the lightsabers and the Movie Duels guns. Hold Caps Lock to open it. The wheel stays open for as long as you hold the key. You can change the key in the key mapping options, where it is called "Weapon wheel".
