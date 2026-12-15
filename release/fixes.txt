@@ -134,3 +134,5 @@ crates/ui/src/screens/character_creator.rs | ROBE_ROW | The character creator ha
 crates/game/src/md_gun_fx.rs | fn jedi_academy_own | The TL-50 fires as in Jedi Academy, with its yellow slugs, muzzle flash, hit effects and firing sound
 crates/game/src/ja_acting.rs | "nodyes" | Movie Duels characters nod, shake their heads, shrug and point in conversations
 crates/asset_ja/src/rig.rs | pub struct OnJa | Movie Duels characters act out staged cutscenes, such as waking up in the Taris apartment
+crates/game/src/md_guns.rs | pub enum WeaponModels | The options' Weapon models choose which weapons are drawn with Movie Duels models
+crates/ui/src/screens/options.rs | game.weapon_models | The Weapon models row on the combat options page
