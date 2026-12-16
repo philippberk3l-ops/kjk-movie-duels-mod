@@ -47,18 +47,26 @@ MOD_REPO = Path(__file__).resolve().parent.parent
 WORK = MOD_REPO.parent
 RELEASES = WORK / "releases"
 INSTALLERS = MOD_REPO / "installer"
-# Version 2.9 moved the engine to KJK v0.25.0 in a folder and branch of its
-# own, so the older kjk-v025 folder keeps its branch.
-ENGINE = WORK / "kjk-v0250"
-BRANCH = "movie-duels-v0250"
+# Each KJK version gets an engine folder and branch of its own, so the older
+# folders keep their branches. Version 2.9 moved to KJK v0.25.0, and the
+# release after 3.0 moves to KJK v0.26.0.
+ENGINE = WORK / "kjk-v0260"
+BRANCH = "movie-duels-v0260"
 # The release build has a target folder of its own, so builds that other
 # work starts in kjk-v023's target folder never overwrite its kjk.exe.
 TARGET = ENGINE / "target"
 DIST_EXE = TARGET / "dist" / "kjk.exe"
 BUILD_LOG = RELEASES / "build.log"
 FIXES = MOD_REPO / "release" / "fixes.txt"
-# Without --no-default-features, kjk.exe asks for steam_api64.dll.
-BUILD = ["cargo", "build", "--profile", "dist", "-p", "launcher", "--no-default-features", "--features", "fsr"]
+# Without --no-default-features, kjk.exe asks for steam_api64.dll. Since KJK
+# v0.26.0 the combat modes are features of their own, so the build names
+# them. These are the features of KJK's own players' build without Steam:
+# combat-action is the real-time combat, combat-rtwp the classic KOTOR
+# combat mode, relay the online play through KJK's relay, wasm-mods the mods
+# KJK loads as WebAssembly, and editor_tools the level editor's bake and try
+# buttons. Without combat-action, kjk.exe has no real-time combat at all.
+FEATURES = ["fsr", "combat-action", "combat-rtwp", "relay", "wasm-mods", "editor_tools"]
+BUILD = ["cargo", "build", "--profile", "dist", "-p", "launcher", "--no-default-features", "--features", ",".join(FEATURES)]
 # About how long a release build takes, for "status".
 BUILD_MINUTES = 40
 
@@ -324,8 +332,14 @@ def check(version, kjk):
     # must be the KJK version the release names. It is run from an empty
     # folder, as on a player's first start.
     exe = folder / "kjk.exe"
-    if b"steam_api64" in exe.read_bytes():
+    program = exe.read_bytes()
+    if b"steam_api64" in program:
         bad("kjk.exe names steam_api64.dll. Build it with --no-default-features.")
+    # A build with real-time combat names the combat_action crate's source
+    # files in its error messages. A build without it has no real-time
+    # combat at all.
+    if b"combat_action" not in program:
+        bad(f"kjk.exe has no real-time combat. Build it with --features {','.join(FEATURES)}.")
     with tempfile.TemporaryDirectory() as empty:
         try:
             done = subprocess.run([str(exe), "--version"], cwd=empty, capture_output=True, text=True, timeout=60)
