@@ -14,6 +14,7 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 - **[Lightsaber sounds](#lightsaber-sounds).** Every hilt sounds as it does in Movie Duels. The sounds of more than 60 Movie Duels characters can be given to any hilt.
 - **[Melee weapons](#lightsaber-creation).** Movie Duels' daggers, vibroswords, batons and staffs, with their own sounds. Electric weapons such as the MagnaGuard staff crackle with lightning.
 - **[Stances](#stances).** 21 Movie Duels lightsaber stances, among them Darth Vader, Luke Skywalker, Count Dooku, Darth Maul, Yoda and Galen Marek. Each party member can have a stance for each of five slots.
+- **[Character creation](#character-creation).** A new game opens a character creator. Build your character from Movie Duels' heads, torsos, legs and colours, and put a Movie Duels character's robe over it.
 - **[Player models](#player-models).** Your character and each companion can be drawn as any character of Movie Duels' character select. General Grievous fights with four lightsabers.
 - **[Voices and taunts](#voices-and-taunts).** A character drawn as a Movie Duels model speaks with that character's voice. It shouts battle cries, cries out in pain, and taunts when you press O.
 - **[Faces and head turning](#faces-and-head-turning).** Movie Duels characters blink, frown, smile and move their mouths when they speak. Their heads turn calmly.
@@ -28,22 +29,31 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (48 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 3.0 is built on KJK v0.25.0. Saves made with versions 2.0 to 2.9 load in version 3.0. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 3.1 is built on KJK v0.26.0-rc.1, the newest version KJK has published. Saves made with versions 2.0 to 3.0 load in version 3.1. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### New in version 3.0
+### New in version 3.1
 
-- The Darksaber is drawn as Movie Duels draws it. Its blade is black with a thin white edge on each side, inside a pale glow. Each blade style gives it Movie Duels' black core of that style.
-- Every Mandalorian player model carries the wrist flamethrower, not only Boba Fett and Jango Fett. This includes Din Djarin, Bo-Katan Kryze, Sabine Wren, Paz Vizsla, Mandalore the Ultimate and Canderous Ordo in his Mandalore armour.
-- Each boss round of the Arena brings its boss or one of the boss's rivals, so each visit to the Arena brings other bosses.
-- The doors of Movie Duels' maps stand open, so every part of a map can be reached.
-- The Arena page, Lightsaber Creation and the Player model page are now built on KJK's own graphics menu, so the mod fits into KJK more seamlessly. KJK made that menu. The mod's author rebuilt the mod's pages on it together with Claude, an AI. During play, they open in the game on a datapad beside your character. The Fullscreen button shows them as a full page instead, and View in Game brings the datapad back.
+- The mod runs on KJK v0.26.0-rc.1. The options' Gameplay page has KJK's new Combat Mode page, with Jedi Academy's real-time combat, KJK's Advanced combat, and Classic KOTOR, the original games' combat in real time with pause.
+- In multiplayer, the other players see the lightsabers a player forged in Lightsaber Creation, with their hilts and colours. Guests see the host's companions with the looks the host chose for them. Each player needs Movie Duels installed to see the other players' Movie Duels choices.
+- On a controller, holding LB and pressing RB opens the weapon wheel.
+- A new game opens a character creator. The player builds their character from Movie Duels' heads, torsos, legs and colours, and can put a Movie Duels character's robe over it, such as Obi-Wan Kenobi's hooded robe or Darth Sidious' Sith robe. A KOTOR face can wear any armour look, and also the robes of the other KOTOR game. The Player model page has a Head row.
+- Every Mandalorian with a jetpack can fly in the story, not only the Arena's enemies. KOTOR's own Mandalorians wear a steel grey jetpack, Jedi Academy's jetpack recoloured to match their armour.
+- Curved hilts, such as Count Dooku's, lie in the fist, and the blade leaves the bend at an angle, as in the films. Ahsoka Tano holds her two lightsabers in a reverse grip. Both Ahsoka Tanos, Galen Marek and Lord Starkiller fight with Galen Marek's moves.
+- A character with a gun stands straight while they shoot and holds a Movie Duels pistol by its handle. NPCs carry many more different Movie Duels guns.
+- Enemies fire red blaster bolts, and other friendly characters fire blue ones. The player and the companions keep their guns' own Movie Duels bolts.
+- Movie Duels characters talk, kneel and bow in cutscenes and conversations.
+- General Grievous, Pre Vizsla, the MagnaGuards and the Royal Guards no longer use Force powers, because they are not Force users.
+- The Arena gives back 25% of the player's health and 35% of their Force points after each cleared wave, and all of both after a boss.
 
-### Fixed in version 3.0
+### Fixed in version 3.1
 
-- The Darksaber looked like a white blade. Its black core is now drawn over its glow.
-- The game did not find Movie Duels' shaders whose names have capital letters. A New Hope's blade cores and the Darksaber's black core for A New Hope and The Empire Strikes Back now show.
+- Jango Fett spoke with Boba Fett's recordings. He now speaks with his own.
+- Parts of Ahsoka Tano's and Qimir's models were invisible. The game now finds their textures.
+- Older Jedi Outcast models, such as Admiral Ackbar and Jar Jar Binks, were stretched. They are now fitted to Jedi Academy's skeleton.
+- A Movie Duels hilt on some lightsabers, such as the dead Jedi Master's on Korriban in KOTOR 2, was drawn without its texture.
+- A body chosen while a menu paused the game stood with its arms out. It now stands in its pose.
 
-The [version 3.0 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.0) describes every change. What versions 2.0 to 2.9 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The [version 3.1 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.1) describes every change. What versions 2.0 to 3.0 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
@@ -79,7 +89,7 @@ On the Steam Deck or Linux:
 
 ### If you already play KJK
 
-This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.25.0. Saves made with KJK v0.24.0, v0.24.1, the v0.25.0 test builds and v0.25.0 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK itself. Saves made with a newer KJK may use a newer format that the mod cannot open.
+This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.26.0-rc.1. Saves made with KJK v0.24.0, v0.24.1, v0.25.0 and v0.26.0-rc.1 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK itself. Saves made with a newer KJK may use a newer format that the mod cannot open.
 
 The mod and the official KJK are kept apart. The mod is installed in `%LOCALAPPDATA%\Programs\KJK-Movie-Duels`, and it keeps its saves and settings in `%APPDATA%\kjk-movie-duels`. The official KJK keeps its own in `%APPDATA%\kjk`. The mod never loads or changes the official KJK's saves, and the official KJK never sees the mod's saves.
 
@@ -89,13 +99,13 @@ Versions 2.0 to 2.5 were installed into the official KJK's folder, and kept the 
 
 **Saves made with version 1.0 of this mod do not load in version 2.0 or later.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-The mod includes everything KJK v0.25.0 has. It does not include what KJK adds after that. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
+The mod includes everything KJK v0.26.0-rc.1 has. It does not include what KJK adds after that. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
 
 ### The kjk launcher
 
 The [kjk launcher](https://github.com/kjk-engine/kjk-launcher/releases/latest) is an optional program, downloaded on its own. It installs the official KJK and keeps it up to date. The launcher downloads only the official KJK releases, and they do not include the mod. So the mod's installer adds the mod to the launcher itself.
 
-If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.25.0-movie-duels.3.0. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
+If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.1. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
 
 The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Movie Duels" shortcut still starts the mod, with or without the launcher.
 
@@ -162,6 +172,16 @@ A character drawn as one of Galen Marek's models fights with his own animations,
 
 In a fight, a box beside your portrait shows the saber style in use while you hold a lightsaber.
 
+### Character creation
+
+A new game opens a character creator after the portrait step, as Movie Duels' own character creation does. The player chooses a species, a sex, a body style, a head, a torso, legs and a colour. The species are Movie Duels' humans, Twi'leks, Zabraks, Kel Dor, Rodians and Nikto. The colour tints the robes and clothes.
+
+The Robe row puts a Movie Duels character's robe over the body. The character keeps the head chosen for it, and the robe takes the place of the torso and the legs. There are 173 Jedi robes and 52 Sith robes, such as Obi-Wan Kenobi's hooded robe and Darth Sidious' Sith robe.
+
+The Species row also lists whole Movie Duels outfits, such as Jolee Bindo's KOTOR robes, clone trooper armour and Death Watch armour. KOTOR lists the campaign's own player faces. A face can wear any armour look of the campaign, and also the robes and clothes of the other KOTOR game.
+
+After the start, the Player model page's Head row changes the head of the character, and keeps the rest of the look.
+
 ### Player models
 
 The Player model page draws your own character or any companion as another model. You can choose one of the campaign's player faces, or any character of Movie Duels' character select, era by era. A companion keeps their model through area changes and saves. Armour and helmets are drawn solid, as in Movie Duels. A Movie Duels character holds a pistol out in front and a rifle at the hip, as Movie Duels does. With a blaster pistol in each hand, the character holds and fires both in Movie Duels' own two-pistol poses.
@@ -206,7 +226,7 @@ Heads turn calmly. A Movie Duels character's head follows the camera at most 12 
 
 Every gun in KOTOR 1 and KOTOR 2 is drawn with a Movie Duels model of its kind. A blaster pistol becomes one of Movie Duels' pistols, and a blaster rifle becomes one of its rifles. This counts for your character, the party and every enemy, including enemies that a script hands a weapon during a scene.
 
-A Movie Duels gun plays its own firing sound, muzzle flash, bolt and impact. Each bolt has its own colour, such as the blue bolt of a clone trooper's rifle. An enemy with a disruptor fires Movie Duels' disruptor shot, and its beam is drawn. For enemies, only the look and the sound change. Each enemy keeps the fire rate and the damage that KOTOR gives its weapon.
+A Movie Duels gun plays its own firing sound, muzzle flash, bolt and impact. Plain blaster bolts take their shooter's side. In the story, enemies fire red bolts, and your side fires blue ones. An enemy with a disruptor fires Movie Duels' disruptor shot, and its beam is drawn. For enemies, only the look and the sound change. Each enemy keeps the fire rate and the damage that KOTOR gives its weapon.
 
 A gun that you take from the [weapon wheel](#weapon-wheel) fires at the rate and speed of its Movie Duels gun. The damage of each shot still comes from a KOTOR weapon of the same kind, so a gun that fires twice as fast deals half the damage with each shot. Its second fire mode is not used.
 
@@ -288,7 +308,7 @@ The difficulty mostly changes how many enemies the player faces. On Easy, every 
 
 ### Jetpacks and the flamethrower
 
-A character drawn as Boba Fett, Jango Fett or one of Movie Duels' Mandalorians wears a jetpack. Jump, let go of the jump key, and press it again in the air to light it. While it burns, the movement keys fly the character the way it looks. Holding jump lifts the character, and holding crouch lowers it. With no key held, the character hovers. The jetpack burns for up to 6 seconds, and its fuel fills up again on the ground. It plays Movie Duels' flames and sounds, and it throws up dust over the ground.
+A character drawn as Boba Fett, Jango Fett or one of Movie Duels' Mandalorians wears a jetpack. KOTOR's own Mandalorians wear one too, in steel grey, and every Mandalorian with a jetpack can fly in the story as well as in the Arena. Jump, let go of the jump key, and press it again in the air to light it. While it burns, the movement keys fly the character the way it looks. Holding jump lifts the character, and holding crouch lowers it. With no key held, the character hovers. The jetpack burns for up to 6 seconds, and its fuel fills up again on the ground. It plays Movie Duels' flames and sounds, and it throws up dust over the ground.
 
 Every Mandalorian also carries a wrist flamethrower in place of Force Lightning, as in Movie Duels. These are Boba Fett, Jango Fett, Din Djarin, Bo-Katan Kryze, Sabine Wren, Paz Vizsla, the Armorer, the Death Watch warrior, Mandalore the Ultimate and Canderous Ordo in his Mandalore armour. Holding the Force Lightning button sends out a stream of fire for up to 3 seconds. The fire burns every enemy in front of the character, about 4 meters out, and pushes them back a little.
 
@@ -348,7 +368,7 @@ KJK plays these games from the copies you own:
 
 [KJK](https://github.com/kjk-engine/kjk) is made by **reclaimterrain**, who created it and wrote nearly all of it, with contributions from **Superd22**. KJK is what makes this mod possible. It is a complete fan engine that plays KOTOR, KOTOR II and Jedi Academy from your own copies, with KOTOR's worlds, story and menus and Jedi Academy's movement and lightsaber combat. Its co-op and its save system come from KJK too.
 
-This mod is built on KJK v0.25.0, with Movie Duels' features added on top. The mod's menus, such as Lightsaber Creation, the Arena page and the Player model page, are built on KJK's own graphics menu. KJK made that menu and its design. The mod's author built the mod's pages on it together with Claude, an AI, so that the mod fits into KJK seamlessly. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
+This mod is built on KJK v0.26.0-rc.1, with Movie Duels' features added on top. The mod's menus, such as Lightsaber Creation, character creation, the Arena page and the Player model page, are built on KJK's own graphics menu. KJK made that menu and its design. The mod's author built the mod's pages on it together with Claude, an AI, so that the mod fits into KJK seamlessly. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
 
 To understand how the original engines behave, KJK's authors read the open-source projects [OpenJK](https://github.com/JACoders/OpenJK), [reone](https://github.com/seedhartha/reone) and [xoreos](https://github.com/xoreos/xoreos). No code from them is included. `NOTICE.txt` says more.
 
