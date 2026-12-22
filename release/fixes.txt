@@ -142,3 +142,5 @@ crates/sim/src/action.rs | Choices(std::collections::BTreeMap<String, String>) |
 crates/game/src/pad.rs | (Action::WeaponWheel, shifted(RB)) | On a controller, LB held with RB opens the weapon wheel
 crates/combat_action/src/sabers.rs | fn lock_skill | An enemy that the Era conversion gives a double-bladed lightsaber or a second lightsaber is about as strong as the enemy KOTOR made, and no longer loses nearly every saber lock
 crates/sim_world/src/combat/picks.rs | pub own_arms | The game remembers which lightsabers KOTOR gave an enemy before the Era conversion changed them
+crates/sim/src/snapshot.rs | v0.26.0-rc.1-movie-duels-3.1 | Saves of the mod's version 3.1 load exactly. After each release, add its save numbers to PRERELEASES when the next KJK version gives them to other changes
+crates/sim/src/save.rs | prerelease.map_or(u32::MAX | Saves of the mod's versions 2.6 to 3.0 load exactly

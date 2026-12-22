@@ -102,6 +102,7 @@ Only with the user's go-ahead, run it again with `--confirmed`. It commits every
 - `install.sh` has no syntax errors.
 - `install.ps1` names the right launcher version and a release date.
 - `README.txt` is plain ASCII with lines of at most 79 characters. It names this version, the KJK version and the launcher version, and it keeps the Steam Deck path with its backslash.
+- A save that the last published version of the mod wrote loads exactly, not only its story. Test this with `kjk.exe save migrate --out NEW.kjkv OLD.kjkv` before the final build. If it fails, add the published version to `PRERELEASES` in `crates/sim/src/snapshot.rs`.
 - `kjk.exe` is the one the last build made. It does not name `steam_api64.dll`, and run from an empty folder, it reports the right KJK version.
 - The release notes and the Discord post have no titles with colons and no leftover TODO. The notes name the KJK version, and the post links to this release.
 - The mod repository's README names the KJK version.
