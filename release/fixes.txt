@@ -133,7 +133,7 @@ crates/game/src/ja_character.rs | pub fn robed | A character made in the charact
 crates/ui/src/screens/character_creator.rs | ROBE_ROW | The character creator has a Robe row with the robes of Movie Duels' Jedi first and then the Sith's, and the robe stays on when the head or body style changes
 crates/game/src/md_gun_fx.rs | fn jedi_academy_own | The TL-50 fires as in Jedi Academy, with its yellow slugs, muzzle flash, hit effects and firing sound
 crates/game/src/ja_acting.rs | "nodyes" | Movie Duels characters nod, shake their heads, shrug and point in conversations
-crates/asset_ja/src/rig.rs | pub struct OnJa | Movie Duels characters act out staged cutscenes, such as waking up in the Taris apartment
+crates/game/src/play_view.rs | on_ja::OnJa | Movie Duels characters act out staged cutscenes, such as waking up in the Taris apartment
 crates/game/src/md_guns.rs | pub enum WeaponModels | The options' Weapon models choose which weapons are drawn with Movie Duels models
 crates/ui/src/screens/options.rs | game.weapon_models | The Weapon models row on the combat options page
 crates/game_render/src/saber_capsule.wesl | alpha = texel.a * smoothstep(back, 0.0, along_x) | The lightsaber shader compiles on KJK v0.26, so dark blades are drawn
@@ -144,3 +144,9 @@ crates/combat_action/src/sabers.rs | fn lock_skill | An enemy that the Era conve
 crates/sim_world/src/combat/picks.rs | pub own_arms | The game remembers which lightsabers KOTOR gave an enemy before the Era conversion changed them
 crates/sim/src/snapshot.rs | v0.26.0-rc.1-movie-duels-3.1 | Saves of the mod's version 3.1 load exactly. After each release, add its save numbers to PRERELEASES when the next KJK version gives them to other changes
 crates/sim/src/save.rs | prerelease.map_or(u32::MAX | Saves of the mod's versions 2.6 to 3.0 load exactly
+crates/asset_ja/src/on_ja.rs | pub struct OnJa | KOTOR's animations play on Movie Duels characters with the feet, the hands and the weapons where KOTOR puts them
+crates/game/src/kotor_on_ja.rs | pub struct Moves | A player drawn as a Movie Duels character plays KOTOR's own animations
+crates/game/src/era_text.rs | pub fn told | The conversations, the journal and the names speak of the era while the Era conversion is on
+crates/game/src/conversion.rs | unique_trask | Trask Ulgo becomes a character of each era
+crates/game/src/era_text.rs | const FRIENDS | A companion drawn as a character of the era takes that character's name in the text
+crates/game/src/conversion.rs | is("unique_darth_malak") | Darth Malak and Darth Revan are converted in the cutscenes too
