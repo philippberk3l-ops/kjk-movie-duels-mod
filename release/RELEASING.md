@@ -11,7 +11,7 @@ The update process is part of the mod's Git repository. This file, `release.py` 
 Three folders lie side by side in the work folder, and the script finds them from its own place:
 
 - **`kjk-movie-duels-mod`** is this repository. It holds the installers, the README players see on GitHub, and this `release` folder.
-- **`kjk-v0260`** is the engine, on the branch `movie-duels-v0260`. It is never pushed.
+- **`kjk-rc3`** is the engine, on the branch `movie-duels-v026-rc3`. It is never pushed.
 - **`releases`** holds one `v*` folder for each version, with its zip, `kjk.exe`, README, release notes, Discord post and commit message. It is not part of the repository, because the zips and `kjk.exe` are too large for Git. The older release folders hold the files that `release.py prepare` copies into a new release. Clean-ups of disk space must leave the whole `releases` folder in place.
 
 The examples use mod version 2.8 on KJK v0.25.0. Put in the real numbers. Every command is run in this `release` folder.
@@ -26,7 +26,7 @@ This makes the folder `releases/v2.8` in the work folder. It copies the license 
 
 ## 2. Start the release build
 
-Commit the engine's changes in `kjk-v0260` on the branch `movie-duels-v0260` first. The release after 3.0 moves the engine there, on KJK v0.26.0-rc.1. The folder `kjk-v0250` and its branch `movie-duels-v0250` hold versions 2.9 and 3.0. The older `kjk-v025` folder and its branch `movie-duels-v025` hold the versions up to 2.8.
+Commit the engine's changes in `kjk-rc3` on the branch `movie-duels-v026-rc3` first. It is built on KJK v0.26.0-rc.3. The folder `kjk-v0260` and its branch `movie-duels-v0260` hold version 3.1, on KJK v0.26.0-rc.1. The folder `kjk-v0250` and its branch `movie-duels-v0250` hold versions 2.9 and 3.0. The older `kjk-v025` folder and its branch `movie-duels-v025` hold the versions up to 2.8.
 
 Since KJK v0.26.0 the combat modes are features of their own. The release build turns on real-time combat, the classic KOTOR combat mode, the relay for online play, WebAssembly mods and the level editor's tools. The check step refuses a kjk.exe without real-time combat. Then:
 
