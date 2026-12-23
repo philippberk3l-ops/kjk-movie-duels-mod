@@ -160,3 +160,6 @@ crates/game/src/shots.rs | pub fn bolts_gun( | The muzzle flash and the sound of
 crates/game/src/md_guns.rs | pub const SBD_BLASTER | Super battle droids only fire the blasters in their arms
 crates/asset_ja/src/refit.rs | pub fn stiff( | Astromech droids, gonk droids, probe droids and interrogator droids stand or hover as one piece
 crates/game/src/conversion.rs | is("sith_male_") | The pale Sith officers on the bridges of starships are converted
+crates/game/src/conversion.rs | fn everyone_lives_in_the_era | Everyone in the Era conversion lived in the era they are shown in
+crates/game/src/conversion/tsl.rs | fn tagged( | KOTOR 2 companions are converted even when another mod gives them a different body
+crates/map_build/src/ja_files.rs | look_of(tints, name) | Characters made of parts keep the colour chosen for them, in the Era conversion and in the character creator
