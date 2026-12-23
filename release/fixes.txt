@@ -163,3 +163,6 @@ crates/game/src/conversion.rs | is("sith_male_") | The pale Sith officers on the
 crates/game/src/conversion.rs | fn everyone_lives_in_the_era | Everyone in the Era conversion lived in the era they are shown in
 crates/game/src/conversion/tsl.rs | fn tagged( | KOTOR 2 companions are converted even when another mod gives them a different body
 crates/map_build/src/ja_files.rs | look_of(tints, name) | Characters made of parts keep the colour chosen for them, in the Era conversion and in the character creator
+crates/game/src/conversion.rs | fn the_menus_show_whom_the_world_shows | Converted companions have the portrait and the figure of the era character in the party bar and the menus
+crates/ui/src/assets.rs | pub fn faces_set( | The party bar changes its portraits as soon as the era changes
+crates/game/src/character.rs | conversion::shown(data, entity.id) | The character sheet and the party bar name a companion as the era does
