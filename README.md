@@ -92,7 +92,7 @@ On the Steam Deck or Linux:
 
 ### If you already play KJK
 
-This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.26.0-rc.3. Saves made with KJK v0.24.0, v0.24.1, v0.25.0, v0.26.0-rc.1 and v0.26.0-rc.3 load in the mod. The mod adds to the save format, so its own saves cannot be opened by KJK itself. Saves made with a newer KJK may use a newer format that the mod cannot open.
+This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.26.0-rc.3. Saves made with KJK v0.24.0, v0.24.1, v0.25.0, v0.26.0-rc.1 and v0.26.0-rc.3 load in the mod. The mod adds to the save format, so KJK itself cannot load the mod's own saves exactly. For such a save, KJK asks whether it should restore your story progress. You then keep your party, items, journal and choices, but areas you already visited may reset. Saves made with a newer KJK may use a newer format that the mod cannot open.
 
 The mod and the official KJK are kept apart. The mod is installed in `%LOCALAPPDATA%\Programs\KJK-Movie-Duels`, and it keeps its saves and settings in `%APPDATA%\kjk-movie-duels`. The official KJK keeps its own in `%APPDATA%\kjk`. The mod never loads or changes the official KJK's saves, and the official KJK never sees the mod's saves.
 
