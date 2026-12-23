@@ -181,6 +181,8 @@ The Species row also lists whole Movie Duels outfits, such as Jolee Bindo's KOTO
 
 After the start, the Player model page's Head row changes the head of the character, and keeps the rest of the look.
 
+![The character creator, with rows for the species, the sex, the body style, the head, the torso, the legs, the colour and the robe](screenshots/character-creation.jpg)
+
 ### Player models
 
 The Player model page draws your own character or any companion as another model. You can choose one of the campaign's player faces, or any character of Movie Duels' character select, era by era. A companion keeps their model through area changes and saves. Armour and helmets are drawn solid, as in Movie Duels. A Movie Duels character holds a pistol out in front and a rifle at the hip, as Movie Duels does. With a blaster pistol in each hand, the character holds and fires both in Movie Duels' own two-pistol poses.
@@ -275,7 +277,9 @@ The Convert the party row draws the companions as characters of the era too and 
 | Jolee Bindo | Cin Drallig | Count Dooku | Obi-Wan Kenobi | keeps his name |
 | T3-M4 | R2-D2 | R2-D2 | R2-D2 | R2-D2 |
 
-![Stormtroopers and an Inquisitor on Dantooine with Era conversion at Galactic Empire, Rebels](screenshots/era-conversion-empire.jpg)
+The picture shows the same enemies in the same place on Dantooine, once for each side. They are Savage Opress with super battle droids, Anakin Skywalker with clone troopers, Kanan Jarrus with Rebel troopers, and the Tenth Brother with stormtroopers.
+
+![The same enemies on Dantooine on each of the four sides of Era conversion](screenshots/era-conversion-four-sides.jpg)
 
 ### Weapon wheel
 
@@ -294,6 +298,8 @@ To pick a weapon, hold Caps Lock and move the mouse towards the weapon you want.
 
 A ring with nothing on it says "No Weapons". A weapon marked "Missing Proficiency" needs a weapon feat that the character does not have.
 
+![The pistols ring of the weapon wheel, with the Westar pistol lit](screenshots/weapon-wheel-pistols.jpg)
+
 ### Two pistols
 
 The weapon wheel gives a character a second pistol, and a Movie Duels character holds and fires both in Movie Duels' own two-pistol poses.
@@ -304,17 +310,23 @@ The weapon wheel gives a character a second pistol, and a Movie Duels character 
 
 To go back to one pistol, open the wheel and pick the held pistol a third time. The character puts the left pistol away. To change both pistols at once, pick a different pistol while the character holds two. The character then holds the new pistol in both hands.
 
+![Jango Fett fires his two Westar pistols](screenshots/two-pistols-jango-fett.jpg)
+
 ### Force powers
 
 Eight Movie Duels Force powers join the game. They are Force Blast, Force Repulse, Force Destruction, Electric Judgment, Force Projection, Deadly Sight, Force Grasp and Force Sense. They sit on KJK's own power wheel, after KOTOR's powers. Hold F, or RB on a gamepad, to open the wheel, point at a power and let go of the key to use it. A power can also be put on the action bar.
 
 A character can use a Movie Duels power once they know the KOTOR power it needs. Force Blast needs Force Push, and Force Repulse needs Force Whirlwind. Force Destruction needs Force Lightning, and Electric Judgment needs Shock. Deadly Sight and Force Grasp need the first power of the Force Grip line. Force Projection needs the first mind power, and Force Sense needs Force Sight. A power costs the Force points of the KOTOR power it needs, and its rank is the highest rank the character knows in that power's line. Each power's description on the wheel says how much damage it deals at each rank.
 
+![The power wheel with Force Repulse lit](screenshots/power-wheel-force-repulse.jpg)
+
 Companions cast these powers in fights too, about half the times they choose a power.
 
 ### Arena
 
 The main menu has an Arena. In the Arena, the player fights waves of enemies, one wave after another. Every fifth wave is a boss round, and the boss comes first. The Arena ends after wave 20, which is the fourth boss round.
+
+![Obi-Wan Kenobi faces battle droids in Geonosis' execution arena, in the first wave of the Arena](screenshots/arena-geonosis.jpg)
 
 To play it, click Arena on the main menu. Choose the enemies, the map, the difficulty and the character you fight as, and click Start. Each row describes its choices when the mouse points at it. The Lightsaber row opens Lightsaber Creation.
 
@@ -329,7 +341,7 @@ The Enemies row chooses who the waves are.
 - **The Old Republic** sends the Republic soldiers, the Jedi and the Ebon Hawk's crew of that game, such as Carth Onasi, Bastila Shan, Atton Rand and Visas Marr.
 - **The Separatist droids, the clone troopers, the Rebel Alliance and the Galactic Empire** come from the films and need Movie Duels. Each of their fighters has its Movie Duels look, weapons and voice, and fires its gun as Movie Duels does. Each army has four bosses. Count Dooku and General Grievous fight in their own stances, and Mandalore fights with the Darksaber.
 
-With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. Its doors stand open, so every part of the map can be reached. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era. KOTOR's Manaan map does not work correctly in version 3.2, as [the known problem](#known-problem-in-version-32) describes.
+With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. Its doors stand open, so every part of the map can be reached. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era. KOTOR's Manaan map does not work correctly in version 3.3, as [the known problems](#known-problems-in-version-33) describe.
 
 The difficulty mostly changes how many enemies the player faces. On Easy, every wave has 1 enemy fewer, and each enemy has 90% of its normal health. On Hard, every wave has 2 enemies more, and each enemy has 115% of its normal health. On Master, every wave has 4 enemies more, and each enemy has 130% of its normal health. A boss brings more escorts in the same way.
 
@@ -337,7 +349,11 @@ The difficulty mostly changes how many enemies the player faces. On Easy, every 
 
 A character drawn as Boba Fett, Jango Fett or one of Movie Duels' Mandalorians wears a jetpack. KOTOR's own Mandalorians wear one too, in steel grey, and every Mandalorian with a jetpack can fly in the story as well as in the Arena. Jump, let go of the jump key, and press it again in the air to light it. While it burns, the movement keys fly the character the way it looks. Holding jump lifts the character, and holding crouch lowers it. With no key held, the character hovers. The jetpack burns for up to 6 seconds, and its fuel fills up again on the ground. It plays Movie Duels' flames and sounds, and it throws up dust over the ground.
 
+![Jango Fett flies with his jetpack over Dantooine](screenshots/jetpack-jango-fett.jpg)
+
 Every Mandalorian also carries a wrist flamethrower in place of Force Lightning, as in Movie Duels. These are Boba Fett, Jango Fett, Din Djarin, Bo-Katan Kryze, Sabine Wren, Paz Vizsla, the Armorer, the Death Watch warrior, Mandalore the Ultimate and Canderous Ordo in his Mandalore armour. Holding the Force Lightning button sends out a stream of fire for up to 3 seconds. The fire burns every enemy in front of the character, about 4 meters out, and pushes them back a little.
+
+![Boba Fett uses his wrist flamethrower, with his EE-3 rifle in the other hand](screenshots/flamethrower-boba-fett.jpg)
 
 ## Steam Deck and Linux
 
