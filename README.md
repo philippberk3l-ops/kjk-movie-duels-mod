@@ -18,6 +18,7 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 - **[Player models](#player-models).** Your character and each companion can be drawn as any character of Movie Duels' character select. General Grievous fights with four lightsabers.
 - **[Voices and taunts](#voices-and-taunts).** A character drawn as a Movie Duels model speaks with that character's voice. It shouts battle cries, cries out in pain, and taunts when you press O.
 - **[Faces and head turning](#faces-and-head-turning).** Movie Duels characters blink, frown, smile and move their mouths when they speak. Their heads turn calmly.
+- **[Cloaks, capes and robes](#cloaks-capes-and-robes).** The cloaks, capes, robes and skirts of Movie Duels characters move with KJK's cloth physics. They hang, fly behind a running character and swing with a lightsaber strike.
 - **[Movie Duels guns](#movie-duels-guns).** Every gun in both campaigns is drawn as a Movie Duels gun and fires with that gun's own sound, muzzle flash, bolt and impact.
 - **[Era conversion](#era-conversion).** The soldiers, droids, Sith, Jedi and many other characters of both campaigns become characters of the Clone Wars, of the Galactic Empire or of The Old Republic. The game's text speaks of that era. You choose the side you fight for.
 - **[Weapon wheel](#weapon-wheel).** Hold Caps Lock to pick a lightsaber or a Movie Duels gun from four rings.
@@ -227,6 +228,19 @@ Movie Duels characters show faces that move.
 
 Heads turn calmly. A Movie Duels character's head follows the camera at most 12 degrees up, 20 degrees down and 30 degrees to either side, about half as far as in Jedi Academy. Its back bends half as much when the camera looks up or down. A character in a conversation turns its head at most 35 degrees towards the one it talks with. A glance at a passing player turns the head at most 30 degrees, and each character waits 20 seconds before it glances again.
 
+### Cloaks, capes and robes
+
+KJK moves the robes and capes of KOTOR's characters with cloth physics. In this mod, the cloaks, capes, robes, tunics, kamas and skirts of Movie Duels characters move with the same physics. In Movie Duels itself, these garments are fixed to the body.
+
+- A cape hangs from the shoulders and flies behind a running character.
+- A robe or a long skirt falls over the legs. It opens in a deep lunge and falls back into place afterwards.
+- The wind of an area moves the garments. The blast of a Force power or a grenade nearby moves them too.
+- When a character dies, their cloak falls with them.
+
+The garments of all 369 outfits that have one were checked one by one. An outfit whose garment did not hang well got values of its own.
+
+The Cloth Physics row on the graphics page chooses whose garments move. At Low, only the garments of the players' own characters move. At Medium, the garments of every character within 25 metres of the camera move as well. At High, the garments of every character move.
+
 ### Movie Duels guns
 
 Every gun in KOTOR 1 and KOTOR 2 is drawn with a Movie Duels model of its kind. A blaster pistol becomes one of Movie Duels' pistols, and a blaster rifle becomes one of its rifles. This counts for your character, the party and every enemy, including enemies that a script hands a weapon during a scene.
@@ -259,14 +273,18 @@ The change takes effect at once, without loading a save. A weapon that you pick 
 
 The Era conversion row on the combat options page draws the characters of KOTOR 1 and KOTOR 2 as Movie Duels characters of another era. It is off by default. There are three eras with two sides each. The areas and the events of the story stay the same.
 
-- **Clone Wars, Republic.** Sith troopers become battle droids, war droids become super battle droids, Republic soldiers become clone troopers, and Dark Jedi become Dark Acolytes. Darth Malak becomes Count Dooku, Darth Bandon becomes Savage Opress, and Trask Ulgo becomes the clone trooper Hevy.
+- **Clone Wars, Republic.** Sith troopers become battle droids, war droids become MagnaGuards, Republic soldiers become clone troopers, and Dark Jedi become Dark Acolytes. Darth Malak becomes Count Dooku, Darth Bandon becomes Savage Opress, and Trask Ulgo becomes the clone trooper Hardcase.
 - **Clone Wars, Separatists.** Every faction trades places with its counterpart, so the player fights clone troopers and Jedi. Darth Malak becomes Mace Windu, Darth Bandon becomes Kit Fisto, and Trask Ulgo becomes the battle droid OOM-14.
 - **Galactic Empire, Rebels.** Sith troopers become stormtroopers, war droids become dark troopers, Republic soldiers become Rebel troopers, and Dark Jedi become Inquisitors, Shadow Guards and Purge Troopers. Darth Malak becomes Darth Vader, Darth Bandon becomes Starkiller, and Trask Ulgo becomes Biggs Darklighter.
 - **Galactic Empire, Empire.** Every faction trades places with its counterpart, so the player fights Rebel troopers and Jedi. Darth Malak becomes Luke Skywalker, Darth Bandon becomes Kanan Jarrus, and Trask Ulgo becomes the stormtrooper TK-421.
 - **The Old Republic, Republic.** This is the war between the Republic and the Sith Empire, about 300 years after KOTOR. Sith troopers become Imperial troopers, Republic soldiers become Republic troopers of that time, and Dark Jedi become Sith Warriors and Sith Inquisitors. Darth Malak becomes Darth Malgus, Darth Bandon becomes Arcann, and Trask Ulgo becomes Aric Jorgan.
 - **The Old Republic, Sith Empire.** Every faction trades places with its counterpart, so the player fights Republic troopers and Jedi. Darth Malak becomes Kao Cen Darach, Darth Bandon becomes Orgus Din, and Trask Ulgo becomes Lieutenant Pierce.
 
-Each squad mixes several kinds of soldiers. Named characters, such as Commander Cody, Asajj Ventress or the Ninth Sister, appear among them, each only once in an area. Converted characters carry the weapons and the voices of their Movie Duels models.
+Each squad mixes several kinds of soldiers. Clone troopers are the exception. All clone troopers in one area belong to the same legion and wear its Phase II armor. The Endar Spire has the 501st Legion, and Taris has the Coruscant Guard.
+
+MagnaGuards wear their cloak. They fire a blaster from a distance and fight with their electrostaff when an enemy comes close. B1 battle droids only shoot. BX commando droids with a vibrosword fight with the moves of a single sword.
+
+Named characters, such as Commander Cody, Asajj Ventress or the Ninth Sister, appear among them, each only once in an area. Converted characters carry the weapons and the voices of their Movie Duels models.
 
 Gangs, mercenaries, bounty hunters, many aliens and most kinds of droids are converted as well. In KOTOR 1, at least 941 of the 1,662 characters in the areas are drawn as Movie Duels characters. In KOTOR 2, at least 1,649 of the 3,157 are. Most ordinary citizens keep their KOTOR look, because Movie Duels has only a few civilians.
 

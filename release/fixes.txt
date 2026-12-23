@@ -168,3 +168,14 @@ crates/ui/src/assets.rs | pub fn faces_set( | The party bar changes its portrait
 crates/game/src/character.rs | conversion::shown(data, entity.id) | The character sheet and the party bar name a companion as the era does
 crates/game/src/conversion.rs | const CARTH: Crew | The companions of the Era conversion are side characters of their era who fit the role, not the heroes of the films
 crates/game/src/era_text.rs | a_count_has_a_german_title_in_german | The German text says "Graf Dooku" for every character he plays
+crates/ragdoll/src/humanoid.rs | pub const JA_PLAN | Movie Duels characters fall as ragdolls and lie on the floor, and so do the parts cut off them
+crates/game/src/ragdolls.rs | fn movie_duels_bodies_and_their_cut_parts_lie_on_the_floor | Movie Duels characters fall as ragdolls and lie on the floor, and so do the parts cut off them
+crates/game/src/conversion.rs | fn magnaguard( | War droids become MagnaGuards with their cloak, a blaster and an electrostaff
+crates/sim/src/world/minds.rs | fn droid_swaps | A MagnaGuard changes between its blaster and its electrostaff by the distance to its enemy
+crates/sim/src/script/items.rs | fn era_arms | Converted droids fight with the weapon they show, so B1 battle droids only shoot and commando droids swing one sword
+crates/game/src/conversion/legions.rs | static LEGIONS | All clone troopers in one area belong to one legion and wear Phase II armor
+crates/game/src/weapons.rs | _ if !here => {} | The log no longer fills with warnings about the weapons of bodies that have faded
+crates/loose_wear/src/ja.rs | pub fn of_ja( | The cloaks, capes, robes and skirts of Movie Duels characters move with KJK's cloth physics
+data/loose/md.toml | [barriss_offee.garment.hips] | Each Movie Duels garment that did not hang well has values of its own
+crates/game/src/ja_dismember.rs | pub fn halved( | A Movie Duels character cut in two at the waist wears the cape without cloth physics, so the cape stays on its half
+crates/loose/src/cloth.rs | struct Trembles | The robes of Movie Duels characters come to rest and fall back over a knee after a lunge
