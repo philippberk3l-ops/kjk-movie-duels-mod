@@ -150,3 +150,13 @@ crates/game/src/era_text.rs | pub fn told | The conversations, the journal and t
 crates/game/src/conversion.rs | unique_trask | Trask Ulgo becomes a character of each era
 crates/game/src/era_text.rs | const FRIENDS | A companion drawn as a character of the era takes that character's name in the text
 crates/game/src/conversion.rs | is("unique_darth_malak") | Darth Malak and Darth Revan are converted in the cutscenes too
+crates/game/src/conversion.rs | fn old_republic( | The Era conversion has a third era, The Old Republic, with the Republic and the Sith Empire as its sides
+crates/game/src/conversion/people.rs | fn folk_of( | Gangs, mercenaries, bounty hunters, aliens and droids are converted too
+crates/game/src/conversion/tsl.rs | const ATTON: Cast | KOTOR 2's companions and the characters of its story become characters of each era
+crates/game/src/conversion/tsl.rs | fn the_council_sits_on_the_council | The masters of the Jedi Council only become characters who sat on the Jedi Council in canon or Legends
+crates/game/src/era_text.rs | const TSL_FRIENDS | KOTOR 2's conversations use the new names of its companions
+crates/game/src/conversion.rs | pub fn blue_bolts( | Clone troopers fire blue bolts on every side
+crates/game/src/shots.rs | pub fn bolts_gun( | The muzzle flash and the sound of every character's shot come from the gun that fired it
+crates/game/src/md_guns.rs | pub const SBD_BLASTER | Super battle droids only fire the blasters in their arms
+crates/asset_ja/src/refit.rs | pub fn stiff( | Astromech droids, gonk droids, probe droids and interrogator droids stand or hover as one piece
+crates/game/src/conversion.rs | is("sith_male_") | The pale Sith officers on the bridges of starships are converted
