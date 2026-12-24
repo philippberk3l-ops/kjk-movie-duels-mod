@@ -202,3 +202,6 @@ crates/ui/src/screens/options/arena_page.rs | pub fn record_key( | The Arena has
 crates/game/src/film_fighters.rs | pub struct Fighters | Converted bosses fight with the lightsaber styles Movie Duels gives them
 crates/game/src/repulse_pose.rs | pub const BURSTS | Force Repulse is charged while its key is held and has Movie Duels' own animation
 crates/game_effects/src/projection_view.rs | own_mesh | Force Projection leaves a copy whose coat hangs normally
+crates/game/src/ja_character.rs | fn forearm_flamer( | The flamethrower burns from the left forearm on every Mandalorian
+crates/game/src/jetpack_fx.rs | const PUFF_MS | The flamethrower's fire stays at the arm while the character moves
+crates/game/src/latency/vulkan.rs | fn wants_present_queue( | The game opens only one graphics queue when ReShade is loaded, so ReShade's add-ons do not wait
