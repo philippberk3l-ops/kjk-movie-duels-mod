@@ -179,3 +179,26 @@ crates/loose_wear/src/ja.rs | pub fn of_ja( | The cloaks, capes, robes and skirt
 data/loose/md.toml | [barriss_offee.garment.hips] | Each Movie Duels garment that did not hang well has values of its own
 crates/game/src/ja_dismember.rs | pub fn halved( | A Movie Duels character cut in two at the waist wears the cape without cloth physics, so the cape stays on its half
 crates/loose/src/cloth.rs | struct Trembles | The robes of Movie Duels characters come to rest and fall back over a knee after a lunge
+crates/sim/src/script/items.rs | fn salvage( | A rare event of the story keeps the player's crystals. The README and the release texts do not mention this event, because it is a surprise
+crates/game/src/ragdolls.rs | pub fn killing_hit_known( | A killing blow with a lightsaber cuts a Movie Duels character even when the death is known later than the blow
+crates/game_effects/src/severing.rs | pub(crate) fn ja_impact( | Cuts on Movie Duels characters have KJK's own cut effects
+crates/ragdoll/src/world.rs | ragdoll.halved = true | Movie Duels characters with cut-off limbs come to rest
+crates/game/src/force_sight.rs | shows(entity.position, MIDDLE) | Force Sight shows the outlines of nearby characters through walls
+crates/sim/src/snapshot.rs | FORCE_SIGHT_VIDEO | The screen is blurred for as long as Force Sight runs
+crates/game/src/blade_fx.rs | fn sputter( | An unstable blade throws sparks
+crates/game_render/src/saber_capsule.rs | pub enum Manner | The darksaber, unstable blades and electrostaffs have their own look in KJK's blade renderer
+crates/game/src/saber_catalog.rs | pub fn nameless( | Characters without a name do not get the hilt of a film character
+crates/game/src/conversion.rs | fn the_old_republic_has_its_own_hilts | The characters of The Old Republic hold hilts of their time
+crates/game/src/conversion.rs | fn everyone_is_replaced_by_someone_alike | Everyone in the Era conversion is replaced by a character who fits, women by women, droids by droids and lightsaber users by Force users
+crates/game/src/conversion/people.rs | fn speaker( | Characters who speak an alien language are aliens in the Era conversion
+crates/game/src/conversion/people.rs | const STUDENTS | The Sith thugs on Korriban, who carry lightsabers, do not become clone officers
+crates/game/src/armory.rs | fn trades_blades( | A blade goes out before a weapon of another kind is drawn
+crates/game/src/weapons.rs | fn a_scripted_blow_is_struck_with_the_weapon_in_hand | Characters keep the weapon in their hand while they strike in a cutscene
+crates/game/src/kotor_on_ja.rs | fn a_blade_points_as_in_kotors_hand | A lightsaber points forward and not sideways while a Movie Duels character plays KOTOR's animations
+crates/game/src/arena_mode.rs | pub const BEASTS_2 | The Arena has an army of beasts in both games
+crates/game/src/arena_mode.rs | const CIS_DROIDEKA | Droidekas fight in the Arena
+crates/sim/src/world/arena/prequel.rs | pub const SWTOR_SITH | The Arena has the two armies of The Old Republic
+crates/ui/src/screens/options/arena_page.rs | pub fn record_key( | The Arena has a page of its own with its modes and records
+crates/game/src/film_fighters.rs | pub struct Fighters | Converted bosses fight with the lightsaber styles Movie Duels gives them
+crates/game/src/repulse_pose.rs | pub const BURSTS | Force Repulse is charged while its key is held and has Movie Duels' own animation
+crates/game_effects/src/projection_view.rs | own_mesh | Force Projection leaves a copy whose coat hangs normally

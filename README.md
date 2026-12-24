@@ -23,38 +23,43 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 - **[Era conversion](#era-conversion).** The soldiers, droids, Sith, Jedi and many other characters of both campaigns become characters of the Clone Wars, of the Galactic Empire or of The Old Republic. The game's text speaks of that era. You choose the side you fight for.
 - **[Weapon wheel](#weapon-wheel).** Hold Caps Lock to pick a lightsaber or a Movie Duels gun from four rings.
 - **[Two pistols](#two-pistols).** Pick the pistol a character holds a second time on the weapon wheel, and the character takes a second one. Movie Duels characters hold and fire both in Movie Duels' own two-pistol poses.
-- **[Force powers](#force-powers).** Eight Movie Duels Force powers on KJK's power wheel, such as Force Blast, Force Destruction and Electric Judgment. Companions cast them too.
-- **[Arena](#arena).** Fight 20 waves of enemies from the main menu, with a boss every fifth wave. The waves can be four Movie Duels armies from the films or two KOTOR armies, on KOTOR's maps or on eight of Movie Duels' own maps.
+- **[Force powers](#force-powers).** Eight Movie Duels Force powers on KJK's power wheel, such as Force Blast, Force Destruction and Electric Judgment. They have Movie Duels' own animations and effects.
+- **[Arena](#arena).** Fight waves of enemies, duel the bosses alone or see how long you last, all from the main menu. Choose rewards, bring allies and set records. The enemies can be armies from the films, from KOTOR or from Star Wars: The Old Republic, or wild beasts. You fight on KOTOR's maps or on eight of Movie Duels' own maps.
 - **[Jetpacks and the flamethrower](#jetpacks-and-the-flamethrower).** Boba Fett, Jango Fett and the Mandalorians fly with a jetpack. Every Mandalorian burns their enemies with a wrist flamethrower.
 
 ## Download
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (72 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 3.5 is built on KJK v0.26.0-rc.3, the newest version KJK has published. Saves made with versions 2.0 to 3.4 load in version 3.5. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 3.6 is built on KJK v0.26.0-rc.3, the newest version KJK has published. Saves made with versions 2.0 to 3.5 load in version 3.6. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### Known problems in version 3.5
+### Known problems in version 3.6
 
 - The Arena's Manaan map does not work correctly. The first fight on it works. After a defeat, the player comes back below the map and falls again and again. Please choose another map for the Arena.
 - On the Endar Spire, a grey bar covers Carth's face when he calls the player on the communicator. It also shows with Era conversion off.
+- Force Sight cannot be learned in KOTOR 1, because no Jedi class there can choose it. Force Sense needs Force Sight, so it cannot be used there either.
 
-### New in version 3.5
+### New in version 3.6
 
-- The cloaks, capes, robes and skirts of Movie Duels characters move with KJK's cloth physics. [Cloaks, capes and robes](#cloaks-capes-and-robes) describes them.
-- Era conversion has a new cast on all six sides. The companions are now side characters of each era instead of the heroes of the films. [Era conversion](#era-conversion) lists all of them.
-- A converted companion has the portrait, the figure and the name of the era's character in the party bar, on the character sheet and on the party screen.
-- MagnaGuards wear their cloak. They fire a blaster from a distance and fight with their electrostaff up close. They take the place of the super battle droids among the soldiers.
-- All clone troopers in one area belong to the same legion and wear Phase II armor.
+- The Arena has three modes, rewards after each wave, allies, points, records and a new page. Its new armies are the Beasts, the SWTOR Sith Empire and the SWTOR Republic. [Arena](#arena) describes them.
+- The Movie Duels Force powers have Movie Duels' own animations, effects, sounds and icons, and only the player uses them. [Force powers](#force-powers) describes them.
+- Droidekas take the place of the heavy war droids in the Clone Wars. They roll, unfold, fire two guns and carry a shield.
+- Every character in Era conversion is replaced by someone who fits them. Dead soldiers on the floor fit the era too.
+- A boss who is drawn as a Movie Duels character fights with that character's own lightsaber styles, boldness, speed and Force powers.
+- Force Sight shows characters through walls and blurs the screen.
+- Unstable blades throw sparks, and lightning moves along both ends of an electrostaff.
 
-### Fixed in version 3.5
+### Fixed in version 3.6
 
-- Dead Movie Duels characters and their cut-off limbs floated above the floor. They now fall down and lie on it.
-- Characters made of a head, a torso and legs lost the colour chosen for them, in Era conversion and in the character creator.
-- B1 battle droids struck with their blaster. They now only shoot.
-- BX commando droids fought with the moves of a staff although they held a single vibrosword.
-- KOTOR 2's companions were not converted if another mod gave them a different body.
+- Lightsabers pointed sideways while a Movie Duels character played one of KOTOR's own animations, for example in the fights of cutscenes.
+- Some characters held another hilt at the start of a cutscene and got their own in the middle of the fight.
+- Nameless Jedi and Sith held the hilts of well-known characters from the films.
+- Characters struck with empty hands in cutscenes while their weapon hung on the belt.
+- The old blade went through the body for a moment when a character changed to another kind of weapon.
+- The Darksaber, red, orange and unstable blades had lost the shapes Movie Duels gives them.
+- Many killing blows with a lightsaber did not cut a Movie Duels character, although they should have.
 
-The [version 3.5 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.5) describes every change. What versions 2.0 to 3.4 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The [version 3.6 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6) describes every change. What versions 2.0 to 3.5 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
@@ -106,7 +111,7 @@ The mod includes everything KJK v0.26.0-rc.3 has. It does not include what KJK a
 
 The [kjk launcher](https://github.com/kjk-engine/kjk-launcher/releases/latest) is an optional program, downloaded on its own. It installs the official KJK and keeps it up to date. The launcher downloads only the official KJK releases, and they do not include the mod. So the mod's installer adds the mod to the launcher itself.
 
-If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.5. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
+If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.6. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
 
 The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Movie Duels" shortcut still starts the mod, with or without the launcher.
 
@@ -272,7 +277,7 @@ The change takes effect at once, without loading a save. A weapon that you pick 
 
 The Era conversion row on the combat options page draws the characters of KOTOR 1 and KOTOR 2 as Movie Duels characters of another era. It is off by default. There are three eras with two sides each. The areas and the events of the story stay the same.
 
-- **Clone Wars, Republic.** Sith troopers become battle droids, war droids become MagnaGuards, Republic soldiers become clone troopers, and Dark Jedi become Dark Acolytes. Darth Malak becomes Count Dooku, Darth Bandon becomes Savage Opress, and Trask Ulgo becomes the clone trooper Hardcase.
+- **Clone Wars, Republic.** Sith troopers become battle droids, war droids become MagnaGuards and droidekas, Republic soldiers become clone troopers, and Dark Jedi become Dark Acolytes. Darth Malak becomes Count Dooku, Darth Bandon becomes Savage Opress, and Trask Ulgo becomes the clone trooper Hardcase.
 - **Clone Wars, Separatists.** Every faction trades places with its counterpart, so the player fights clone troopers and Jedi. Darth Malak becomes Mace Windu, Darth Bandon becomes Kit Fisto, and Trask Ulgo becomes the battle droid OOM-14.
 - **Galactic Empire, Rebels.** Sith troopers become stormtroopers, war droids become Purge Troopers, Republic soldiers become Rebel troopers, and Dark Jedi become Inquisitors, Shadow Guards and Purge Troopers. Darth Malak becomes Darth Vader, Darth Bandon becomes Starkiller, and Trask Ulgo becomes Biggs Darklighter.
 - **Galactic Empire, Empire.** Every faction trades places with its counterpart, so the player fights Rebel troopers and Jedi. Darth Malak becomes Luke Skywalker, Darth Bandon becomes Kanan Jarrus, and Trask Ulgo becomes the stormtrooper TK-421.
@@ -281,7 +286,11 @@ The Era conversion row on the combat options page draws the characters of KOTOR 
 
 Each squad mixes several kinds of soldiers. Clone troopers are the exception. All clone troopers in one area belong to the same legion and wear its Phase II armor. The Endar Spire has the 501st Legion, and Taris has the Coruscant Guard.
 
-MagnaGuards wear their cloak. They fire a blaster from a distance and fight with their electrostaff when an enemy comes close. B1 battle droids only shoot. BX commando droids with a vibrosword fight with the moves of a single sword.
+MagnaGuards wear their cloak. They fire a blaster from a distance and fight with their electrostaff when an enemy comes close. B1 battle droids only shoot. BX commando droids with a vibrosword fight with the moves of a single sword. Droidekas roll towards their enemies, unfold and fire both guns. A droideka's shield takes as much damage as the droideka has health.
+
+Every character is replaced by someone who fits them. A character who carries a lightsaber becomes a Jedi, a Sith or another Force user. Women become women, droids stay droids, and characters who speak an alien language are aliens. Mechanics, diplomats and ship's crews do not join an army. Dead Republic and Sith soldiers on the floor are dead soldiers of the chosen era.
+
+A boss who is drawn as a Movie Duels character fights with that character's own lightsaber styles, boldness, speed and Force powers. The game reads them from your Movie Duels. Count Dooku, for example, fights with the two duelling styles. KOTOR still decides the health of a boss and the stages of the fight.
 
 Named characters, such as Commander Cody, Asajj Ventress or the Ninth Sister, appear among them, each only once in an area. Converted characters carry the weapons and the voices of their Movie Duels models.
 
@@ -382,17 +391,34 @@ A character can use a Movie Duels power once they know the KOTOR power it needs.
 
 ![The power wheel with Force Repulse lit](screenshots/power-wheel-force-repulse.jpg)
 
-Companions cast these powers in fights too, about half the times they choose a power.
+The powers have Movie Duels' own animations, effects, sounds and icons.
+
+- **Force Repulse** is charged while its key is held, and the character floats meanwhile. It reaches full strength after 1.5 seconds and can be held for 3 seconds. A full charge does twice the damage and reaches one and a half times as far.
+- **Force Destruction** throws an orb that explodes where it lands. It can be thrown without an enemy in sight.
+- **Electric Judgment** strikes with yellow lightning.
+- **Force Projection** leaves a copy of the character behind. Confused enemies who see the copy attack it.
+
+Only the player's own character uses these powers. Companions and enemies do not.
+
+Force Sight shows characters through walls and blurs the screen. Enemies have a red outline, friends a green one and everyone else a yellow one. From level 9, containers that still hold something show too. From level 15, a health bar stands over everyone. In KOTOR 1, no Jedi class can learn Force Sight.
 
 ### Arena
 
-The main menu has an Arena. In the Arena, the player fights waves of enemies, one wave after another. Every fifth wave is a boss round, and the boss comes first. The Arena ends after wave 20, which is the fourth boss round.
+The main menu has an Arena. In the Arena, the player fights the army of their choice. The Mode row has three choices.
+
+- **Waves** has 20 waves of enemies. Every fifth wave is a boss round, and the boss comes first.
+- **Boss duels** has no other enemies. The player fights the leaders of the army alone, one after another, and gets all health and Force points back after each duel.
+- **Endless** begins like Waves and goes on after wave 20. The waves grow, and each enemy has 5% more health with each wave after wave 20. A defeat ends the run.
 
 ![Obi-Wan Kenobi faces battle droids in Geonosis' execution arena, in the first wave of the Arena](screenshots/arena-geonosis.jpg)
 
-To play it, click Arena on the main menu. Choose the enemies, the map, the difficulty and the character you fight as, and click Start. Each row describes its choices when the mouse points at it. The Lightsaber row opens Lightsaber Creation.
+To play it, click Arena on the main menu. Choose the mode, the map, the enemies and the difficulty on the Fight tab. The Fighter tab chooses the character you fight as and opens Lightsaber Creation. Then click Start. Each row describes its choices when the mouse points at it.
 
-A wave starts with 3 enemies. Every third wave brings one more enemy, up to 6. The enemies of a wave arrive 3 at a time, 1.5 seconds apart, in front of where the player is looking, at places they can walk to. If the player falls into a pit, the same wave goes on once the player is back on the floor. If the enemies defeat the player, the Arena starts again from the wave after the last boss round the player got past. A defeat in wave 13, for example, starts again from wave 11.
+A wave starts with 3 enemies. Every third wave brings one more enemy, up to 6. The enemies of a wave arrive 3 at a time, 1.5 seconds apart, in front of where the player is looking, at places they can walk to. If the player falls into a pit, the same wave goes on once the player is back on the floor. If the enemies defeat the player in Waves, the Arena starts again from the wave after the last boss round the player got past. A defeat in wave 13, for example, starts again from wave 11.
+
+After each wave, the player chooses one of three rewards. A reward can heal the player, make them stronger for the next wave or bring two allies. One reward is a challenge, which makes the next wave harder and doubles its points. The game waits while the player chooses. A gonk droid visits in about one of three breaks and gives a surprise to a player who walks up to it. Rows on the Fight tab turn the rewards and the droid off.
+
+An enemy is worth 100 points and a boss 1,000 points. The Records tab lists the best run against each army.
 
 Each boss round has its boss and that boss's rivals. A visit to the Arena brings, in each boss round, either the boss or one of the rivals. The next visit brings others, so over many visits the player meets every one of them. A defeat keeps the same bosses, so the player meets the same boss again.
 
@@ -401,11 +427,13 @@ The Enemies row chooses who the waves are.
 - **This game's enemies** are the enemies and bosses of KOTOR 1 or KOTOR 2.
 - **The Sith Empire** sends the Sith troopers, assassins, Dark Jedi and Sith lords of that game, such as Darth Malak, Darth Revan, Darth Sion and Darth Traya.
 - **The Old Republic** sends the Republic soldiers, the Jedi and the Ebon Hawk's crew of that game, such as Carth Onasi, Bastila Shan, Atton Rand and Visas Marr.
+- **Beasts** are KOTOR's own creatures, such as kath hounds and tuk'ata. A rancor and other large creatures lead them.
 - **The Separatist droids, the clone troopers, the Rebel Alliance and the Galactic Empire** come from the films and need Movie Duels. Each of their fighters has its Movie Duels look, weapons and voice, and fires its gun as Movie Duels does. Each army has four bosses. Count Dooku and General Grievous fight in their own stances, and Mandalore fights with the Darksaber.
+- **The SWTOR Sith Empire and the SWTOR Republic** come from Star Wars: The Old Republic and need Movie Duels too. Most of their fighters are Sith and Jedi with lightsabers. Darth Malgus, Darth Vindican, Satele Shan and Kao Cen Darach are among their leaders.
 
-With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. Its doors stand open, so every part of the map can be reached. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era. KOTOR's Manaan map does not work correctly in version 3.4, as [the known problems](#known-problems-in-version-34) describe.
+With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. Its doors stand open, so every part of the map can be reached. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era. KOTOR's Manaan map does not work correctly in version 3.6, as [the known problems](#known-problems-in-version-36) describe.
 
-The difficulty mostly changes how many enemies the player faces. On Easy, every wave has 1 enemy fewer, and each enemy has 90% of its normal health. On Hard, every wave has 2 enemies more, and each enemy has 115% of its normal health. On Master, every wave has 4 enemies more, and each enemy has 130% of its normal health. A boss brings more escorts in the same way.
+The difficulty mostly changes how many enemies the player faces. On Easy, every wave has 1 enemy fewer, each enemy has 90% of its normal health, and the player gets half the points. On Hard, every wave has 2 enemies more, each enemy has 115% of its normal health, and the player gets 150% of the points. On Master, every wave has 4 enemies more, each enemy has 130% of its normal health, and the player gets twice the points. A boss brings more escorts in the same way. In a duel, the boss always comes alone.
 
 ### Jetpacks and the flamethrower
 
