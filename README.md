@@ -31,33 +31,30 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (72 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 3.4 is built on KJK v0.26.0-rc.3, the newest version KJK has published. Saves made with versions 2.0 to 3.3 load in version 3.4. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 3.5 is built on KJK v0.26.0-rc.3, the newest version KJK has published. Saves made with versions 2.0 to 3.4 load in version 3.5. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### Known problems in version 3.4
+### Known problems in version 3.5
 
 - The Arena's Manaan map does not work correctly. The first fight on it works. After a defeat, the player comes back below the map and falls again and again. Please choose another map for the Arena.
 - On the Endar Spire, a grey bar covers Carth's face when he calls the player on the communicator. It also shows with Era conversion off.
-- Era conversion recognizes KOTOR 2's companions by their bodies. If another mod gives a companion the body of a different character, that companion keeps the other mod's look. A mod that turns Visas Marr into Yuthura Ban is one example.
 
-### New in version 3.4
+### New in version 3.5
 
-- Era conversion has a third era, The Old Republic. It is the time of the online game Star Wars: The Old Republic, about 300 years after KOTOR. The player fights for the Republic or for the Sith Empire.
-- Era conversion changes about twice as many characters as in version 3.3. Gangs, mercenaries, bounty hunters, many aliens and more kinds of droids are converted too.
-- KOTOR 2's companions and the characters of its story become characters of each era. The conversations use their new names.
-- The masters of the Jedi Council only become characters who sat on the Jedi Council in canon or Legends.
-- Converted characters carry guns that fit their own army.
-- Super battle droids only fire the blasters in their arms. B1 battle droids only fire their own E-5 blaster.
+- The cloaks, capes, robes and skirts of Movie Duels characters move with KJK's cloth physics. [Cloaks, capes and robes](#cloaks-capes-and-robes) describes them.
+- Era conversion has a new cast on all six sides. The companions are now side characters of each era instead of the heroes of the films. [Era conversion](#era-conversion) lists all of them.
+- A converted companion has the portrait, the figure and the name of the era's character in the party bar, on the character sheet and on the party screen.
+- MagnaGuards wear their cloak. They fire a blaster from a distance and fight with their electrostaff up close. They take the place of the super battle droids among the soldiers.
+- All clone troopers in one area belong to the same legion and wear Phase II armor.
 
-[Era conversion](#era-conversion) describes all of this.
+### Fixed in version 3.5
 
-### Fixed in version 3.4
+- Dead Movie Duels characters and their cut-off limbs floated above the floor. They now fall down and lie on it.
+- Characters made of a head, a torso and legs lost the colour chosen for them, in Era conversion and in the character creator.
+- B1 battle droids struck with their blaster. They now only shoot.
+- BX commando droids fought with the moves of a staff although they held a single vibrosword.
+- KOTOR 2's companions were not converted if another mod gave them a different body.
 
-- Clone troopers fired red bolts when they were the player's enemies. They now fire blue bolts on every side.
-- The muzzle flash, the sound and the impact of a shot now come from the gun that fired it, for every character.
-- Some Sith officers on the bridges of starships kept their KOTOR look while Era conversion was on.
-- Astromech droids, gonk droids, probe droids and interrogator droids now stand or hover as one solid piece.
-
-The [version 3.4 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.4) describes every change. What versions 2.0 to 3.3 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The [version 3.5 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.5) describes every change. What versions 2.0 to 3.4 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
@@ -109,7 +106,7 @@ The mod includes everything KJK v0.26.0-rc.3 has. It does not include what KJK a
 
 The [kjk launcher](https://github.com/kjk-engine/kjk-launcher/releases/latest) is an optional program, downloaded on its own. It installs the official KJK and keeps it up to date. The launcher downloads only the official KJK releases, and they do not include the mod. So the mod's installer adds the mod to the launcher itself.
 
-If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.4. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
+If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.5. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
 
 The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Movie Duels" shortcut still starts the mod, with or without the launcher.
 
@@ -190,7 +187,7 @@ After the start, the Player model page's Head row changes the head of the charac
 
 ### Player models
 
-The Player model page draws your own character or any companion as another model. You can choose one of the campaign's player faces, or any character of Movie Duels' character select, era by era. A companion keeps their model through area changes and saves. Armour and helmets are drawn solid, as in Movie Duels. A Movie Duels character holds a pistol out in front and a rifle at the hip, as Movie Duels does. With a blaster pistol in each hand, the character holds and fires both in Movie Duels' own two-pistol poses.
+The Player model page draws your own character or any companion as another model. You can choose one of the campaign's player faces, or any character of Movie Duels' character select, era by era. A companion keeps their model through area changes and saves. The portrait changes with the model. Armour and helmets are drawn solid, as in Movie Duels. A Movie Duels character holds a pistol out in front and a rifle at the hip, as Movie Duels does. With a blaster pistol in each hand, the character holds and fires both in Movie Duels' own two-pistol poses.
 
 A character drawn as General Grievous' four-armed model ("General Grievous (4-sabers)") fights with four lightsabers, as in Movie Duels. With two lightsabers equipped, each hand holds one of his two-bladed hilts, so all four blades light, green and blue. Only the two lower blades hit in a fight. The upper two are drawn only.
 
@@ -241,6 +238,8 @@ The garments of all 369 outfits that have one were checked one by one. An outfit
 
 The Cloth Physics row on the graphics page chooses whose garments move. At Low, only the garments of the players' own characters move. At Medium, the garments of every character within 25 metres of the camera move as well. At High, the garments of every character move.
 
+![Darth Vader runs with his cape flying behind him, and Count Dooku strikes in his cloak](screenshots/capes-in-motion.jpg)
+
 ### Movie Duels guns
 
 Every gun in KOTOR 1 and KOTOR 2 is drawn with a Movie Duels model of its kind. A blaster pistol becomes one of Movie Duels' pistols, and a blaster rifle becomes one of its rifles. This counts for your character, the party and every enemy, including enemies that a script hands a weapon during a scene.
@@ -275,10 +274,10 @@ The Era conversion row on the combat options page draws the characters of KOTOR 
 
 - **Clone Wars, Republic.** Sith troopers become battle droids, war droids become MagnaGuards, Republic soldiers become clone troopers, and Dark Jedi become Dark Acolytes. Darth Malak becomes Count Dooku, Darth Bandon becomes Savage Opress, and Trask Ulgo becomes the clone trooper Hardcase.
 - **Clone Wars, Separatists.** Every faction trades places with its counterpart, so the player fights clone troopers and Jedi. Darth Malak becomes Mace Windu, Darth Bandon becomes Kit Fisto, and Trask Ulgo becomes the battle droid OOM-14.
-- **Galactic Empire, Rebels.** Sith troopers become stormtroopers, war droids become dark troopers, Republic soldiers become Rebel troopers, and Dark Jedi become Inquisitors, Shadow Guards and Purge Troopers. Darth Malak becomes Darth Vader, Darth Bandon becomes Starkiller, and Trask Ulgo becomes Biggs Darklighter.
+- **Galactic Empire, Rebels.** Sith troopers become stormtroopers, war droids become Purge Troopers, Republic soldiers become Rebel troopers, and Dark Jedi become Inquisitors, Shadow Guards and Purge Troopers. Darth Malak becomes Darth Vader, Darth Bandon becomes Starkiller, and Trask Ulgo becomes Biggs Darklighter.
 - **Galactic Empire, Empire.** Every faction trades places with its counterpart, so the player fights Rebel troopers and Jedi. Darth Malak becomes Luke Skywalker, Darth Bandon becomes Kanan Jarrus, and Trask Ulgo becomes the stormtrooper TK-421.
-- **The Old Republic, Republic.** This is the war between the Republic and the Sith Empire, about 300 years after KOTOR. Sith troopers become Imperial troopers, Republic soldiers become Republic troopers of that time, and Dark Jedi become Sith Warriors and Sith Inquisitors. Darth Malak becomes Darth Malgus, Darth Bandon becomes Arcann, and Trask Ulgo becomes Aric Jorgan.
-- **The Old Republic, Sith Empire.** Every faction trades places with its counterpart, so the player fights Republic troopers and Jedi. Darth Malak becomes Kao Cen Darach, Darth Bandon becomes Orgus Din, and Trask Ulgo becomes Lieutenant Pierce.
+- **The Old Republic, Republic.** This is the war between the Republic and the Sith Empire, about 300 years after KOTOR. Sith troopers become Imperial troopers, Republic soldiers become Republic troopers of that time, and Dark Jedi become Sith Warriors and Sith Inquisitors. Darth Malak becomes Darth Malgus, Darth Bandon becomes Lord Adraas, and Trask Ulgo becomes Aric Jorgan.
+- **The Old Republic, Sith Empire.** Every faction trades places with its counterpart, so the player fights Republic troopers and Jedi. Darth Malak becomes Kao Cen Darach, Darth Bandon becomes Nomen Karr, and Trask Ulgo becomes Lieutenant Pierce.
 
 Each squad mixes several kinds of soldiers. Clone troopers are the exception. All clone troopers in one area belong to the same legion and wear its Phase II armor. The Endar Spire has the 501st Legion, and Taris has the Coruscant Guard.
 
@@ -294,49 +293,55 @@ The conversations, the journal and the names speak of the chosen era. The Sith a
 
 The masters of the Jedi Council become characters who sat on the Jedi Council in canon or Legends. In the Clone Wars, for example, Master Vrook becomes Mace Windu and Master Vandar becomes Yoda. If the player fights for the Separatists, the Empire or the Sith Empire, the masters become leaders and allies of that side instead.
 
-![The masters of the Jedi Council on the Rebels' side and in The Old Republic](screenshots/era-conversion-jedi-council.jpg)
+![The four masters of the Jedi Council of KOTOR 1 in the Clone Wars, on the Rebels' side and in The Old Republic](screenshots/era-conversion-jedi-council.jpg)
 
 The people of KOTOR 2's story are converted too.
 
 | KOTOR 2 character | Clone Wars, Republic | Clone Wars, Separatists | Galactic Empire, Rebels | Galactic Empire, Empire | The Old Republic, Republic | The Old Republic, Sith Empire |
 |---|---|---|---|---|---|---|
-| Darth Sion | General Grievous | Pong Krell | Darth Vader | Luke Skywalker | Lord Scourge | Lord Scourge |
-| Darth Nihilus | Darth Maul | Plo Koon | Emperor Palpatine | Obi-Wan Kenobi | Emperor Valkorion | Tol Braga |
+| Darth Sion | General Grievous | Savage Opress | Darth Vader | Luke Skywalker | Lord Scourge | Lord Scourge |
+| Darth Nihilus | Darth Maul | Darth Maul | Emperor Palpatine | Obi-Wan Kenobi | Emperor Valkorion | Tol Braga |
 | Master Kavar | Obi-Wan Kenobi | Sora Bulq | Obi-Wan Kenobi | Jerec | Jaric Kaedan | Darth Marr |
-| Atris | Jocasta Nu | Mother Talzin | Jocasta Nu | Reva | Bela Kiwiiks | Darth Acina |
-| General Vaklu | Nute Gunray | Pre Vizsla | Grand Moff Tarkin | General Madine | Grand Moff Kilran | General Var Suthra |
+| Atris | Shaak Ti | Mother Talzin | Jocasta Nu | Reva | Giffis Fane | Darth Acina |
+| General Vaklu | Nute Gunray | Pre Vizsla | Grand Moff Tarkin | General Madine | Bouris Ulgo | Bouris Ulgo |
 
-The Convert the party row draws the companions as characters of the era too and gives them those characters' names. A look you chose for a companion always comes first, and that companion keeps their own name. HK-47 and G0-T0 keep their names on every side.
+The Convert the party row draws the companions as characters of the era too and gives them those characters' names. A look you chose for a companion always comes first, and that companion keeps their own name. G0-T0 keeps its name on every side.
+
+Most of the companions are side characters of their era and not the heroes of the films. Each has something of the KOTOR companion's own story. The party bar, the character sheet and the party screen show the portrait and the name of the era's character.
 
 | KOTOR 1 companion | Clone Wars, Republic | Clone Wars, Separatists | Galactic Empire, Rebels | Galactic Empire, Empire | The Old Republic, Republic | The Old Republic, Sith Empire |
 |---|---|---|---|---|---|---|
-| Carth Onasi | Captain Rex | Cad Bane | Han Solo | Firmus Piett | Jace Malcom | Malavai Quinn |
-| Bastila Shan | Barriss Offee | Asajj Ventress | Ahsoka Tano | keeps her name | Satele Shan | Lana Beniko |
-| Canderous Ordo | Jango Fett | Jango Fett | Boba Fett | Boba Fett | Torian Cadera | Torian Cadera |
-| Mission Vao | Padmé Amidala | Padmé Amidala | Leia Organa | Leia Organa | Vette | Vette |
-| Zaalbar | Chewbacca | Chewbacca | Chewbacca | Chewbacca | Bowdaar | Bowdaar |
-| Juhani | Shaak Ti | Barriss Offee | Barriss Offee | Barriss Offee | Kira Carsen | Ashara Zavros |
-| Jolee Bindo | Cin Drallig | Count Dooku | Obi-Wan Kenobi | keeps his name | Orgus Din | Lord Scourge |
-| T3-M4 | R2-D2 | R2-D2 | R2-D2 | R2-D2 | T7-O1 | T7-O1 |
+| Carth Onasi | Fives | Sergeant Slick | Corran Horn | Tobias Beckett | Jace Malcom | Andronikos Revel |
+| Bastila Shan | Aayla Secura | Sev'rance Tann | Maris Brood | Sariss | Satele Shan | Lana Beniko |
+| Canderous Ordo | Kal Skirata | Pre Vizsla | Paz Vizsla | Gar Saxon | Artus Lok | Artus Lok |
+| Mission Vao | Trace Martez | Rafa Martez | Numa | Doctor Aphra | Teff'ith | Vette |
+| Zaalbar | Tarfful | Krrsantan | Tarfful | Krrsantan | Bowdaar | Bowdaar |
+| Juhani | Serra Keto | Asajj Ventress | Reva | Iskat Akaris | Kira Carsen | Jaesa Willsaam |
+| Jolee Bindo | Tera Sinube | Sora Bulq | Rahm Kota | Baylan Skoll | Lord Scourge | Lord Scourge |
+| T3-M4 | R3-S6 | R3-S6 | R5-D4 | BT-1 | T7-O1 | T3-M4 |
+| HK-47 | HK-47 | IG-101 | Mister Bones | 0-0-0 | HK-47 | HK-47 |
+
+![KOTOR 1's companions on each of the six sides of Era conversion](screenshots/era-conversion-kotor1-companions.jpg)
 
 | KOTOR 2 companion | Clone Wars, Republic | Clone Wars, Separatists | Galactic Empire, Rebels | Galactic Empire, Empire | The Old Republic, Republic | The Old Republic, Sith Empire |
 |---|---|---|---|---|---|---|
-| Atton Rand | Quinlan Vos | Hondo Ohnaka | Han Solo | Kyle Katarn | Theron Shan | Andronikos Revel |
-| Kreia | Mother Talzin | Jocasta Nu | Barriss Offee | Barriss Offee | Yuon Par | Lady Zash |
-| Bao-Dur | Fixer | Wat Tambor | Captain Rex | Orson Krennic | Tharan Cedrax | Talos Drellik |
-| The Handmaiden | Ahsoka Tano | Karis | Leia Organa | Mara Jade | Nadia Grell | Jaesa Willsaam |
-| The Disciple | Nahdar Vebb | Quinlan Vos | Luke Skywalker | Starkiller | Felix Iresso | Vector Hyllus |
-| Visas Marr | Asajj Ventress | Barriss Offee | Mara Jade | Trilla Suduri | Kira Carsen | Ashara Zavros |
-| Mira | Bo-Katan Kryze | Bo-Katan Kryze | Sabine Wren | Fennec Shand | Risha Drayen | Mako |
+| Kreia | Jocasta Nu | Depa Billaba | Cere Junda | Morgan Elsbeth | Senya Tirall | Lady Zash |
+| Atton Rand | Quinlan Vos | Hondo Ohnaka | Jod Na Nawood | Tobias Beckett | Theron Shan | Andronikos Revel |
+| Bao-Dur | Fixer | Wat Tambor | Bodhi Rook | Kuiil | Koth Vortena | Koth Vortena |
+| Visas Marr | Asajj Ventress | Asajj Ventress | Reva | Trilla Suduri | Kira Carsen | Jaesa Willsaam |
+| The Handmaiden | Sabé | Karis | Winter Celchu | Sariss | Nadia Grell | Raina Temple |
+| The Disciple | Kento Marek | Quinlan Vos | Corran Horn | Yun | Thexan | Vector Hyllus |
+| Mira | Sugi | Sugi | Cara Dune | Fennec Shand | Akaavi Spar | Shae Vizla |
 | Hanharr | Krrsantan | Krrsantan | Krrsantan | Krrsantan | Bowdaar | Bowdaar |
-| Mandalore | Jango Fett | Jango Fett | Boba Fett | Boba Fett | Mandalore the Vindicated | Mandalore the Vindicated |
-| T3-M4 | R2-D2 | R2-D2 | R2-D2 | R2-D2 | T7-O1 | T7-O1 |
+| Mandalore | Mandalore the Resurrector | Mandalore the Resurrector | Paz Vizsla | Gar Saxon | Mandalore the Vindicated | Mandalore the Vindicated |
+| T3-M4 | R3-S6 | R3-S6 | R5-D4 | BT-1 | T7-O1 | T3-M4 |
+| HK-47 | HK-47 | IG-101 | Mister Bones | 0-0-0 | HK-47 | HK-47 |
 
-![Six of KOTOR 2's companions on each of the six sides of Era conversion](screenshots/era-conversion-kotor2-companions.jpg)
+![KOTOR 2's companions on each of the six sides of Era conversion](screenshots/era-conversion-kotor2-companions.jpg)
 
-The last picture shows the same enemies in the same place on Dantooine, once for each side of the Clone Wars and of the Galactic Empire. They are Savage Opress with super battle droids, Anakin Skywalker with clone troopers, Kanan Jarrus with Rebel troopers, and the Tenth Brother with stormtroopers.
+The last picture shows the same enemies in the same place on Dantooine, once for each side of the Galactic Empire. They are Kanan Jarrus with Rebel troopers and the Tenth Brother with stormtroopers.
 
-![The same enemies on Dantooine on both sides of the Clone Wars and of the Galactic Empire](screenshots/era-conversion-four-sides.jpg)
+![The same enemies on Dantooine on both sides of the Galactic Empire](screenshots/era-conversion-galactic-empire.jpg)
 
 ### Weapon wheel
 
