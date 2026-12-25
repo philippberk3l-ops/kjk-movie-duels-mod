@@ -206,3 +206,9 @@ crates/game/src/ja_character.rs | fn forearm_flamer( | The flamethrower burns fr
 crates/game/src/jetpack_fx.rs | const PUFF_MS | The flamethrower's fire stays at the arm while the character moves
 crates/game/src/latency/vulkan.rs | fn wants_present_queue( | The game opens only one graphics queue when ReShade is loaded, so ReShade's add-ons do not wait
 crates/sim/src/world/interaction.rs | pub(super) fn foes<'a>( | The use key talks to no one who is hostile, so Revan fights in the tomb on Korriban
+crates/sim_world/src/combat/built_in.rs | pub fn guns( | The player can be a droideka, which fires its own two blasters and carries a shield
+crates/sim/src/world/bars.rs | fn settle_built_in( | A party member drawn as a droideka gets the droideka's guns and shield, and loses them with the look
+crates/game/src/own_moves.rs | pub fn camera_lower( | The camera stands lower behind a droideka
+crates/game/src/arena_mode.rs | const CIS_BX_SUPPORT | More Separatist squads of the Arena have a droideka in support
+crates/game/src/conversion.rs | const fn droideka( | Droidekas support the Separatist squads in the story
+crates/sim/src/world/looks.rs | fn a_droideka_of_the_story_raises_its_shield_once( | A droideka in the story has a shield that breaks for good
