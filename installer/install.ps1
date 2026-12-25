@@ -30,7 +30,7 @@ $saves = Join-Path $env:APPDATA 'kjk-movie-duels'
 # The version the kjk launcher shows for this release of the mod. It is made
 # of the KJK version the mod is built on and the mod's own version. Change
 # both lines for each release.
-$launcherVersion = '0.26.0-movie-duels.3.6.1'
+$launcherVersion = '0.26.0-movie-duels.3.7'
 $released = '2026-12-25T12:00:00Z'
 
 function Say($text, $color = 'Gray') { Write-Host $text -ForegroundColor $color }
@@ -190,9 +190,16 @@ try {
     Say 'kjk.exe could not be replaced. Close the mod and run the installer again.' 'Red'
     exit 1
 }
-foreach ($file in 'README.txt', 'LICENSE.txt', 'NOTICE.txt', 'THIRD-PARTY-LICENSES.html', 'uninstall.ps1') {
+foreach ($file in 'README.txt', 'LICENSE.txt', 'NOTICE.txt', 'THIRD-PARTY-LICENSES.html', 'THIRD-PARTY-LICENSES-save-editor.html', 'uninstall.ps1') {
     $from = Join-Path $here $file
     if (Test-Path $from) { Copy-Item $from (Join-Path $target $file) -Force }
+}
+# The save editor. The game does not need it, so a copy that is still open
+# does not stop the installation.
+try {
+    Copy-Item (Join-Path $here 'kjk-save-editor.exe') (Join-Path $target 'kjk-save-editor.exe') -Force
+} catch {
+    Say 'The save editor could not be replaced. Close it and run the installer again to update it.' 'Yellow'
 }
 
 # Shortcuts on the desktop and in the Start menu.
@@ -257,6 +264,8 @@ if ($NoShortcuts) {
 } else {
     Say 'Start it from the desktop shortcut or the Start menu.'
 }
+Say ''
+Say 'The save editor is kjk-save-editor.exe in the same folder.'
 Say ''
 Say "The mod keeps its saves and settings in $saves,"
 Say 'apart from the official KJK. The official KJK never sees the mod''s saves.'

@@ -29,15 +29,30 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 
 ## Download
 
-Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (72 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
+Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (88 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 3.6.1 is built on KJK v0.26.0-rc.3, the newest version KJK has published. Saves made with versions 2.0 to 3.6 load in version 3.6.1. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 3.7 is built on KJK v0.26.0-rc.4, the newest version KJK has published. Saves made with versions 2.0 to 3.6.1 load in version 3.7. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### Known problems in version 3.6.1
+### Known problems in version 3.7
 
 - The Arena's Manaan map does not work correctly. The first fight on it works. After a defeat, the player comes back below the map and falls again and again. Please choose another map for the Arena.
 - On the Endar Spire, a grey bar covers Carth's face when he calls the player on the communicator. It also shows with Era conversion off.
 - Force Sight cannot be learned in KOTOR 1, because no Jedi class there can choose it. Force Sense needs Force Sight, so it cannot be used there either.
+
+### New in version 3.7
+
+- The player's character and every companion can be drawn as a droideka. It rolls, fires its own two guns and carries a shield that refills. [Player models](#player-models) describes it.
+- Most squads of the Separatist droids in the Arena now have a droideka in support, and three squads are new. Droidekas can also come as allies when the player fights for the Separatists.
+- Droidekas also support the squads in the story when Era conversion is set to the Clone Wars. [Era conversion](#era-conversion) describes which characters become droidekas.
+- Ahsoka Tano, Starkiller and the other characters with Galen Marek's moves hold both lightsabers backwards when they carry two. They can also change between the styles and stances now. [Stances](#stances) describes it.
+- The mod comes with KJK's save editor. [Save editor](#save-editor) describes it.
+
+### Fixed in version 3.7
+
+- A cape could be seen through when you looked at its inside, for example on Darth Vader. The cloaks, capes and skirts of 60 characters had this fault. Garments that have no inside in Movie Duels itself are now drawn from both sides too, such as Jango Fett's poncho.
+- The game closed at the start on graphics cards without ray tracing, such as the NVIDIA GTX 1080.
+- Extra lightsabers floated beside the two-armed General Grievous. He now holds the lightsabers the player gave him.
+- A Movie Duels character who was thrown down now gets up as smoothly as KJK's own characters.
 
 ### Fixed in version 3.6.1
 
@@ -65,7 +80,7 @@ Version 3.6.1 is built on KJK v0.26.0-rc.3, the newest version KJK has published
 - The Darksaber, red, orange and unstable blades had lost the shapes Movie Duels gives them.
 - Many killing blows with a lightsaber did not cut a Movie Duels character, although they should have.
 
-The release pages of [version 3.6.1](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6.1) and [version 3.6](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6) describe every change. What versions 2.0 to 3.5 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The release pages of [version 3.7](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.7), [version 3.6.1](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6.1) and [version 3.6](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6) describe every change. What versions 2.0 to 3.5 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
@@ -101,7 +116,7 @@ On the Steam Deck or Linux:
 
 ### If you already play KJK
 
-This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.26.0-rc.3. Saves made with KJK v0.24.0, v0.24.1, v0.25.0, v0.26.0-rc.1 and v0.26.0-rc.3 load in the mod. The mod adds to the save format, so KJK itself cannot load the mod's own saves exactly. For such a save, KJK asks whether it should restore your story progress. You then keep your party, items, journal and choices, but areas you already visited may reset. Saves made with a newer KJK may use a newer format that the mod cannot open.
+This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.26.0-rc.4. Saves made with KJK v0.24.0, v0.24.1, v0.25.0, v0.26.0-rc.1, v0.26.0-rc.3 and v0.26.0-rc.4 load in the mod. The mod adds to the save format, so KJK itself cannot load the mod's own saves exactly. For such a save, KJK asks whether it should restore your story progress. You then keep your party, items, journal and choices, but areas you already visited may reset. Saves made with a newer KJK may use a newer format that the mod cannot open.
 
 The mod and the official KJK are kept apart. The mod is installed in `%LOCALAPPDATA%\Programs\KJK-Movie-Duels`, and it keeps its saves and settings in `%APPDATA%\kjk-movie-duels`. The official KJK keeps its own in `%APPDATA%\kjk`. The mod never loads or changes the official KJK's saves, and the official KJK never sees the mod's saves.
 
@@ -111,13 +126,13 @@ Versions 2.0 to 2.5 were installed into the official KJK's folder, and kept the 
 
 **Saves made with version 1.0 of this mod do not load in version 2.0 or later.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-The mod includes everything KJK v0.26.0-rc.3 has. It does not include what KJK adds after that. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
+The mod includes everything KJK v0.26.0-rc.4 has. It does not include what KJK adds after that. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
 
 ### The kjk launcher
 
 The [kjk launcher](https://github.com/kjk-engine/kjk-launcher/releases/latest) is an optional program, downloaded on its own. It installs the official KJK and keeps it up to date. The launcher downloads only the official KJK releases, and they do not include the mod. So the mod's installer adds the mod to the launcher itself.
 
-If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.6.1. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
+If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.7. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
 
 The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Movie Duels" shortcut still starts the mod, with or without the launcher.
 
@@ -182,6 +197,8 @@ A character drawn as a Movie Duels model fights in that model's own stance when 
 
 A character drawn as one of Galen Marek's models fights with his own animations, as in Movie Duels. Choosing the Galen Marek stance does the same for your own character.
 
+These characters hold their lightsaber backwards, so that the blade leaves the bottom of the fist. Ahsoka Tano and several Inquisitors have Galen Marek's moves too. With two lightsabers they hold both of them backwards. They have a fast, a medium and a strong style, and each has its own stance and speed. You can choose any other stance for them in Lightsaber Creation, and they keep the reversed grip in it.
+
 In a fight, a box beside your portrait shows the saber style in use while you hold a lightsaber.
 
 ### Character creation
@@ -201,6 +218,8 @@ After the start, the Player model page's Head row changes the head of the charac
 The Player model page draws your own character or any companion as another model. You can choose one of the campaign's player faces, or any character of Movie Duels' character select, era by era. A companion keeps their model through area changes and saves. The portrait changes with the model. Armour and helmets are drawn solid, as in Movie Duels. A Movie Duels character holds a pistol out in front and a rifle at the hip, as Movie Duels does. With a blaster pistol in each hand, the character holds and fires both in Movie Duels' own two-pistol poses.
 
 A character drawn as General Grievous' four-armed model ("General Grievous (4-sabers)") fights with four lightsabers, as in Movie Duels. With two lightsabers equipped, each hand holds one of his two-bladed hilts, so all four blades light, green and blue. Only the two lower blades hit in a fight. The upper two are drawn only.
+
+The droideka is at the end of the Prequels. A character drawn as a droideka rolls when it runs and walks on its three legs when it moves slowly. It fires its own two guns, which grow stronger with the character's level. It cannot use other weapons, jump or kick. Its shield takes as much damage as half of the character's full health, and it refills by 4% every second. A broken shield comes back after 10 seconds. In conversations and cutscenes the character is drawn in their own body, because those scenes are made for people. The character is a droideka again as soon as the scene ends.
 
 ![The Player model page with Luke Skywalker chosen](screenshots/player-models.jpg)
 
@@ -292,7 +311,7 @@ The Era conversion row on the combat options page draws the characters of KOTOR 
 
 Each squad mixes several kinds of soldiers. Clone troopers are the exception. All clone troopers in one area belong to the same legion and wear its Phase II armor. The Endar Spire has the 501st Legion, and Taris has the Coruscant Guard.
 
-MagnaGuards wear their cloak. They fire a blaster from a distance and fight with their electrostaff when an enemy comes close. B1 battle droids only shoot. BX commando droids with a vibrosword fight with the moves of a single sword. Droidekas roll towards their enemies, unfold and fire both guns. A droideka's shield takes as much damage as the droideka has health.
+MagnaGuards wear their cloak. They fire a blaster from a distance and fight with their electrostaff when an enemy comes close. B1 battle droids only shoot. BX commando droids with a vibrosword fight with the moves of a single sword. Droidekas roll towards their enemies, unfold and fire both guns. A droideka's shield in the story takes as much damage as half of the droideka's full health. It does not refill, and it does not come back when it breaks. Heavy war droids become droidekas, and so do some other war droids and some Sith troopers. No droideka appears in a conversation or a cutscene. Another droid takes its place there. If the player fights for the Separatists, some of the soldiers on their side are droidekas.
 
 Every character is replaced by someone who fits them. A character who carries a lightsaber becomes a Jedi, a Sith or another Force user. Women become women, droids stay droids, and characters who speak an alien language are aliens. Mechanics, diplomats and ship's crews do not join an army. Dead Republic and Sith soldiers on the floor are dead soldiers of the chosen era.
 
@@ -357,6 +376,16 @@ Most of the companions are side characters of their era and not the heroes of th
 The last picture shows the same enemies in the same place on Dantooine, once for each side of the Galactic Empire. They are Kanan Jarrus with Rebel troopers and the Tenth Brother with stormtroopers.
 
 ![The same enemies on Dantooine on both sides of the Galactic Empire](screenshots/era-conversion-galactic-empire.jpg)
+
+### Save editor
+
+The mod comes with KJK's save editor, a program of its own with the name `kjk-save-editor.exe`. It is in the mod's folder, `%LOCALAPPDATA%\Programs\KJK-Movie-Duels`. It opens the mod's saves and changes them.
+
+- For each character you can change the experience, the abilities, the skills, the feats, the Force powers, the alignment and the equipment.
+- For the whole party you can change the credits, the items, the quests and who has joined.
+- In KOTOR 2 you can change the influence you have with each companion.
+
+The save editor is made by the KJK team. Please copy your saves folder, `%APPDATA%\kjk-movie-duels\saves`, before you change a save. Close the game before you use the save editor.
 
 ### Weapon wheel
 
@@ -434,10 +463,10 @@ The Enemies row chooses who the waves are.
 - **The Sith Empire** sends the Sith troopers, assassins, Dark Jedi and Sith lords of that game, such as Darth Malak, Darth Revan, Darth Sion and Darth Traya.
 - **The Old Republic** sends the Republic soldiers, the Jedi and the Ebon Hawk's crew of that game, such as Carth Onasi, Bastila Shan, Atton Rand and Visas Marr.
 - **Beasts** are KOTOR's own creatures, such as kath hounds and tuk'ata. A rancor and other large creatures lead them.
-- **The Separatist droids, the clone troopers, the Rebel Alliance and the Galactic Empire** come from the films and need Movie Duels. Each of their fighters has its Movie Duels look, weapons and voice, and fires its gun as Movie Duels does. Each army has four bosses. Count Dooku and General Grievous fight in their own stances, and Mandalore fights with the Darksaber.
+- **The Separatist droids, the clone troopers, the Rebel Alliance and the Galactic Empire** come from the films and need Movie Duels. Each of their fighters has its Movie Duels look, weapons and voice, and fires its gun as Movie Duels does. Each army has four bosses. Count Dooku and General Grievous fight in their own stances, and Mandalore fights with the Darksaber. Droidekas support most of the Separatist squads. In Waves, wave 18 brings a pair of droidekas, and wave 19 brings a wall of droideka shields.
 - **The SWTOR Sith Empire and the SWTOR Republic** come from Star Wars: The Old Republic and need Movie Duels too. Most of their fighters are Sith and Jedi with lightsabers. Darth Malgus, Darth Vindican, Satele Shan and Kao Cen Darach are among their leaders.
 
-With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. Its doors stand open, so every part of the map can be reached. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era. KOTOR's Manaan map does not work correctly in version 3.6, as [the known problems](#known-problems-in-version-36) describe.
+With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. Its doors stand open, so every part of the map can be reached. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era. KOTOR's Manaan map does not work correctly in version 3.7, as [the known problems](#known-problems-in-version-37) describe.
 
 The difficulty mostly changes how many enemies the player faces. On Easy, every wave has 1 enemy fewer, each enemy has 90% of its normal health, and the player gets half the points. On Hard, every wave has 2 enemies more, each enemy has 115% of its normal health, and the player gets 150% of the points. On Master, every wave has 4 enemies more, each enemy has 130% of its normal health, and the player gets twice the points. A boss brings more escorts in the same way. In a duel, the boss always comes alone.
 
@@ -507,7 +536,7 @@ KJK plays these games from the copies you own:
 
 [KJK](https://github.com/kjk-engine/kjk) is made by **reclaimterrain**, who created it and wrote nearly all of it, with contributions from **Superd22**. KJK is what makes this mod possible. It is a complete fan engine that plays KOTOR, KOTOR II and Jedi Academy from your own copies, with KOTOR's worlds, story and menus and Jedi Academy's movement and lightsaber combat. Its co-op and its save system come from KJK too.
 
-This mod is built on KJK v0.26.0-rc.3, with Movie Duels' features added on top. The mod's menus, such as Lightsaber Creation, character creation, the Arena page and the Player model page, are built on KJK's own graphics menu. KJK made that menu and its design. The mod's author built the mod's pages on it together with Claude, an AI, so that the mod fits into KJK seamlessly. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
+This mod is built on KJK v0.26.0-rc.4, with Movie Duels' features added on top. The mod's menus, such as Lightsaber Creation, character creation, the Arena page and the Player model page, are built on KJK's own graphics menu. KJK made that menu and its design. The mod's author built the mod's pages on it together with Claude, an AI, so that the mod fits into KJK seamlessly. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
 
 To understand how the original engines behave, KJK's authors read the open-source projects [OpenJK](https://github.com/JACoders/OpenJK), [reone](https://github.com/seedhartha/reone) and [xoreos](https://github.com/xoreos/xoreos). No code from them is included. `NOTICE.txt` says more.
 

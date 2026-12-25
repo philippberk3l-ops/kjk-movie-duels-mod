@@ -158,7 +158,11 @@ if ! cp -f "$here/kjk.exe" "$target/kjk.exe"; then
     exit 1
 fi
 chmod +x "$target/kjk.exe"
-for file in README.txt LICENSE.txt NOTICE.txt THIRD-PARTY-LICENSES.html install.sh; do
+# The save editor, which runs under Proton as the game does.
+if [ -f "$here/kjk-save-editor.exe" ]; then
+    cp -f "$here/kjk-save-editor.exe" "$target/lightsaber-mod-save-editor.exe" || true
+fi
+for file in README.txt LICENSE.txt NOTICE.txt THIRD-PARTY-LICENSES.html THIRD-PARTY-LICENSES-save-editor.html install.sh; do
     [ -f "$here/$file" ] && cp -f "$here/$file" "$target/lightsaber-mod-$file"
 done
 
