@@ -75,9 +75,15 @@ BUILD = ["cargo", "build", "--profile", "dist", "-p", "launcher", "--no-default-
 # The save editor is a cargo run of its own, as in KJK's own release, so its
 # features never touch kjk.exe. It is built first, because it is quick.
 BUILD_EDITOR = ["cargo", "build", "--profile", "dist-editor", "-p", "save_editor"]
-EDITOR_LICENCES = ["cargo", "about", "generate", "--locked", "--fail", "-c", "about.toml", "-m", "crates/save_editor/Cargo.toml", "about.hbs", "-o"]
+# Each program has a page with the licences of the code it is built from.
+LICENCES = ["cargo", "about", "generate", "--locked", "--fail", "-c", "about.toml", "-m"]
+GAME_PAGE = "THIRD-PARTY-LICENSES.html"
+PAGES = [
+    LICENCES + ["crates/save_editor/Cargo.toml", "about.hbs", "-o", str(TARGET / "dist-editor" / EDITOR_PAGE)],
+    LICENCES + ["crates/launcher/Cargo.toml", "--no-default-features", "--features", ",".join(FEATURES), "about.hbs", "-o", str(TARGET / "dist-editor" / GAME_PAGE)],
+]
 # About how long a release build takes, for "status".
-BUILD_MINUTES = 47
+BUILD_MINUTES = 60
 
 # The mod's own GitHub repository. Nothing is ever pushed anywhere else.
 REPO = "philippberk3l-ops/kjk-movie-duels-mod"
@@ -107,7 +113,7 @@ FILES = [
 # repository never differ.
 FROM_REPO = ["Install.bat", "install.ps1", "install.sh", "Uninstall.bat", "uninstall.ps1"]
 # Files copied unchanged from the last release by "prepare".
-CARRIED = ["LICENSE.txt", "NOTICE.txt", "THIRD-PARTY-LICENSES.html"]
+CARRIED = ["LICENSE.txt", "NOTICE.txt"]
 
 
 def folder_of(version):
@@ -207,7 +213,7 @@ def build(version, kjk):
         log.flush()
         flags = 0x4000 if os.name == "nt" else 0  # BELOW_NORMAL_PRIORITY_CLASS
         code = 0
-        for command in (EDITOR_LICENCES + [str(TARGET / "dist-editor" / EDITOR_PAGE)], BUILD_EDITOR, BUILD):
+        for command in (*PAGES, BUILD_EDITOR, BUILD):
             code = subprocess.call(command, cwd=ENGINE, env=env, stdout=log, stderr=subprocess.STDOUT, creationflags=flags)
             if code:
                 break
@@ -410,7 +416,7 @@ def report(problems, action):
 def pack(version, kjk):
     release = folder_of(version)
     folder = release / FOLDER_NAME
-    for built in (DIST_EXE, EDITOR_EXE, EDITOR_EXE.with_name(EDITOR_PAGE)):
+    for built in (DIST_EXE, EDITOR_EXE, EDITOR_EXE.with_name(EDITOR_PAGE), EDITOR_EXE.with_name(GAME_PAGE)):
         if not built.exists():
             sys.exit(f"{built} does not exist. Run the release build first.")
         shutil.copy2(built, folder / built.name)

@@ -34,7 +34,7 @@ Since KJK v0.26.0 the combat modes are features of their own. The release build 
 python release.py build 2.8 0.25.0
 ```
 
-The build takes about 40 minutes, so run it in the background and write the texts while it runs. It runs at below-normal priority, so the PC stays usable. It refuses to start if the engine is not on KJK v0.25.0, has changes that are not committed, or has lost one of the fixes in `fixes.txt`. The build makes three things: the save editor's page of licences, `kjk-save-editor.exe`, and `kjk.exe`. It always builds without KJK's Steam feature. Otherwise `kjk.exe` would ask for `steam_api64.dll` and not start for players.
+The build takes about 60 minutes, so run it in the background and write the texts while it runs. It runs at below-normal priority, so the PC stays usable. It refuses to start if the engine is not on KJK v0.25.0, has changes that are not committed, or has lost one of the fixes in `fixes.txt`. The build makes four things: `kjk.exe`, `kjk-save-editor.exe` and a page of licences for each of them. It always builds without KJK's Steam feature. Otherwise `kjk.exe` would ask for `steam_api64.dll` and not start for players.
 
 To see how far the build is:
 
@@ -70,7 +70,7 @@ When the build has finished:
 python release.py pack 2.8 0.25.0
 ```
 
-It copies `kjk.exe`, `kjk-save-editor.exe` and the save editor's page of licences from the build and the installers from the mod repository, and runs every check. If anything is wrong, it packs nothing. Otherwise it builds `KJK-Movie-Duels-Mod.zip`, writes the zip's SHA-256 into the release notes and copies the zip into the mod repository.
+It copies `kjk.exe`, `kjk-save-editor.exe` and both pages of licences from the build and the installers from the mod repository, and runs every check. If anything is wrong, it packs nothing. Otherwise it builds `KJK-Movie-Duels-Mod.zip`, writes the zip's SHA-256 into the release notes and copies the zip into the mod repository.
 
 Then start the program once from an empty folder and open Lightsaber Creation, to see that the game really starts.
 
