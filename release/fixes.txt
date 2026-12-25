@@ -205,3 +205,4 @@ crates/game_effects/src/projection_view.rs | own_mesh | Force Projection leaves 
 crates/game/src/ja_character.rs | fn forearm_flamer( | The flamethrower burns from the left forearm on every Mandalorian
 crates/game/src/jetpack_fx.rs | const PUFF_MS | The flamethrower's fire stays at the arm while the character moves
 crates/game/src/latency/vulkan.rs | fn wants_present_queue( | The game opens only one graphics queue when ReShade is loaded, so ReShade's add-ons do not wait
+crates/sim/src/world/interaction.rs | pub(super) fn foes<'a>( | The use key talks to no one who is hostile, so Revan fights in the tomb on Korriban
