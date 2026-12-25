@@ -50,13 +50,17 @@ INSTALLERS = MOD_REPO / "installer"
 # Each KJK version gets an engine folder and branch of its own, so the older
 # folders keep their branches. Version 2.9 moved to KJK v0.25.0, and the
 # release after 3.0 moves to KJK v0.26.0. Version 3.1 was built on
-# v0.26.0-rc.1, and the work after it is on v0.26.0-rc.3.
-ENGINE = WORK / "kjk-rc3"
-BRANCH = "movie-duels-v026-rc3"
+# v0.26.0-rc.1, versions up to 3.6.1 on v0.26.0-rc.3, and version 3.7 on
+# v0.26.0-rc.4. It still builds into kjk-rc3's target folder.
+ENGINE = WORK / "kjk-rc4"
+BRANCH = "movie-duels-v026-rc4"
 # The release build has a target folder of its own, so builds that other
 # work starts in kjk-v023's target folder never overwrite its kjk.exe.
-TARGET = ENGINE / "target"
+TARGET = WORK / "kjk-rc3" / "target"
 DIST_EXE = TARGET / "dist" / "kjk.exe"
+# KJK's save editor, built from the same code with KJK's own profile for it.
+EDITOR_EXE = TARGET / "dist-editor" / "kjk-save-editor.exe"
+EDITOR_PAGE = "THIRD-PARTY-LICENSES-save-editor.html"
 BUILD_LOG = RELEASES / "build.log"
 FIXES = MOD_REPO / "release" / "fixes.txt"
 # Without --no-default-features, kjk.exe asks for steam_api64.dll. Since KJK
@@ -68,8 +72,12 @@ FIXES = MOD_REPO / "release" / "fixes.txt"
 # buttons. Without combat-action, kjk.exe has no real-time combat at all.
 FEATURES = ["fsr", "combat-action", "combat-rtwp", "relay", "wasm-mods", "editor_tools"]
 BUILD = ["cargo", "build", "--profile", "dist", "-p", "launcher", "--no-default-features", "--features", ",".join(FEATURES)]
+# The save editor is a cargo run of its own, as in KJK's own release, so its
+# features never touch kjk.exe. It is built first, because it is quick.
+BUILD_EDITOR = ["cargo", "build", "--profile", "dist-editor", "-p", "save_editor"]
+EDITOR_LICENCES = ["cargo", "about", "generate", "--locked", "--fail", "-c", "about.toml", "-m", "crates/save_editor/Cargo.toml", "about.hbs", "-o"]
 # About how long a release build takes, for "status".
-BUILD_MINUTES = 40
+BUILD_MINUTES = 47
 
 # The mod's own GitHub repository. Nothing is ever pushed anywhere else.
 REPO = "philippberk3l-ops/kjk-movie-duels-mod"
@@ -85,10 +93,12 @@ FILES = [
     "Install.bat",
     "install.ps1",
     "install.sh",
+    "kjk-save-editor.exe",
     "kjk.exe",
     "LICENSE.txt",
     "NOTICE.txt",
     "README.txt",
+    EDITOR_PAGE,
     "THIRD-PARTY-LICENSES.html",
     "Uninstall.bat",
     "uninstall.ps1",
@@ -190,12 +200,17 @@ def build(version, kjk):
     if problems:
         sys.exit("The build was not started:\n" + "\n".join(f"- {p}" for p in problems))
     env = dict(os.environ, CARGO_TARGET_DIR=str(TARGET))
+    (TARGET / "dist-editor").mkdir(parents=True, exist_ok=True)
     started = time.time()
     with open(BUILD_LOG, "w", encoding="utf-8") as log:
         log.write(f"started {datetime.datetime.now():%H:%M:%S}\n")
         log.flush()
         flags = 0x4000 if os.name == "nt" else 0  # BELOW_NORMAL_PRIORITY_CLASS
-        code = subprocess.call(BUILD, cwd=ENGINE, env=env, stdout=log, stderr=subprocess.STDOUT, creationflags=flags)
+        code = 0
+        for command in (EDITOR_LICENCES + [str(TARGET / "dist-editor" / EDITOR_PAGE)], BUILD_EDITOR, BUILD):
+            code = subprocess.call(command, cwd=ENGINE, env=env, stdout=log, stderr=subprocess.STDOUT, creationflags=flags)
+            if code:
+                break
         log.write(f"finished {datetime.datetime.now():%H:%M:%S} with exit code {code}\n")
     print(f"The build ended with exit code {code} after {(time.time() - started) / 60:.0f} minutes.")
     sys.exit(code)
@@ -348,8 +363,16 @@ def check(version, kjk):
                 bad(f"kjk.exe --version says {done.stdout.strip()!r}, not KJK v{kjk}.")
         except (OSError, subprocess.TimeoutExpired) as error:
             bad(f"kjk.exe --version did not run: {error}")
-    if DIST_EXE.exists() and DIST_EXE.read_bytes() != exe.read_bytes():
-        bad("kjk.exe in the folder is not the one the last release build made.")
+    for built, name in ((DIST_EXE, "kjk.exe"), (EDITOR_EXE, "kjk-save-editor.exe")):
+        if built.exists() and built.read_bytes() != (folder / name).read_bytes():
+            bad(f"{name} in the folder is not the one the last release build made.")
+    # The save editor must start, and must be the one for this KJK version.
+    try:
+        done = subprocess.run([str(folder / "kjk-save-editor.exe"), "--help"], capture_output=True, text=True, timeout=60)
+        if done.returncode or "kjk-save-editor --import" not in done.stdout:
+            bad(f"kjk-save-editor.exe --help did not answer: {done.stdout.strip()[:200]!r}")
+    except (OSError, subprocess.TimeoutExpired) as error:
+        bad(f"kjk-save-editor.exe did not run: {error}")
 
     # The texts players read.
     notes = notes_of(version)
@@ -387,9 +410,10 @@ def report(problems, action):
 def pack(version, kjk):
     release = folder_of(version)
     folder = release / FOLDER_NAME
-    if not DIST_EXE.exists():
-        sys.exit(f"{DIST_EXE} does not exist. Run the release build first.")
-    shutil.copy2(DIST_EXE, folder / "kjk.exe")
+    for built in (DIST_EXE, EDITOR_EXE, EDITOR_EXE.with_name(EDITOR_PAGE)):
+        if not built.exists():
+            sys.exit(f"{built} does not exist. Run the release build first.")
+        shutil.copy2(built, folder / built.name)
     for name in FROM_REPO:
         shutil.copy2(INSTALLERS / name, folder / name)
     report(check(version, kjk), "Nothing was packed")

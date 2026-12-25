@@ -76,8 +76,8 @@ crates/game/src/arena_mode.rs | fn boss_of | Each Arena boss round brings its bo
 crates/game/src/ja_map.rs | fn door_offset | The doors of Movie Duels maps stand open
 crates/game/src/saber_catalog.rs | starts_with("greevee") | General Grievous holds a lightsaber in each of his four hands
 crates/fmt_ja/src/ghoul2.rs | fn fit_old_humanoid | Models made for Jedi Outcast's skeleton, such as the Gungan Warrior and Jar Jar Binks, are no longer stretched
-crates/sim_world/src/skeleton/mod.rs | pub const REVERSE_GRIP_DEG | Ahsoka Tano holds both lightsabers in a reverse grip, and her blades hit where they are drawn
-crates/game/src/weapons.rs | kit.reverse_grip() | The hilts of a character with a reverse grip are drawn turned in the hands
+crates/sim_world/src/skeleton/backhand.rs | pub const REVERSE_GRIP_DEG | Ahsoka Tano holds both lightsabers in a reverse grip, and her blades hit where they are drawn
+crates/game/src/weapons.rs | kit.reversed(slot as u8) | The hilts of a character with a reverse grip are drawn turned in the hands
 crates/sim/src/motion/jetpack.rs | pub fn pilot | An enemy or companion with a jetpack flies to a far target and lands near it, such as Pre Vizsla in the Arena
 crates/game/src/look_view.rs | fn send_guises | A companion drawn as a Movie Duels Mandalorian wears that character's jetpack and flamethrower in the story
 crates/sim/src/motion/jetpack.rs | KOTOR_WEARERS | KOTOR's own Mandalorians fly with their jetpacks
@@ -105,7 +105,7 @@ crates/game/src/md_jetpack.rs | pub fn nozzles | Jet flames come out of the tank
 crates/game/src/weapons.rs | fn grip | A Jedi Academy hilt chosen for KOTOR's lightsabers, such as Count Dooku's, is held by its handle instead of its emitter
 crates/game/src/saber_catalog.rs | by_origin | Curved hilts, such as Count Dooku's, and Movie Duels melee weapons, such as the droid vibrosword, are held the way Movie Duels holds them
 crates/game/src/weapons.rs | CURVED_FROM | A curved hilt chosen for the player's lightsaber is held by its handle, below the bend, as in Movie Duels
-crates/game/src/armory.rs | GRIEVOUS_HILTS | A character drawn as General Grievous always holds Grievous' own hilts on every lightsaber they carry
+crates/game/src/armory.rs | model.starts_with("grievous4/") | A character drawn as General Grievous with four arms always holds Grievous' own hilts on every lightsaber they carry
 crates/game/src/play_view.rs | fn hide_unarmed | An Arena enemy appears only once their weapons are ready, so General Grievous arrives with his lightsabers in his hands
 crates/sim/src/world/arena/prequel.rs | pub fn uses_force | General Grievous, Pre Vizsla, the MagnaGuards and the Royal Guards no longer use Force powers, because they are not Force users
 crates/game/src/saber_catalog.rs | pub(crate) fn curved_hold | Curved hilts, such as Count Dooku's and Asajj Ventress', are held with the handle in the fist and the pommel below it, so the blade leaves the bend at an angle as in the films
@@ -212,3 +212,12 @@ crates/game/src/own_moves.rs | pub fn camera_lower( | The camera stands lower be
 crates/game/src/arena_mode.rs | const CIS_BX_SUPPORT | More Separatist squads of the Arena have a droideka in support
 crates/game/src/conversion.rs | const fn droideka( | Droidekas support the Separatist squads in the story
 crates/sim/src/world/looks.rs | fn a_droideka_of_the_story_raises_its_shield_once( | A droideka in the story has a shield that breaks for good
+crates/game/src/conversion.rs | fn no_droideka_plays_in_a_scene( | No droideka of the era is drawn in a conversation or a cutscene
+crates/game/src/made.rs | fn droideka_player<'s>( | A player or companion drawn as a droideka wears their own body in conversations and cutscenes
+crates/sim/src/world/bars.rs | fn a_droideka_puts_its_guns_away_in_a_scene( | A party droideka holds its own weapons in a scene, and its shield waits
+third_party/bevy_render/src/material_bind_groups.rs | pub const FALLBACK_BUFFER_BYTES | The game starts on graphics cards without ray tracing, such as the GTX 1080
+crates/fmt_ja/src/shader.rs | fn a_directive_before_a_stage_is_the_shader_s( | Capes such as Darth Vader's are drawn from the inside too
+crates/game/src/reverse_pair.rs | const SWINGS | Starkiller and Ahsoka Tano swing two lightsabers that are both held backwards
+crates/game/src/style_stances.rs | fn lend | Starkiller and Ahsoka Tano can change their style and their stance and keep the lightsabers backwards
+crates/game/src/ragdolls.rs | fn a_movie_duels_body_gets_up_in_one_piece( | A Movie Duels character who was thrown down gets up in a smooth movement
+crates/game/src/ja_lining.rs | fn a_cape_without_an_inside_is_drawn_from_both_sides( | Capes, ponchos and skirts without an inside layer, such as Jango Fett's poncho, are drawn from both sides
