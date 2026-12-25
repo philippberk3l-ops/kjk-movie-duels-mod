@@ -31,13 +31,19 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (72 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 3.6 is built on KJK v0.26.0-rc.3, the newest version KJK has published. Saves made with versions 2.0 to 3.5 load in version 3.6. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 3.6.1 is built on KJK v0.26.0-rc.3, the newest version KJK has published. Saves made with versions 2.0 to 3.6 load in version 3.6.1. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### Known problems in version 3.6
+### Known problems in version 3.6.1
 
 - The Arena's Manaan map does not work correctly. The first fight on it works. After a defeat, the player comes back below the map and falls again and again. Please choose another map for the Arena.
 - On the Endar Spire, a grey bar covers Carth's face when he calls the player on the communicator. It also shows with Era conversion off.
 - Force Sight cannot be learned in KOTOR 1, because no Jedi class there can choose it. Force Sense needs Force Sight, so it cannot be used there either.
+
+### Fixed in version 3.6.1
+
+- The vision of Revan in the secret tomb on Korriban did not fight some players in KOTOR 2. Pressing the use key after the conversation started it again, and Revan did not attack. The use key no longer talks to enemies.
+- The fire of the wrist flamethrower came out of the wrong arm on six Mandalorian characters. It also hung in the air behind a character who ran or turned. It now comes out of the stretched out left arm and stays there.
+- The game opened a second graphics queue, and ReShade's neural rendering add-on had to wait for it in every frame. The game now opens only one graphics queue when ReShade is loaded. This may fix the stutter that a player reported when the camera moves.
 
 ### New in version 3.6
 
@@ -59,7 +65,7 @@ Version 3.6 is built on KJK v0.26.0-rc.3, the newest version KJK has published. 
 - The Darksaber, red, orange and unstable blades had lost the shapes Movie Duels gives them.
 - Many killing blows with a lightsaber did not cut a Movie Duels character, although they should have.
 
-The [version 3.6 release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6) describes every change. What versions 2.0 to 3.5 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The release pages of [version 3.6.1](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6.1) and [version 3.6](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6) describe every change. What versions 2.0 to 3.5 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
@@ -111,7 +117,7 @@ The mod includes everything KJK v0.26.0-rc.3 has. It does not include what KJK a
 
 The [kjk launcher](https://github.com/kjk-engine/kjk-launcher/releases/latest) is an optional program, downloaded on its own. It installs the official KJK and keeps it up to date. The launcher downloads only the official KJK releases, and they do not include the mod. So the mod's installer adds the mod to the launcher itself.
 
-If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.6. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
+If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.6.1. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
 
 The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Movie Duels" shortcut still starts the mod, with or without the launcher.
 
