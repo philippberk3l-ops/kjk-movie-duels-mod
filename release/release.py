@@ -50,10 +50,12 @@ INSTALLERS = MOD_REPO / "installer"
 # Each KJK version gets an engine folder and branch of its own, so the older
 # folders keep their branches. Version 2.9 moved to KJK v0.25.0, and the
 # release after 3.0 moves to KJK v0.26.0. Version 3.1 was built on
-# v0.26.0-rc.1, versions up to 3.6.1 on v0.26.0-rc.3, and version 3.7 on
-# v0.26.0-rc.4. It still builds into kjk-rc3's target folder.
+# v0.26.0-rc.1, versions up to 3.6.1 on v0.26.0-rc.3, and versions 3.7 and
+# 3.8 on v0.26.0-rc.4. The work after 3.8 is on v0.26.0-rc.5. It has a branch
+# of its own in the folder kjk-rc4, and still builds into kjk-rc3's target
+# folder.
 ENGINE = WORK / "kjk-rc4"
-BRANCH = "movie-duels-v026-rc4"
+BRANCH = "movie-duels-v026-rc5"
 # The release build has a target folder of its own, so builds that other
 # work starts in kjk-v023's target folder never overwrite its kjk.exe.
 TARGET = WORK / "kjk-rc3" / "target"
