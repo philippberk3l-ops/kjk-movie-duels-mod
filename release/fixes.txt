@@ -221,3 +221,15 @@ crates/game/src/reverse_pair.rs | const SWINGS | Starkiller and Ahsoka Tano swin
 crates/game/src/style_stances.rs | fn lend | Starkiller and Ahsoka Tano can change their style and their stance and keep the lightsabers backwards
 crates/game/src/ragdolls.rs | fn a_movie_duels_body_gets_up_in_one_piece( | A Movie Duels character who was thrown down gets up in a smooth movement
 crates/game/src/ja_lining.rs | fn a_cape_without_an_inside_is_drawn_from_both_sides( | Capes, ponchos and skirts without an inside layer, such as Jango Fett's poncho, are drawn from both sides
+crates/game/src/conversion/garrison.rs | pub(super) enum Ground | Soldiers of the Era conversion wear the clothes of the planet they stand on
+crates/game/src/conversion.rs | fn no_two_death_watch_warriors_look_alike( | Each Mandalorian of an area in the Clone Wars is a different member of Death Watch
+crates/game/src/conversion.rs | so they keep KOTOR's | The Old Republic's Mandalorians keep KOTOR's own armour
+crates/game/src/ja_character.rs | part.split_once('@') | A character can wear pieces of several suits of armour
+crates/game/src/md_guns.rs | _ if name == "imperial-pistol" => false, | Imperial soldiers no longer carry an invisible pistol
+crates/ui/src/screens/player_models.rs | pub const SEARCH_SCREEN | The Player model page has a search
+crates/game_action_hud/src/wheel_view/weapons.rs | fn take_left( | A character can hold a different pistol in each hand from the weapon wheel
+crates/sim_world/src/combat/md_fire.rs | pub fn in_left( | The left hand's own pistol fires its own shots
+crates/game_render/src/material.rs | pub fn hair( | Fur and hair show no white spots under TAA
+crates/asset_odyssey/src/texture.rs | pub fn is_hair( | Hair and fur are told apart from capes by their texture
+crates/map_build/src/ja_files.rs | fn left_out( | The Imperial Pistol can be seen in the hand
+crates/game/src/pipeline_disk_cache.rs | fn loadable( | A very large shader file no longer uses up the memory
