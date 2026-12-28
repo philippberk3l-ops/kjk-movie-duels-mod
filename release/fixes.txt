@@ -233,3 +233,4 @@ crates/game_render/src/material.rs | pub fn hair( | Fur and hair show no white s
 crates/asset_odyssey/src/texture.rs | pub fn is_hair( | Hair and fur are told apart from capes by their texture
 crates/map_build/src/ja_files.rs | fn left_out( | The Imperial Pistol can be seen in the hand
 crates/game/src/pipeline_disk_cache.rs | fn loadable( | A very large shader file no longer uses up the memory
+crates/game/src/scream_pose.rs | fn the_way_back( | Force Scream has its own animation, and the character stands up straight again after it

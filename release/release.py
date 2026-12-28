@@ -51,11 +51,11 @@ INSTALLERS = MOD_REPO / "installer"
 # folders keep their branches. Version 2.9 moved to KJK v0.25.0, and the
 # release after 3.0 moves to KJK v0.26.0. Version 3.1 was built on
 # v0.26.0-rc.1, versions up to 3.6.1 on v0.26.0-rc.3, and versions 3.7 and
-# 3.8 on v0.26.0-rc.4. The work after 3.8 is on v0.26.0-rc.5. It has a branch
+# 3.8 on v0.26.0-rc.4. Version 3.9 is on the final v0.26.0. It has a branch
 # of its own in the folder kjk-rc4, and still builds into kjk-rc3's target
 # folder.
 ENGINE = WORK / "kjk-rc4"
-BRANCH = "movie-duels-v026-rc5"
+BRANCH = "movie-duels-v026"
 # The release build has a target folder of its own, so builds that other
 # work starts in kjk-v023's target folder never overwrite its kjk.exe.
 TARGET = WORK / "kjk-rc3" / "target"
@@ -202,8 +202,8 @@ def prepare(version, kjk):
 
 
 def build(version, kjk):
-    """Runs the release build at below-normal priority, so the PC stays
-    usable, and writes its output into build.log."""
+    """Runs the release build at normal priority, and writes its
+    output into build.log."""
     problems = engine_problems(kjk)
     if problems:
         sys.exit("The build was not started:\n" + "\n".join(f"- {p}" for p in problems))
@@ -213,7 +213,7 @@ def build(version, kjk):
     with open(BUILD_LOG, "w", encoding="utf-8") as log:
         log.write(f"started {datetime.datetime.now():%H:%M:%S}\n")
         log.flush()
-        flags = 0x4000 if os.name == "nt" else 0  # BELOW_NORMAL_PRIORITY_CLASS
+        flags = 0x20 if os.name == "nt" else 0  # NORMAL_PRIORITY_CLASS
         code = 0
         for command in (*PAGES, BUILD_EDITOR, BUILD):
             code = subprocess.call(command, cwd=ENGINE, env=env, stdout=log, stderr=subprocess.STDOUT, creationflags=flags)

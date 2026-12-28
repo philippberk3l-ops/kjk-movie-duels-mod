@@ -26,7 +26,7 @@ This makes the folder `releases/v2.8` in the work folder. It copies the license 
 
 ## 2. Start the release build
 
-Commit the engine's changes in `kjk-rc4` on the branch `movie-duels-v026-rc4` first. It is built on KJK v0.26.0-rc.4. The folder `kjk-rc3` and its branch `movie-duels-v026-rc3` hold the versions up to 3.6.1, on KJK v0.26.0-rc.3. The build still uses the target folder of `kjk-rc3`. The folder `kjk-v0260` and its branch `movie-duels-v0260` hold version 3.1, on KJK v0.26.0-rc.1. The folder `kjk-v0250` and its branch `movie-duels-v0250` hold versions 2.9 and 3.0. The older `kjk-v025` folder and its branch `movie-duels-v025` hold the versions up to 2.8.
+Commit the engine's changes in `kjk-rc4` on the branch `movie-duels-v026` first. It is built on KJK v0.26.0. The branch `movie-duels-v026-rc4` in the same folder holds versions 3.7 and 3.8, on KJK v0.26.0-rc.4. The folder `kjk-rc3` and its branch `movie-duels-v026-rc3` hold the versions up to 3.6.1, on KJK v0.26.0-rc.3. The build still uses the target folder of `kjk-rc3`. The folder `kjk-v0260` and its branch `movie-duels-v0260` hold version 3.1, on KJK v0.26.0-rc.1. The folder `kjk-v0250` and its branch `movie-duels-v0250` hold versions 2.9 and 3.0. The older `kjk-v025` folder and its branch `movie-duels-v025` hold the versions up to 2.8.
 
 Since KJK v0.26.0 the combat modes are features of their own. The release build turns on real-time combat, the classic KOTOR combat mode, the relay for online play, WebAssembly mods and the level editor's tools. The check step refuses a kjk.exe without real-time combat. Then:
 
@@ -34,7 +34,7 @@ Since KJK v0.26.0 the combat modes are features of their own. The release build 
 python release.py build 2.8 0.25.0
 ```
 
-The build takes about 60 minutes, so run it in the background and write the texts while it runs. It runs at below-normal priority, so the PC stays usable. It refuses to start if the engine is not on KJK v0.25.0, has changes that are not committed, or has lost one of the fixes in `fixes.txt`. The build makes four things: `kjk.exe`, `kjk-save-editor.exe` and a page of licences for each of them. It always builds without KJK's Steam feature. Otherwise `kjk.exe` would ask for `steam_api64.dll` and not start for players.
+The build takes about 60 minutes, so run it in the background and write the texts while it runs. It runs at normal priority. A game or another heavy program that runs at the same time makes it slower. It refuses to start if the engine is not on KJK v0.25.0, has changes that are not committed, or has lost one of the fixes in `fixes.txt`. The build makes four things: `kjk.exe`, `kjk-save-editor.exe` and a page of licences for each of them. It always builds without KJK's Steam feature. Otherwise `kjk.exe` would ask for `steam_api64.dll` and not start for players.
 
 To see how far the build is:
 

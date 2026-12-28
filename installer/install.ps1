@@ -30,8 +30,8 @@ $saves = Join-Path $env:APPDATA 'kjk-movie-duels'
 # The version the kjk launcher shows for this release of the mod. It is made
 # of the KJK version the mod is built on and the mod's own version. Change
 # both lines for each release.
-$launcherVersion = '0.26.0-movie-duels.3.8'
-$released = '2026-12-26T12:00:00Z'
+$launcherVersion = '0.26.0-movie-duels.3.9'
+$released = '2026-12-28T12:00:00Z'
 
 function Say($text, $color = 'Gray') { Write-Host $text -ForegroundColor $color }
 

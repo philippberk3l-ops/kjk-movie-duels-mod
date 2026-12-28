@@ -29,15 +29,26 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 
 ## Download
 
-Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (88 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
+Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (89 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 3.8 is built on KJK v0.26.0-rc.4. The changes of KJK v0.26.0-rc.5 are not in it yet. Saves made with versions 2.0 to 3.7 load in version 3.8. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 3.9 is built on the final KJK v0.26.0. Saves made with versions 2.0 to 3.8 load in version 3.9. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### Known problems in version 3.8
+### Known problems in version 3.9
 
 - The Arena's Manaan map does not work correctly. The first fight on it works. After a defeat, the player comes back below the map and falls again and again. Please choose another map for the Arena.
 - On the Endar Spire, a grey bar covers Carth's face when he calls the player on the communicator. It also shows with Era conversion off.
 - Force Sight cannot be learned in KOTOR 1, because no Jedi class there can choose it. Force Sense needs Force Sight, so it cannot be used there either.
+
+### New in version 3.9
+
+- The Force power Force Scream has a new animation.
+- The mod has everything that KJK v0.26.0 has. [KJK's release page](https://github.com/kjk-engine/kjk/releases/tag/v0.26.0) lists it.
+
+### Fixed in version 3.9
+
+- The figures on the Character screen no longer turn black.
+- The sewers of Taris, the swoop track of Manaan and other large areas load without a long freeze.
+- Dead bodies and cut-off limbs no longer fall through the floor.
 
 ### New in version 3.8
 
@@ -96,7 +107,7 @@ Version 3.8 is built on KJK v0.26.0-rc.4. The changes of KJK v0.26.0-rc.5 are no
 - The Darksaber, red, orange and unstable blades had lost the shapes Movie Duels gives them.
 - Many killing blows with a lightsaber did not cut a Movie Duels character, although they should have.
 
-The release pages of [version 3.8](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.8), [version 3.7](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.7), [version 3.6.1](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6.1) and [version 3.6](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6) describe every change. What versions 2.0 to 3.5 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The release pages of [version 3.9](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.9), [version 3.8](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.8), [version 3.7](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.7), [version 3.6.1](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6.1) and [version 3.6](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6) describe every change. What versions 2.0 to 3.5 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
@@ -132,7 +143,7 @@ On the Steam Deck or Linux:
 
 ### If you already play KJK
 
-This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.26.0-rc.4. Saves made with KJK v0.24.0, v0.24.1, v0.25.0, v0.26.0-rc.1, v0.26.0-rc.3 and v0.26.0-rc.4 load in the mod. The mod adds to the save format, so KJK itself cannot load the mod's own saves exactly. For such a save, KJK asks whether it should restore your story progress. You then keep your party, items, journal and choices, but areas you already visited may reset. Saves made with a newer KJK may use a newer format that the mod cannot open.
+This mod comes with its own complete `kjk.exe`, so you do not need KJK installed. The mod is based on KJK v0.26.0. Saves made with KJK v0.24.0, v0.24.1, v0.25.0, v0.26.0 and v0.26.0's test versions load in the mod. The mod adds to the save format, so KJK itself cannot load the mod's own saves exactly. For such a save, KJK asks whether it should restore your story progress. You then keep your party, items, journal and choices, but areas you already visited may reset. Saves made with a newer KJK may use a newer format that the mod cannot open.
 
 The mod and the official KJK are kept apart. The mod is installed in `%LOCALAPPDATA%\Programs\KJK-Movie-Duels`, and it keeps its saves and settings in `%APPDATA%\kjk-movie-duels`. The official KJK keeps its own in `%APPDATA%\kjk`. The mod never loads or changes the official KJK's saves, and the official KJK never sees the mod's saves.
 
@@ -142,13 +153,13 @@ Versions 2.0 to 2.5 were installed into the official KJK's folder, and kept the 
 
 **Saves made with version 1.0 of this mod do not load in version 2.0 or later.** Version 1.0 was built on KJK v0.17.0, and KJK v0.22.0 cannot read that save format. To finish a game you started with version 1.0, keep playing it with [version 1.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-The mod includes everything KJK v0.26.0-rc.4 has. It does not include what KJK adds after that. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
+The mod includes everything KJK v0.26.0 has. It does not include what KJK adds after that. See [KJK's releases](https://github.com/kjk-engine/kjk/releases) for those.
 
 ### The kjk launcher
 
 The [kjk launcher](https://github.com/kjk-engine/kjk-launcher/releases/latest) is an optional program, downloaded on its own. It installs the official KJK and keeps it up to date. The launcher downloads only the official KJK releases, and they do not include the mod. So the mod's installer adds the mod to the launcher itself.
 
-If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.8. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
+If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.9. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
 
 The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Movie Duels" shortcut still starts the mod, with or without the launcher.
 
@@ -558,7 +569,7 @@ KJK plays these games from the copies you own:
 
 [KJK](https://github.com/kjk-engine/kjk) is made by **reclaimterrain**, who created it and wrote nearly all of it, with contributions from **Superd22**. KJK is what makes this mod possible. It is a complete fan engine that plays KOTOR, KOTOR II and Jedi Academy from your own copies, with KOTOR's worlds, story and menus and Jedi Academy's movement and lightsaber combat. Its co-op and its save system come from KJK too.
 
-This mod is built on KJK v0.26.0-rc.4, with Movie Duels' features added on top. The mod's menus, such as Lightsaber Creation, character creation, the Arena page and the Player model page, are built on KJK's own graphics menu. KJK made that menu and its design. The mod's author built the mod's pages on it together with Claude, an AI, so that the mod fits into KJK seamlessly. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
+This mod is built on KJK v0.26.0, with Movie Duels' features added on top. The mod's menus, such as Lightsaber Creation, character creation, the Arena page and the Player model page, are built on KJK's own graphics menu. KJK made that menu and its design. The mod's author built the mod's pages on it together with Claude, an AI, so that the mod fits into KJK seamlessly. Thank you to reclaimterrain for KJK and for releasing it under the MIT License, which lets mods like this one be shared. For KJK itself, its newest versions and its own features, see [KJK's releases](https://github.com/kjk-engine/kjk/releases). This mod is not an official KJK release, and its bugs are not KJK's. Please report problems with the mod here, not to KJK.
 
 To understand how the original engines behave, KJK's authors read the open-source projects [OpenJK](https://github.com/JACoders/OpenJK), [reone](https://github.com/seedhartha/reone) and [xoreos](https://github.com/xoreos/xoreos). No code from them is included. `NOTICE.txt` says more.
 
