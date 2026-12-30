@@ -234,3 +234,14 @@ crates/asset_odyssey/src/texture.rs | pub fn is_hair( | Hair and fur are told ap
 crates/map_build/src/ja_files.rs | fn left_out( | The Imperial Pistol can be seen in the hand
 crates/game/src/pipeline_disk_cache.rs | fn loadable( | A very large shader file no longer uses up the memory
 crates/game/src/scream_pose.rs | fn the_way_back( | Force Scream has its own animation, and the character stands up straight again after it
+crates/rules/src/rows.rs | CRUSH_LEVEL | Force Crush can be chosen from level 10 in both games
+crates/game/src/sim_host.rs | group_crush | Force Crush can hit several enemies at once
+crates/game/src/cast.rs | CRUSHED_LIMP_MS | A body killed by Force Crush falls and does not spin
+crates/game/src/choke_pose.rs | BOTH_HANDS | The victim of Force Grip always holds its throat
+crates/game/src/cast.rs | fighter.force.gripped_by.is_some() | The victim of Force Grip does not hang in its fighting pose
+crates/game/src/choke_pose.rs | MD GRIP VADER | Vader, Dooku, Maul, Palpatine, Kylo Ren and Anakin choke with their own gesture
+crates/game/src/viewer.rs | pub fn trail_shader( | Every blade style has its own lightsaber trail
+crates/game/src/own_moves.rs | explosions/droidexplosion1 | A droideka explodes when it is destroyed
+crates/game/src/play.rs | base_first_but( | Lightsaber, Force, melee, grenade and footstep sounds are Movie Duels' own
+crates/game/src/play.rs | .flash_texture() | A lightsaber flashes at the hilt when it lights up or goes out
+crates/ui/src/screens/player_models.rs | menu.figure | The main menu shows a chosen or a random character
