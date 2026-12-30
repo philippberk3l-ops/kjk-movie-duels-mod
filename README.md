@@ -31,13 +31,28 @@ Each feature is described in full under [What the mod adds](#what-the-mod-adds).
 
 Download [KJK-Movie-Duels-Mod.zip](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest/download/KJK-Movie-Duels-Mod.zip) (89 MB) from the [latest release](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/latest). Unpack it and run `Install.bat`. On the Steam Deck and Linux, run `bash install.sh` instead. The `README.txt` inside the zip explains every step.
 
-Version 3.9 is built on the final KJK v0.26.0. Saves made with versions 2.0 to 3.8 load in version 3.9. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
+Version 4.0 is built on KJK v0.26.0. Saves made with versions 2.0 to 3.9 load in version 4.0. The first version, built on KJK v0.17.0, is still on its [own release page](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v1.0).
 
-### Known problems in version 3.9
+### Known problems in version 4.0
 
 - The Arena's Manaan map does not work correctly. The first fight on it works. After a defeat, the player comes back below the map and falls again and again. Please choose another map for the Arena.
 - On the Endar Spire, a grey bar covers Carth's face when he calls the player on the communicator. It also shows with Era conversion off.
 - Force Sight cannot be learned in KOTOR 1, because no Jedi class there can choose it. Force Sense needs Force Sight, so it cannot be used there either.
+
+### New in version 4.0
+
+- Force Crush from KOTOR 2 works in both games. A Jedi can choose it from level 10. In KOTOR 1 it needs KOTOR 2 installed. [Force powers](#force-powers) describes it.
+- The option "Force Crush hits groups" lets Force Crush hit every enemy within 5 meters of your target.
+- The Interface page of the options has a "Main menu character" row. You can put any character of Movie Duels' character select on the main menu, or let the game pick a random one each time.
+- The seven film blade styles, from The Phantom Menace to The Force Awakens, now leave Movie Duels' own lightsaber trails.
+- A lightsaber flashes at the hilt when it lights up or goes out. In every blade style except Unstable, it also grows from thin to full width.
+- Fights use Movie Duels' own lightsaber, Force, punch, grenade and footstep sounds.
+- A choked character always holds its throat, with one hand or with both. Darth Vader, Count Dooku, Darth Maul, Palpatine, Kylo Ren and Anakin Skywalker each choke with their own gesture.
+
+### Fixed in version 4.0
+
+- A choked character no longer hangs in the air in a fighting pose.
+- A droideka explodes properly when it is destroyed.
 
 ### New in version 3.9
 
@@ -107,7 +122,7 @@ Version 3.9 is built on the final KJK v0.26.0. Saves made with versions 2.0 to 3
 - The Darksaber, red, orange and unstable blades had lost the shapes Movie Duels gives them.
 - Many killing blows with a lightsaber did not cut a Movie Duels character, although they should have.
 
-The release pages of [version 3.9](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.9), [version 3.8](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.8), [version 3.7](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.7), [version 3.6.1](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6.1) and [version 3.6](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6) describe every change. What versions 2.0 to 3.5 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
+The release pages of [version 4.0](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v4.0), [version 3.9](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.9), [version 3.8](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.8), [version 3.7](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.7), [version 3.6.1](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6.1) and [version 3.6](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases/tag/v3.6) describe every change. What versions 2.0 to 3.5 added is described on their own [release pages](https://github.com/philippberk3l-ops/kjk-movie-duels-mod/releases).
 
 ### The installer is open too
 
@@ -159,7 +174,7 @@ The mod includes everything KJK v0.26.0 has. It does not include what KJK adds a
 
 The [kjk launcher](https://github.com/kjk-engine/kjk-launcher/releases/latest) is an optional program, downloaded on its own. It installs the official KJK and keeps it up to date. The launcher downloads only the official KJK releases, and they do not include the mod. So the mod's installer adds the mod to the launcher itself.
 
-If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.3.9. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
+If you have opened the launcher at least once, the installer puts the mod in the launcher's list of versions as version 0.26.0-movie-duels.4.0. Select that version on the launcher's Versions page, and the Play button starts the mod. If the launcher was open while you installed the mod, close it and open it again. The mod's uninstaller removes it from the list again. On the Steam Deck and Linux, `install.sh` does not add the mod to the launcher.
 
 The launcher cannot update the mod. To get a new version of the mod, download it and run its installer. The "KJK Movie Duels" shortcut still starts the mod, with or without the launcher.
 
@@ -208,6 +223,8 @@ Movie Duels' melee weapons (daggers, vibroswords, batons and staffs) are drawn a
 
 ![Din Djarin holds the Darksaber, with its black core and white edges](screenshots/darksaber-din-djarin.jpg)
 
+A moving lightsaber leaves a trail as in Movie Duels. The seven film styles leave a white fan with the blade's glow round its edges. Rebels, The Clone Wars, Maul and Unstable each have a trail of their own, and the Jedi Academy style keeps the look of Jedi Academy's trail. A black blade keeps the Darksaber's trail in the film styles. A lightsaber also flashes at the hilt when it lights up or goes out.
+
 ### Lightsaber sounds
 
 Every Movie Duels hilt sounds exactly as it does in Movie Duels. The Jedi hilts have their own ignitions, most Sith hilts have Movie Duels' classic Sith sound, and characters such as the Inquisitors, Savage Opress and the Darksaber have their own sounds.
@@ -249,6 +266,8 @@ A character drawn as General Grievous' four-armed model ("General Grievous (4-sa
 The droideka is at the end of the Prequels. A character drawn as a droideka rolls when it runs and walks on its three legs when it moves slowly. It fires its own two guns, which grow stronger with the character's level. It cannot use other weapons, jump or kick. Its shield takes as much damage as half of the character's full health, and it refills by 4% every second. A broken shield comes back after 10 seconds. In conversations and cutscenes the character is drawn in their own body, because those scenes are made for people. The character is a droideka again as soon as the scene ends.
 
 ![The Player model page with Luke Skywalker chosen](screenshots/player-models.jpg)
+
+You can also choose the character that stands on the main menu. Open the options, choose Interface, and choose the "Main menu character" row. "Original character" is the game's own, and "Random character" picks another one each time the main menu opens.
 
 ### Voices and taunts
 
@@ -468,6 +487,8 @@ The powers have Movie Duels' own animations, effects, sounds and icons.
 
 Only the player's own character uses these powers. Companions and enemies do not.
 
+**Force Crush** comes from KOTOR 2. It lifts an enemy into the air and crushes them. Every Jedi class of both games can choose it at a level-up from level 10, and it needs no other power first. In KOTOR 2, a Sith Lord still gets it automatically, without choosing it. In KOTOR 1, the mod reads the power from your own KOTOR 2, so KOTOR 2 must be installed. Force Crush also works on droids. To crush several enemies at once, open Options, then Gameplay, then Combat, and turn on "Force Crush hits groups". Force Crush then also hits every other enemy within 5 meters of your target. Each enemy takes its own damage and makes its own saving throw.
+
 Force Sight shows characters through walls and blurs the screen. Enemies have a red outline, friends a green one and everyone else a yellow one. From level 9, containers that still hold something show too. From level 15, a health bar stands over everyone. In KOTOR 1, no Jedi class can learn Force Sight.
 
 ### Arena
@@ -499,7 +520,7 @@ The Enemies row chooses who the waves are.
 - **The Separatist droids, the clone troopers, the Rebel Alliance and the Galactic Empire** come from the films and need Movie Duels. Each of their fighters has its Movie Duels look, weapons and voice, and fires its gun as Movie Duels does. Each army has four bosses. Count Dooku and General Grievous fight in their own stances, and Mandalore fights with the Darksaber. Droidekas support most of the Separatist squads. In Waves, wave 18 brings a pair of droidekas, and wave 19 brings a wall of droideka shields.
 - **The SWTOR Sith Empire and the SWTOR Republic** come from Star Wars: The Old Republic and need Movie Duels too. Most of their fighters are Sith and Jedi with lightsabers. Darth Malgus, Darth Vindican, Satele Shan and Kao Cen Darach are among their leaders.
 
-With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. Its doors stand open, so every part of the map can be reached. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era. KOTOR's Manaan map does not work correctly in version 3.8, as [the known problems](#known-problems-in-version-38) describe.
+With Movie Duels installed, the Map row also offers eight of Movie Duels' maps: Geonosis' execution arena, Utapau, Kamino's landing platform, Geonosis' battlefield, Hoth's Echo Base, Bespin's Cloud City, the Death Star and the Executor. Each map has its own textures, light and sky. Its doors stand open, so every part of the map can be reached. The game converts the map the Arena would use in the background while the player is on the main menu, so even its first load is quick. "Matched to the enemies" picks a map of the enemies' era. KOTOR's Manaan map does not work correctly in version 4.0, as [the known problems](#known-problems-in-version-40) describe.
 
 The difficulty mostly changes how many enemies the player faces. On Easy, every wave has 1 enemy fewer, each enemy has 90% of its normal health, and the player gets half the points. On Hard, every wave has 2 enemies more, each enemy has 115% of its normal health, and the player gets 150% of the points. On Master, every wave has 4 enemies more, each enemy has 130% of its normal health, and the player gets twice the points. A boss brings more escorts in the same way. In a duel, the boss always comes alone.
 

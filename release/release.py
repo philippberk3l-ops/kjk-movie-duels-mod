@@ -53,9 +53,9 @@ INSTALLERS = MOD_REPO / "installer"
 # v0.26.0-rc.1, versions up to 3.6.1 on v0.26.0-rc.3, and versions 3.7 and
 # 3.8 on v0.26.0-rc.4. Version 3.9 is on the final v0.26.0. It has a branch
 # of its own in the folder kjk-rc4, and still builds into kjk-rc3's target
-# folder.
+# folder. Version 4.0 is on the same KJK version, on the branch force-crush.
 ENGINE = WORK / "kjk-rc4"
-BRANCH = "movie-duels-v026"
+BRANCH = "force-crush"
 # The release build has a target folder of its own, so builds that other
 # work starts in kjk-v023's target folder never overwrite its kjk.exe.
 TARGET = WORK / "kjk-rc3" / "target"

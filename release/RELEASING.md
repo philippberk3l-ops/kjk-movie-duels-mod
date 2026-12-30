@@ -26,7 +26,7 @@ This makes the folder `releases/v2.8` in the work folder. It copies the license 
 
 ## 2. Start the release build
 
-Commit the engine's changes in `kjk-rc4` on the branch `movie-duels-v026` first. It is built on KJK v0.26.0. The branch `movie-duels-v026-rc4` in the same folder holds versions 3.7 and 3.8, on KJK v0.26.0-rc.4. The folder `kjk-rc3` and its branch `movie-duels-v026-rc3` hold the versions up to 3.6.1, on KJK v0.26.0-rc.3. The build still uses the target folder of `kjk-rc3`. The folder `kjk-v0260` and its branch `movie-duels-v0260` hold version 3.1, on KJK v0.26.0-rc.1. The folder `kjk-v0250` and its branch `movie-duels-v0250` hold versions 2.9 and 3.0. The older `kjk-v025` folder and its branch `movie-duels-v025` hold the versions up to 2.8.
+Commit the engine's changes in `kjk-rc4` on the branch `force-crush` first. It is built on KJK v0.26.0. The branch `movie-duels-v026` in the same folder holds version 3.9. The branch `movie-duels-v026-rc4` in the same folder holds versions 3.7 and 3.8, on KJK v0.26.0-rc.4. The folder `kjk-rc3` and its branch `movie-duels-v026-rc3` hold the versions up to 3.6.1, on KJK v0.26.0-rc.3. The build still uses the target folder of `kjk-rc3`. The folder `kjk-v0260` and its branch `movie-duels-v0260` hold version 3.1, on KJK v0.26.0-rc.1. The folder `kjk-v0250` and its branch `movie-duels-v0250` hold versions 2.9 and 3.0. The older `kjk-v025` folder and its branch `movie-duels-v025` hold the versions up to 2.8.
 
 Since KJK v0.26.0 the combat modes are features of their own. The release build turns on real-time combat, the classic KOTOR combat mode, the relay for online play, WebAssembly mods and the level editor's tools. The check step refuses a kjk.exe without real-time combat. Then:
 

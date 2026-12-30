@@ -240,7 +240,7 @@ crates/game/src/cast.rs | CRUSHED_LIMP_MS | A body killed by Force Crush falls a
 crates/game/src/choke_pose.rs | BOTH_HANDS | The victim of Force Grip always holds its throat
 crates/game/src/cast.rs | fighter.force.gripped_by.is_some() | The victim of Force Grip does not hang in its fighting pose
 crates/game/src/choke_pose.rs | MD GRIP VADER | Vader, Dooku, Maul, Palpatine, Kylo Ren and Anakin choke with their own gesture
-crates/game/src/viewer.rs | pub fn trail_shader( | Every blade style has its own lightsaber trail
+crates/game/src/viewer.rs | pub fn film_trail( | The film blade styles leave Movie Duels' lightsaber trails
 crates/game/src/own_moves.rs | explosions/droidexplosion1 | A droideka explodes when it is destroyed
 crates/game/src/play.rs | base_first_but( | Lightsaber, Force, melee, grenade and footstep sounds are Movie Duels' own
 crates/game/src/play.rs | .flash_texture() | A lightsaber flashes at the hilt when it lights up or goes out
